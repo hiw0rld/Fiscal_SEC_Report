@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>正在跳转财报阅读页...</title>
+  <script>
+    (function () {
+      var prefix = "/Fiscal_SEC_Report/";
+      var path = window.location.pathname || "";
+      var idx = path.indexOf(prefix);
+      if (idx !== -1) {
+        var rest = path.slice(idx + prefix.length).replace(/^\/+|\/+$/g, "");
+        if (rest) {
+          var decoded = rest.split("/").map(function (s) {
+            try { return decodeURIComponent(s); } catch (e) { return s; }
+          }).join("/");
+          var lastSeg = decoded.split("/").pop() || "";
+          var extra = window.location.search ? "&" + window.location.search.slice(1) : "";
+          if (lastSeg.indexOf(".") !== -1) {
+            var encodedKeepSlash = decoded.split("/").map(encodeURIComponent).join("/");
+            window.location.replace(prefix + "?file=" + encodedKeepSlash + extra);
+            return;
+          } else {
+            var ticker = decoded.split("/")[0];
+            window.location.replace(prefix + "?ticker=" + encodeURIComponent(ticker) + extra);
+            return;
+          }
+        }
+      }
+      window.location.replace(prefix);
+    })();
+  </script>
+</head>
+<body style="font-family:sans-serif;padding:40px;color:#475569;">
+  正在打开 SEC 财报在线阅读器...
+</body>
+</html>

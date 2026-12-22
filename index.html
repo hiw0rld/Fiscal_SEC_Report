@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEC 财报在线阅读与下载中心 — Fiscal SEC Report</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --header-h: 52px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); }
+
+    /* 顶部导航栏 */
+    .topbar {
+      height: var(--header-h);
+      background: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 16px;
+      gap: 12px;
+      border-bottom: 1px solid #1e293b;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex: 1;
+    }
+    .brand-logo {
+      font-weight: 700;
+      font-size: 14px;
+      color: #fff;
+      text-decoration: none;
+      background: #2563eb;
+      padding: 5px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .brand-logo:hover { background: #3b82f6; }
+    .file-crumb {
+      font-size: 13px;
+      color: #cbd5e1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .badge-size {
+      font-size: 11px;
+      background: #1e293b;
+      color: #93c5fd;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid #334155;
+      white-space: nowrap;
+    }
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #f1f5f9;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.15s;
+      white-space: nowrap;
+    }
+    .btn:hover { background: #334155; }
+    .btn-primary {
+      background: #2563eb;
+      border-color: #3b82f6;
+      color: #fff;
+    }
+    .btn-primary:hover { background: #1d4ed8; }
+
+    /* 阅读器主区域 */
+    #viewer-wrap {
+      height: calc(100vh - var(--header-h));
+      width: 100%;
+      position: relative;
+      display: none;
+      background: #e2e8f0;
+    }
+    #doc-frame {
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: #fff;
+      display: block;
+    }
+    #text-viewer {
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      padding: 28px 36px;
+      background: #fff;
+      display: none;
+    }
+    #text-viewer pre {
+      max-width: 1060px;
+      margin: 0 auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: #1e293b;
+    }
+
+    /* 加载遮罩 */
+    #loading-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(248, 250, 252, 0.94);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      z-index: 20;
+    }
+    .spinner {
+      width: 36px;
+      height: 36px;
+      border: 3px solid #cbd5e1;
+      border-top-color: #2563eb;
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    #loading-text { font-size: 14px; color: #334155; font-weight: 500; }
+    .progress-bar-bg {
+      width: 280px;
+      height: 6px;
+      background: #e2e8f0;
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    #progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: #2563eb;
+      transition: width 0.15s;
+    }
+
+    /* 目录门户首页 */
+    #portal-wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+      display: none;
+    }
+    .portal-hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .portal-hero h1 { font-size: 20px; margin-bottom: 6px; }
+    .portal-hero p { font-size: 13.5px; color: var(--muted); }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .input, .select {
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 13.5px;
+      background: #fff;
+      outline: none;
+    }
+    .input { min-width: 260px; flex: 1; }
+    .input:focus, .select:focus { border-color: var(--primary); }
+    .ticker-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+      max-height: 124px;
+      overflow-y: auto;
+      padding: 10px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .pill {
+      font-size: 12px;
+      padding: 4px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      cursor: pointer;
+      font-weight: 600;
+      color: #334155;
+    }
+    .pill:hover, .pill.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .file-list {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .file-row {
+      display: grid;
+      grid-template-columns: 82px 150px 95px 1fr 90px 210px;
+      align-items: center;
+      padding: 10px 16px;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 13px;
+      gap: 10px;
+    }
+    .file-row.header {
+      background: #f8fafc;
+      font-weight: 600;
+      color: #475569;
+      font-size: 12px;
+    }
+    .file-row:hover:not(.header) { background: #f8fafc; }
+    .tk-tag { font-weight: 700; color: #0f172a; }
+    .cat-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-weight: 500;
+      width: fit-content;
+    }
+    .fn-cell {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .row-actions { display: flex; gap: 6px; justify-content: flex-end; }
+    .mini-btn {
+      font-size: 12px;
+      padding: 4px 9px;
+      border-radius: 5px;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: #1e293b;
+      background: #fff;
+      cursor: pointer;
+    }
+    .mini-btn.render {
+      background: #eff6ff;
+      border-color: #bfdbfe;
+      color: #1d4ed8;
+      font-weight: 600;
+    }
+    .mini-btn:hover { filter: brightness(0.96); }
+    @media (max-width: 900px) {
+      .file-row { grid-template-columns: 70px 1fr 140px; }
+      .hide-sm { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <a class="brand-logo" href="./">📊 SEC 财报中心</a>
+      <span class="file-crumb" id="crumb-title">全量财报在线渲染与下载索引</span>
+      <span class="badge-size" id="badge-size" style="display:none;"></span>
+    </div>
+    <div class="actions">
+      <button class="btn" id="btn-back-ticker" style="display:none;">📂 同股票财报</button>
+      <button class="btn" id="btn-print" style="display:none;">🖨️ 打印 / PDF</button>
+      <button class="btn btn-primary" id="btn-download" style="display:none;">⬇️ 下载原文件</button>
+      <a class="btn" id="btn-raw" target="_blank" rel="noopener" style="display:none;">🔗 Raw 源码</a>
+      <a class="btn" id="btn-github" href="https://github.com/hiw0rld/Fiscal_SEC_Report" target="_blank" rel="noopener">GitHub 仓库</a>
+    </div>
+  </header>
+
+  <!-- 单文件渲染视图 -->
+  <main id="viewer-wrap">
+    <div id="loading-overlay">
+      <div class="spinner"></div>
+      <div id="loading-text">正在从 GitHub CDN 拉取并渲染财报...</div>
+      <div class="progress-bar-bg"><div id="progress-bar-fill"></div></div>
+    </div>
+    <iframe id="doc-frame" sandbox="allow-same-origin allow-modals allow-popups"></iframe>
+    <div id="text-viewer"><pre id="text-content"></pre></div>
+  </main>
+
+  <!-- 股票与财报检索门户视图 -->
+  <section id="portal-wrap">
+    <div class="portal-hero">
+      <div>
+        <h1>📊 美股 SEC 官方财报与电话会在线阅读中心</h1>
+        <p id="portal-stats">正在加载全量财报目录索引 (manifest.json)...</p>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <a class="btn btn-primary" href="https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/download_catalog.csv" download="download_catalog.csv">📥 导出全量直链 CSV</a>
+      </div>
+    </div>
+
+    <div class="ticker-pills" id="ticker-pills"></div>
+
+    <div class="filters">
+      <input class="input" id="search-input" type="search" placeholder="搜索股票代码、年份季度或文件名（如 AAPL 2026_Q3 10-Q）..." />
+      <select class="select" id="cat-select">
+        <option value="">全部报表类型</option>
+        <option value="10-K">10-K (年报)</option>
+        <option value="10-Q">10-Q (季报)</option>
+        <option value="8-K_EarningsPress">8-K (业绩新闻稿)</option>
+        <option value="EarningsCallTranscript">Earnings Call (电话会纪要)</option>
+        <option value="20-F">20-F</option>
+        <option value="6-K_EarningsPress">6-K</option>
+        <option value="IPO_Filing">IPO S-1/F-1</option>
+      </select>
+    </div>
+
+    <div class="file-list" id="file-list">
+      <div class="file-row header">
+        <div>股票</div>
+        <div class="hide-sm">类型</div>
+        <div class="hide-sm">财年/期间</div>
+        <div>文件名</div>
+        <div class="hide-sm">大小</div>
+        <div style="text-align:right;">操作</div>
+      </div>
+      <div id="file-rows"></div>
+    </div>
+  </section>
+
+  <script>
+    const REPO_OWNER = "hiw0rld";
+    const REPO_NAME = "Fiscal_SEC_Report";
+    const BRANCH = "main";
+    const RAW_BASE = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}`;
+    const BLOB_BASE = `https://github.com/${REPO_OWNER}/${REPO_NAME}/blob/${BRANCH}`;
+
+    const params = new URLSearchParams(window.location.search);
+    const fileParam = params.get("file");
+    const tickerParam = params.get("ticker") || "";
+    const autoDownload = params.get("download") === "1";
+
+    let currentRawBlob = null;
+    let currentFileName = "";
+    let currentBlobUrl = null;
+
+    function humanSize(bytes) {
+      if (!bytes && bytes !== 0) return "";
+      if (bytes < 1024) return bytes + " B";
+      if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + " KB";
+      return (bytes / (1024 * 1024)).toFixed(2) + " MB";
+    }
+
+    function encodePath(relPath) {
+      return relPath.split("/").map(encodeURIComponent).join("/");
+    }
+
+    function triggerBlobDownload(blob, filename) {
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(() => {
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }, 1500);
+    }
+
+    // 清洗并增强 SEC EDGAR / Workiva iXBRL HTML，确保浏览器美观渲染且页内目录锚点可用
+    function prepareSecHtml(rawHtml, rawDirUrl) {
+      let html = rawHtml;
+
+      // 1. 剥离部分 8-K Exhibit 外层包裹的 SEC SGML <DOCUMENT>...<TEXT> 标签
+      const textStart = html.search(/<TEXT>/i);
+      if (textStart !== -1 && textStart < 600) {
+        html = html.slice(textStart + 6);
+        html = html.replace(/<\/TEXT>\s*<\/DOCUMENT>\s*$/i, "");
+      }
+
+      // 2. 剥离顶部 <?xml ... ?> 声明，按标准 HTML5 渲染模式解析
+      html = html.replace(/^\s*<\?xml[^>]*\?>/i, "");
+
+      // 3. 将相对路径图片 src="xxx.jpg" 补全为 GitHub Raw 同目录绝对地址（不注入 <base> 以免破坏 #anchor 页内目录跳转）
+      html = html.replace(
+        /(<img\b[^>]*?\bsrc\s*=\s*["'])(?!https?:|data:|blob:|\/\/|#)([^"']+)(["'])/gi,
+        (_, p1, relSrc, p3) => `${p1}${rawDirUrl}/${relSrc.replace(/^\.\//, "")}${p3}`
+      );
+
+      // 4. 注入隐藏 iXBRL 隐藏头与白底居中版式样式 + 页内锚点平滑跳转修复脚本
+      const injectedHead = `
+<meta charset="utf-8" />
+<style id="sec-reader-style">
+  ix\\:header, ix\\:hidden, ix\\:resources, ix\\:references, ix\\:tuple { display: none !important; }
+  [style*="display:none"], [style*="display: none"] { display: none !important; }
+  html { background: #e2e8f0; scroll-behavior: smooth; }
+  body {
+    background: #ffffff !important;
+    color: #0f172a;
+    max-width: 1080px;
+    margin: 18px auto !important;
+    padding: 32px 44px !important;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
+    border-radius: 6px;
+    overflow-x: auto;
+  }
+  table { max-width: 100%; }
+  @media print {
+    html, body { background: #fff !important; margin: 0 !important; padding: 0 !important; box-shadow: none !important; max-width: none !important; }
+  }
+</style>`;
+
+      if (/<head[^>]*>/i.test(html)) {
+        html = html.replace(/<head[^>]*>/i, (m) => m + injectedHead);
+      } else if (/<html[^>]*>/i.test(html)) {
+        html = html.replace(/<html[^>]*>/i, (m) => m + "<head>" + injectedHead + "</head>");
+      } else {
+        html = "<!DOCTYPE html><html><head>" + injectedHead + "</head><body>" + html + "</body></html>";
+      }
+      return html;
+    }
+
+    async function fetchWithProgress(url, onProgress) {
+      const resp = await fetch(url);
+      if (!resp.ok) {
+        throw new Error(`HTTP ${resp.status} — 未找到文件或网络异常`);
+      }
+      const total = parseInt(resp.headers.get("content-length") || "0", 10);
+      if (!resp.body) {
+        const buf = await resp.arrayBuffer();
+        return new Uint8Array(buf);
+      }
+      const reader = resp.body.getReader();
+      const chunks = [];
+      let loaded = 0;
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        chunks.push(value);
+        loaded += value.byteLength;
+        if (onProgress) onProgress(loaded, total);
+      }
+      const merged = new Uint8Array(loaded);
+      let offset = 0;
+      for (const c of chunks) {
+        merged.set(c, offset);
+        offset += c.byteLength;
+      }
+      return merged;
+    }
+
+    async function loadSingleFile(relPath) {
+      document.getElementById("viewer-wrap").style.display = "block";
+      const cleanPath = relPath.replace(/^\/+/, "");
+      const parts = cleanPath.split("/");
+      const ticker = parts[0] || "";
+      currentFileName = parts[parts.length - 1] || "filing.htm";
+      const ext = (currentFileName.split(".").pop() || "").toLowerCase();
+
+      document.title = `${ticker} — ${currentFileName}`;
+      document.getElementById("crumb-title").textContent = cleanPath;
+
+      const encoded = encodePath(cleanPath);
+      const rawUrl = `${RAW_BASE}/${encoded}`;
+      const blobGithubUrl = `${BLOB_BASE}/${encoded}`;
+      const rawDirUrl = rawUrl.substring(0, rawUrl.lastIndexOf("/"));
+
+      const btnRaw = document.getElementById("btn-raw");
+      btnRaw.href = rawUrl;
+      btnRaw.style.display = "inline-flex";
+
+      const btnGithub = document.getElementById("btn-github");
+      btnGithub.href = blobGithubUrl;
+      btnGithub.textContent = "GitHub 原页";
+
+      if (ticker) {
+        const btnBack = document.getElementById("btn-back-ticker");
+        btnBack.style.display = "inline-flex";
+        btnBack.textContent = `📂 ${ticker} 全部财报`;
+        btnBack.onclick = () => { window.location.href = `./?ticker=${encodeURIComponent(ticker)}`; };
+      }
+
+      const loadingText = document.getElementById("loading-text");
+      const progressFill = document.getElementById("progress-bar-fill");
+
+      try {
+        const bytes = await fetchWithProgress(rawUrl, (loaded, total) => {
+          if (total > 0) {
+            const pct = Math.min(100, Math.round((loaded / total) * 100));
+            progressFill.style.width = pct + "%";
+            loadingText.textContent = `正在加载财报 (${humanSize(loaded)} / ${humanSize(total)}, ${pct}%)...`;
+          } else {
+            loadingText.textContent = `正在加载财报 (${humanSize(loaded)})...`;
+          }
+        });
+
+        const badge = document.getElementById("badge-size");
+        badge.textContent = humanSize(bytes.byteLength);
+        badge.style.display = "inline-block";
+
+        // 保留原始字节供一键真下载
+        const mimeMap = {
+          htm: "text/html;charset=utf-8",
+          html: "text/html;charset=utf-8",
+          pdf: "application/pdf",
+          png: "image/png",
+          json: "application/json;charset=utf-8",
+          csv: "text/csv;charset=utf-8",
+          txt: "text/plain;charset=utf-8",
+        };
+        currentRawBlob = new Blob([bytes], { type: mimeMap[ext] || "application/octet-stream" });
+
+        const btnDl = document.getElementById("btn-download");
+        btnDl.style.display = "inline-flex";
+        btnDl.onclick = () => triggerBlobDownload(currentRawBlob, currentFileName);
+
+        if (ext === "htm" || ext === "html") {
+          loadingText.textContent = "正在解析并渲染财务报表排版...";
+          const rawText = new TextDecoder("utf-8").decode(bytes);
+          const enhancedHtml = prepareSecHtml(rawText, rawDirUrl);
+          const renderBlob = new Blob([enhancedHtml], { type: "text/html;charset=utf-8" });
+          currentBlobUrl = URL.createObjectURL(renderBlob);
+
+          const frame = document.getElementById("doc-frame");
+          frame.onload = () => {
+            document.getElementById("loading-overlay").style.display = "none";
+          };
+          frame.src = currentBlobUrl;
+
+          const btnPrint = document.getElementById("btn-print");
+          btnPrint.style.display = "inline-flex";
+          btnPrint.onclick = () => {
+            if (frame.contentWindow) frame.contentWindow.print();
+          };
+        } else if (ext === "pdf" || ext === "png") {
+          currentBlobUrl = URL.createObjectURL(currentRawBlob);
+          const frame = document.getElementById("doc-frame");
+          frame.onload = () => {
+            document.getElementById("loading-overlay").style.display = "none";
+          };
+          frame.src = currentBlobUrl;
+        } else {
+          const text = new TextDecoder("utf-8").decode(bytes);
+          document.getElementById("doc-frame").style.display = "none";
+          const tv = document.getElementById("text-viewer");
+          tv.style.display = "block";
+          document.getElementById("text-content").textContent = text;
+          document.getElementById("loading-overlay").style.display = "none";
+        }
+
+        if (autoDownload) {
+          triggerBlobDownload(currentRawBlob, currentFileName);
+        }
+      } catch (err) {
+        loadingText.textContent = `❌ 加载失败：${err.message}`;
+        progressFill.style.background = "#ef4444";
+      }
+    }
+
+    async function loadPortal() {
+      document.getElementById("portal-wrap").style.display = "block";
+      const statsEl = document.getElementById("portal-stats");
+      const pillsEl = document.getElementById("ticker-pills");
+      const rowsEl = document.getElementById("file-rows");
+      const searchInput = document.getElementById("search-input");
+      const catSelect = document.getElementById("cat-select");
+
+      let activeTicker = tickerParam.toUpperCase();
+      if (activeTicker) {
+        searchInput.value = activeTicker;
+      }
+
+      try {
+        const resp = await fetch(`${RAW_BASE}/manifest.json`);
+        const manifest = await resp.json();
+        const allFiles = manifest.files || [];
+        statsEl.textContent = `共覆盖 ${manifest.total_tickers} 只美股标的 · ${manifest.total_files.toLocaleString()} 份财报与纪要文件 · 总容量 ${manifest.total_size_human}（点击「在线阅读」即可直接渲染 HTML 报表）`;
+
+        const tickers = Array.from(new Set(allFiles.map(f => f.ticker))).sort();
+        const allPill = document.createElement("button");
+        allPill.className = "pill" + (!activeTicker ? " active" : "");
+        allPill.textContent = `全部 (${tickers.length})`;
+        allPill.onclick = () => {
+          activeTicker = "";
+          searchInput.value = "";
+          updatePills();
+          renderRows();
+        };
+        pillsEl.appendChild(allPill);
+
+        const pillBtns = [{ tk: "", el: allPill }];
+        for (const tk of tickers) {
+          const b = document.createElement("button");
+          b.className = "pill" + (activeTicker === tk ? " active" : "");
+          b.textContent = tk;
+          b.onclick = () => {
+            activeTicker = tk;
+            searchInput.value = tk;
+            updatePills();
+            renderRows();
+          };
+          pillsEl.appendChild(b);
+          pillBtns.push({ tk, el: b });
+        }
+
+        function updatePills() {
+          for (const p of pillBtns) {
+            p.el.classList.toggle("active", p.tk === activeTicker);
+          }
+        }
+
+        async function directSave(relPath, fileName, btnEl) {
+          const orig = btnEl.textContent;
+          btnEl.textContent = "下载中...";
+          try {
+            const r = await fetch(`${RAW_BASE}/${encodePath(relPath)}`);
+            const b = await r.blob();
+            triggerBlobDownload(b, fileName);
+          } finally {
+            btnEl.textContent = orig;
+          }
+        }
+        window.__directSave = directSave;
+
+        function renderRows() {
+          const q = searchInput.value.trim().toLowerCase();
+          const cat = catSelect.value;
+          const terms = q ? q.split(/\s+/) : [];
+
+          const matched = [];
+          for (let i = 0; i < allFiles.length; i++) {
+            const f = allFiles[i];
+            if (activeTicker && f.ticker !== activeTicker) continue;
+            if (cat && f.category !== cat) continue;
+            if (terms.length > 0) {
+              const hay = `${f.ticker} ${f.category} ${f.period} ${f.file_name}`.toLowerCase();
+              let ok = true;
+              for (const t of terms) {
+                if (!hay.includes(t)) { ok = false; break; }
+              }
+              if (!ok) continue;
+            }
+            matched.push(f);
+            if (matched.length >= 300) break;
+          }
+
+          if (matched.length === 0) {
+            rowsEl.innerHTML = `<div style="padding:28px;text-align:center;color:#64748b;">未找到匹配的财报文件</div>`;
+            return;
+          }
+
+          rowsEl.innerHTML = matched.map(f => {
+            const viewHref = `./?file=${encodePath(f.rel_path)}`;
+            const safeRel = f.rel_path.replace(/'/g, "\\'");
+            const safeFn = f.file_name.replace(/'/g, "\\'");
+            return `
+              <div class="file-row">
+                <div class="tk-tag">${f.ticker}</div>
+                <div class="hide-sm"><span class="cat-tag">${f.category}</span></div>
+                <div class="hide-sm">${f.period}</div>
+                <div class="fn-cell" title="${f.rel_path}">${f.file_name}</div>
+                <div class="hide-sm" style="color:#64748b;">${humanSize(f.size_bytes)}</div>
+                <div class="row-actions">
+                  <a class="mini-btn render" href="${viewHref}">🌐 在线阅读</a>
+                  <button class="mini-btn" onclick="window.__directSave('${safeRel}','${safeFn}',this)">⬇️ 下载</button>
+                </div>
+              </div>`;
+          }).join("");
+        }
+
+        searchInput.addEventListener("input", () => {
+          const val = searchInput.value.trim().toUpperCase();
+          if (activeTicker && val !== activeTicker) {
+            activeTicker = "";
+            updatePills();
+          }
+          renderRows();
+        });
+        catSelect.addEventListener("change", renderRows);
+
+        renderRows();
+      } catch (e) {
+        statsEl.textContent = "加载索引失败：" + e.message;
+      }
+    }
+
+    if (fileParam) {
+      loadSingleFile(fileParam);
+    } else {
+      loadPortal();
+    }
+  </script>
+</body>
+</html>
