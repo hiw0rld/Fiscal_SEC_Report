@@ -1,0 +1,242 @@
+TSMC (TSM) Q3 FY2026 — AUDITABLE FINANCIAL STATEMENTS WORKPAPER
+================================================================
+Analysis date: 2026-10-24
+Quarter ended: 2026-09-30
+Release date: 2026-10-15
+Fiscal convention: TSMC fiscal year = calendar year; Q3 FY2026 = CY2026 Q3
+Primary accounting basis: TIFRS, consolidated
+Primary currency/unit: NT$ million, except per-share and percentage data
+USD presentation: company-reported USD figures where available; otherwise [Derived] at Q3 average revenue FX
+Q3 average revenue FX [Derived]: NT$1,494,243m / US$46.72bn = NT$31.9821 per US$1
+ADR ratio: 1 ADR = 5 ordinary shares
+
+SOURCE REGISTER
+---------------
+[S1] Company EX-99.1 earnings press release:
+     8-K_2026_Q3_ReleaseDate_2026-10-15.htm
+[S2] SEC Form 6-K shell filed 2026-10-15 (local folder named 10-Q; this is not a Form 10-Q):
+     ../../10-Q/2026_Q3/10-Q_2026_Q3_ReleaseDate_2026-10-15.htm
+[S3] Q3 FY2026 earnings-call transcript:
+     ../../EarningsCallTranscript/2026_Q3/EarningsCall_TSM_2026_Q3.txt
+[S4] FMP standardized statements, verified 2026-10-24:
+     ../../log/TSM_FMP_Verify_2026Q3.json
+[S5] FMP API quarterly history fetched 2026-10-24 for rules 17/18 trend tests
+[S6] Semiconductor-cycle reference:
+     ../../../../Industry Analyze Report/semiconductor/20260728/extracted_metrics.json
+
+IMPORTANT SCOPE LIMITATION
+--------------------------
+The local file under 10-Q/2026_Q3 is a Form 6-K cover page and exhibit index, not a full Form 10-Q.
+It contains no complete financial statements or Notes. Therefore P0/P1 note items (contingencies,
+subsequent events, debt maturities, revenue-recognition changes) cannot be audited from a local 10-Q.
+No number below is invented to fill that gap.
+
+HEADLINE ANCHOR — COMPANY REPORTED [S1]
+---------------------------------------
+Revenue:                    NT$1,494,243m | US$46.72bn
+Net income:                   NT$763,064m | [Derived] US$23.86bn
+Diluted EPS, ordinary share:       NT$29.43
+Diluted EPS, ADR:                    US$4.60
+Gross margin:                           66.4%
+Operating margin:                       58.7%
+Net margin:                             51.1%
+Revenue YoY:                    +50.9% (NT$ reported currency)
+Revenue YoY:                    +41.2% (USD reported currency)
+Revenue QoQ:                    +17.6% (NT$ reported currency)
+Revenue QoQ:                    +16.2% (USD reported currency)
+Net income / EPS YoY:           +68.7% (NT$ reported currency)
+Net income QoQ:                  +8.0% (NT$ reported currency)
+
+CONDENSED INCOME STATEMENT — COMPANY REPORTED [S1]
+--------------------------------------------------
+NT$ million except EPS               Q3 FY26      Q2 FY26      Q3 FY25       YoY       QoQ
+Net sales                           1,494,243     1,270,381       989,918     +50.9%    +17.6%
+Gross profit                          992,379       860,311       588,543     +68.6%    +15.4%
+Income from operations                876,445       766,603       500,685     +75.0%    +14.3%
+Income before tax                     911,039       862,430       525,369     +73.4%     +5.6%
+Net income                            763,064       706,562       452,302     +68.7%     +8.0%
+Diluted EPS (NT$)                       29.43         27.25         17.44     +68.7%     +8.0%
+Weighted avg. shares (million)         25,932        25,932*       25,930
+
+*Q2 weighted shares shown as unchanged for EPS bridge purposes; the Q3 release explicitly discloses
+ Q3 25,932m and Q3 FY25 25,930m. Q2 exact shares are not separately disclosed in [S1].
+
+INCOME STATEMENT DETAIL — FMP STANDARDIZED, CROSS-CHECK ONLY [S4]
+-----------------------------------------------------------------
+NT$ million                           Q3 FY26      Company [S1]     Difference
+Revenue                              1,493,426        1,494,243       -0.05%
+Cost of revenue                        501,590              N/D          N/A
+Gross profit                           991,836          992,379       -0.05%
+R&D expense                             88,930              N/D          N/A
+SG&A expense                            27,442              N/D          N/A
+Operating income                       875,464          876,445       -0.11%
+Net income                             762,647          763,064       -0.05%
+EBITDA                               1,095,548              N/D          N/A
+D&A                                    220,084              N/D          N/A
+
+Conclusion: FMP headline differences are all <0.2%; company [S1] remains the primary source.
+FMP EPS is not used because its ordinary-share/ADR normalization is unsuitable for TSM.
+
+MARGIN AND EARNINGS-QUALITY BRIDGE
+----------------------------------
+Metric                                      Q3 FY26
+Gross margin [S1]                              66.4%
+Operating margin [S1]                          58.7%
+Net margin [S1]                                51.1%
+Total operating expenses / revenue [S3]         7.8%
+Pretax non-operating income [Derived]       NT$34,594m
+Pretax non-operating income / pretax NI          3.8%
+Effective tax expense [Derived]             NT$147,975m
+Effective tax rate [Derived]                    16.2%
+CFO / net income [FMP/company]                  1.25x
+
+Pretax non-operating calculation: 911,039 - 876,445 = NT$34,594m.
+It is below the 20% materiality trigger in rule 2; Q3 earnings are primarily operating, not driven
+by a large non-operating gain. No separate non-GAAP reconciliation was provided by the company.
+
+CASH FLOW — FMP STANDARDIZED [S4], WITH TRANSCRIPT CHECK [S3]
+--------------------------------------------------------------
+NT$ million / USD equivalent              Q3 FY26
+Operating cash flow (FMP exact)             951,760 | [Derived] US$29.76bn
+CapEx (FMP exact)                            441,631 | [Derived] US$13.81bn
+CapEx (company call)                     about 443,000 | company stated US$13.8bn
+Free cash flow (CFO - CapEx)                 510,130 | [Derived] US$15.95bn
+D&A                                           220,084 | [Derived] US$6.88bn
+Dividends paid [S3]                       about 156,000 | [Derived] US$4.88bn
+
+Transcript [S3] says "about NT$920bn" CFO, while FMP reports NT$951,760m; difference is 3.3%.
+Because the transcript value is approximate and the FMP cash-flow statement is exact and internally
+reconciles, trend calculations use NT$951,760m and explicitly retain this discrepancy.
+
+BALANCE SHEET — FMP STANDARDIZED [S4]
+-------------------------------------
+NT$ million / USD equivalent              2026-09-30
+Cash and equivalents                        3,613,758 | [Derived] US$112.99bn
+Short-term investments                        394,198 | [Derived] US$12.33bn
+Cash + short-term investments                4,007,955 | [Derived] US$125.32bn
+Total debt                                     981,304 | [Derived] US$30.68bn
+Net cash                                      3,026,652 | [Derived] US$94.64bn
+Inventory                                       426,792 | [Derived] US$13.34bn
+Accounts receivable                             482,471 | [Derived] US$15.09bn
+Total equity                                  6,982,182 | [Derived] US$218.31bn
+Goodwill / intangibles                              N/D
+
+Company-call anchor [S3]: cash + marketable securities approximately NT$4.0tn / US$126bn;
+ending cash approximately NT$3.6tn. These agree with FMP within rounding.
+
+TECHNOLOGY / PLATFORM MIX — COMPANY [S1][S3]
+---------------------------------------------
+Wafer revenue by node              Q3 FY26    Q2 FY26    QoQ direction
+2nm                                      8%          3%    +5pp
+3nm                                     33%         30%    +3pp
+5nm                                     28%         33%    -5pp
+7nm                                     10%         11%    -1pp
+Advanced (7nm and below)                79%         77%    +2pp
+
+Revenue by platform               Q3 mix      QoQ growth
+HPC                                     68%          +22%
+Smartphone                              21%          +10%
+IoT                                      4%           +5%
+Automotive                               4%          +23%
+DCE                                      1%          -12%
+
+INVENTORY / WORKING CAPITAL
+---------------------------
+Metric                              Q3 FY25    Q1 FY26    Q2 FY26    Q3 FY26
+Inventory days [S3]                     N/D          80          87          82
+AR days [S3]                            N/D          26          29          28
+Inventory / quarterly revenue [S5]     29.2%       27.5%       30.3%       28.6%
+AR / quarterly revenue [S5]            31.1%       32.0%       34.7%       32.3%
+
+Q3 inventory increased 47.8% YoY; revenue increased 50.9% YoY and FMP COGS increased about 25.0%.
+Inventory growth exceeds COGS growth by 22.8pp, below the rule-9 30pp warning threshold.
+Inventory/revenue and inventory days both fell QoQ, so current evidence does not show accumulation.
+AR increased 56.7% YoY, 5.8pp faster than revenue; this reaches the rule-9 watch threshold, but AR
+days improved by one day QoQ, so it is a monitoring item rather than confirmed collection stress.
+
+CAPITAL INTENSITY / RETURNS
+---------------------------
+Metric                                          Value
+Q3 CapEx / revenue                              29.6%
+TTM CapEx / TTM revenue [S5]                    33.4%
+Q3 OCF / CapEx                                   2.16x
+TTM CapEx / TTM D&A [S5]                         2.22x
+Debt / TTM EBITDA [S5]                           0.26x
+Indicative TTM ROIC [Derived]                    ~55%
+Indicative incremental ROIC YoY [Derived]        >100%
+
+ROIC assumptions: TTM NOPAT = TTM operating income × (1 - approximate 17% tax rate);
+invested capital = equity + debt - cash equivalents. These are indicative calculations because no
+quarterly Analysis.json key_ratios file exists. Both are well above an 8%-10% WACC reference.
+
+RULE 17 — HIGH-GROWTH TOP WARNING CASCADE [S5]
+----------------------------------------------
+Period     Revenue YoY   OCF YoY   OCF/CapEx   FCF YoY   EBITDA YoY
+Q2 FY25         +38.6%     +31.6%       1.66x     +14.8%       +44.4%
+Q3 FY25         +30.3%      +8.9%       1.48x     -24.8%       +24.5%
+Q4 FY25         +20.5%     +17.0%       2.01x     +41.0%       +21.8%
+Q1 FY26         +35.1%     +11.7%       1.99x     +18.7%       +40.6%
+Q2 FY26         +36.0%     +57.6%       1.57x     +44.0%       +55.4%
+Q3 FY26         +50.9%    +123.0%       2.16x    +268.6%       +58.5%
+
+Cascade verdict: "全面健康" for cash flow and demand. OCF YoY and revenue YoY accelerated,
+OCF/CapEx recovered above 2x, and FCF remained positive and expanded. The exception is the leading
+margin signal: GPM moved 66.2% -> 67.7% -> 66.4%, and Q4 midpoint guidance is 66.0%; therefore the
+profitability second derivative is negative even though the cash-flow cascade has not warned.
+
+RULE 18 — 19-INDICATOR / FIVE-CATEGORY CONVERGENCE [S5]
+--------------------------------------------------------
+Category 2 Growth/demand:       NOT TRIGGERED — Q3 single-quarter and TTM revenue YoY accelerated.
+Category 3 Profitability:       TRIGGERED/WATCH — NI and EBITDA rose, but GPM peaked in Q2 and Q4
+                                midpoint guidance is below Q3 actual.
+Category 4 Cash-flow quality:   NOT TRIGGERED — OCF and FCF absolute values and YoY accelerated.
+Category 5 CapEx intensity:     NOT TRIGGERED — OCF/CapEx 2.16x; TTM CapEx YoY still accelerated.
+Category 6 Working capital/debt:NOT TRIGGERED — inventory/revenue fell QoQ; debt/EBITDA fell to 0.26x.
+
+Convergence result: 1/5 financial categories triggered. No multi-dimensional top confirmation.
+Market-price reference is discussed in the analysis log; it does not change the financial count.
+
+TTM TREND
+---------
+Period       TTM revenue YoY     TTM CapEx YoY
+Q1 FY26             +30.7%              +17.4%
+Q2 FY26             +30.6%              +24.8%
+Q3 FY26             +36.1%              +28.9%
+
+SEMICONDUCTOR CYCLE POSITION — RULE 16 [S6]
+--------------------------------------------
+TSM 10-year GPM reference: min 47.6%, 25th 53.0%, median 54.3%, 75th 59.0%, max 67.7%.
+Q3 FY26 GPM 66.4% is above the 75th percentile threshold and close to the 10-year maximum.
+The reference labels Q2 FY26 GPM 67.7% as approximately the 96th percentile. A precise Q3 percentile
+is not in the source, so none is fabricated. Classification: AI-led structural expansion,
+middle-to-late stage, with cyclical-profit normalization risk.
+
+FORWARD GUIDANCE — COMPANY [S1][S3]
+-----------------------------------
+Q4 FY2026 revenue:               US$52.3bn-US$54.3bn
+Q4 midpoint growth:              +14% QoQ / +58% YoY (USD, company)
+FX assumption:                   NT$31.8 / US$1
+Q4 gross margin:                 65.0%-67.0%
+Q4 operating margin:             56.5%-58.5%
+FY2026 revenue growth:           about +44% YoY (USD; raised from slightly above 40%)
+FY2026 CapEx:                    US$60bn-US$64bn (reiterated)
+2026-2028 CapEx:                 "even more significantly higher" than prior three years; no amount
+
+MATHEMATICAL SELF-CHECKS
+------------------------
+[PASS] Company EPS × shares: NT$29.43 × 25,932m = NT$763,179m vs NI NT$763,064m; 0.02% difference.
+[PASS] FMP Revenue - COGS = GP: NT$1,493,426m - NT$501,590m = NT$991,836m.
+[PASS] FMP GP - R&D - SG&A = OI: NT$991,836m - 88,930m - 27,442m = NT$875,464m.
+[PASS] FMP CFO - CapEx = FCF: NT$951,760m - NT$441,631m = NT$510,130m.
+[PASS] FMP/company headline differences all <0.2%.
+
+UNAVAILABLE / N.A. ITEMS — DO NOT INFER
+----------------------------------------
+- Full 10-Q Notes, P0/P1 risk notes: unavailable; local "10-Q" is a 6-K cover only.
+- Stock-based compensation detail and SBC-adjusted FCF: not disclosed in supplied materials/FMP.
+- Useful-life policy change and quantified depreciation benefit: not disclosed in supplied materials.
+- Goodwill/intangible balances: not provided by FMP verification output.
+- Book-to-bill: not a standard foundry disclosure and not provided.
+- Exact CoWoS capacity: management disclosed shortage and roadmap, but no capacity number.
+- SEC Form 4 insider trades: not applicable in the same way to TSMC, a Taiwan foreign private issuer
+  reporting under Form 20-F/6-K; see analysis log for scope explanation.

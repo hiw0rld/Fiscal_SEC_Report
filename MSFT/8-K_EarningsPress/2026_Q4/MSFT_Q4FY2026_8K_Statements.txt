@@ -1,0 +1,316 @@
+================================================================================
+  MSFT Q4 FY2026 — 8-K Earnings Press Release Data Extraction
+  Period: Three Months Ended June 30, 2026
+  Release Date: 2026-07-29
+  Currency: USD (In millions, except per share data)
+  Source: 8-K EX-99.1
+================================================================================
+
+================================================================================
+  INCOME STATEMENT (GAAP) — Three Months Ended June 30
+================================================================================
+                                          Q4 FY2026    Q4 FY2025    YoY%
+  Revenue:
+    Product                                 17,234       17,136     +0.6%
+    Service and other                       72,773       59,305    +22.7%
+    Total revenue                           90,007       76,441    +17.7%
+
+  Cost of revenue:
+    Product                                  2,938        3,314    -11.3%
+    Service and other                       26,587       20,700    +28.4%
+    Total cost of revenue                   29,525       24,014    +22.9%
+
+  Gross margin                              60,482       52,427    +15.4%
+    GPM%                                     67.2%        68.6%    -1.4pp
+
+  Operating expenses:
+    Research and development                 9,997        8,829    +13.2%
+    Sales and marketing                      7,595        7,285     +4.3%
+    General and administrative               2,287        1,990    +14.9%
+    Total operating expenses                19,879       18,104     +9.8%
+
+  Operating income                          40,603       34,323    +18.3%
+    OPM%                                     45.1%        44.9%    +0.2pp
+
+  Other income (expense), net                3,444       (1,707)     N/M
+
+  Income before income taxes                44,047       32,616    +35.1%
+  Provision for income taxes                 8,281        5,383    +53.8%
+    ETR%                                     18.8%        16.5%    +2.3pp
+  Net income                                35,766       27,233    +31.3%
+    NM%                                      39.7%        35.6%    +4.1pp
+
+  Earnings per share:
+    Basic                                    $4.82        $3.66    +31.7%
+    Diluted                                  $4.81        $3.65    +31.8%
+
+  Weighted average shares outstanding:
+    Basic                                    7,427        7,432     -0.1%
+    Diluted                                  7,443        7,461     -0.2%
+
+================================================================================
+  NON-GAAP ADJUSTMENTS (OpenAI Impact) — Three Months
+================================================================================
+                                          Q4 FY2026    Q4 FY2025
+  GAAP Net Income                           35,766       27,233
+  Impact from investments in OpenAI           (480)       1,575
+  Non-GAAP Net Income                       35,286       28,808
+    Non-GAAP NI YoY%                                     +22.5%
+
+  GAAP Diluted EPS                           $4.81        $3.65
+  Impact from investments in OpenAI         ($0.07)       $0.21
+  Non-GAAP Diluted EPS                      $4.74        $3.86
+    Non-GAAP EPS YoY%                                    +22.8%
+
+  Discrete Items in Q4 FY2026 (net benefit $0.27/share):
+    + $3.2B gain from investment in Anthropic
+    + Lower-than-expected VRP expenses
+    - Severance expense
+    - Impairment charges in XBOX
+
+================================================================================
+  INCOME STATEMENT (GAAP) — Twelve Months Ended June 30
+================================================================================
+                                          FY2026       FY2025       YoY%
+  Revenue:
+    Product                                 64,696       63,946     +1.2%
+    Service and other                      267,143      217,778    +22.7%
+    Total revenue                          331,839      281,724    +17.8%
+
+  Cost of revenue:
+    Product                                 12,098       13,501    -10.4%
+    Service and other                       94,276       74,330    +26.8%
+    Total cost of revenue                  106,374       87,831    +21.1%
+
+  Gross margin                             225,465      193,893    +16.3%
+    GPM%                                     67.9%        68.8%    -0.9pp
+
+  Operating expenses:
+    Research and development                35,562       32,488     +9.5%
+    Sales and marketing                     26,710       25,654     +4.1%
+    General and administrative               7,956        7,223    +10.1%
+    Total operating expenses                70,228       65,365     +7.4%
+
+  Operating income                         155,237      128,528    +20.8%
+    OPM%                                     46.8%        45.6%    +1.2pp
+
+  Other income (expense), net               10,697       (4,901)     N/M
+  Income before income taxes               165,934      123,627    +34.2%
+  Provision for income taxes                32,185       21,795    +47.7%
+    ETR%                                     19.4%        17.6%    +1.8pp
+  Net income                               133,749      101,832    +31.3%
+    NM%                                      40.3%        36.1%    +4.2pp
+
+  Earnings per share:
+    Basic                                   $18.00       $13.70    +31.4%
+    Diluted                                 $17.95       $13.64    +31.6%
+
+  Non-GAAP FY Adjustments (OpenAI):
+    FY2026: +$4,963M NI / +$0.67 EPS (net gain)
+    FY2025: -$3,620M NI / -$0.49 EPS (net loss)
+    Non-GAAP FY2026 NI: $128,786M  |  Non-GAAP FY2025 NI: $105,452M  |  YoY: +22.1%
+    Non-GAAP FY2026 EPS: $17.28    |  Non-GAAP FY2025 EPS: $14.13    |  YoY: +22.3%
+
+================================================================================
+  BALANCE SHEET — As of June 30
+================================================================================
+                                          Jun 2026     Jun 2025     YoY%
+  Assets
+  Current assets:
+    Cash and cash equivalents               20,935       30,242    -30.8%
+    Short-term investments                  55,908       64,323    -13.1%
+    Total cash + ST investments             76,843       94,565    -18.7%
+    Accounts receivable, net                80,876       69,905    +15.7%
+    Inventories                              1,397          938    +48.9%
+    Other current assets                    48,594       25,723    +88.9%
+    Total current assets                   207,710      191,131     +8.7%
+
+  Non-current assets:
+    PP&E, net                              313,076      204,966    +52.7%
+    Operating lease ROU assets              24,177       24,823     -2.6%
+    Equity and other investments            36,348       15,405   +136.0%
+    Goodwill                               119,651      119,509     +0.1%
+    Intangible assets, net                  18,609       22,604    -17.7%
+    Other long-term assets                  38,805       40,565     -4.3%
+
+  Total assets                             758,376      619,003    +22.5%
+
+  Liabilities
+  Current liabilities:
+    Accounts payable                        42,416       27,724    +53.0%
+    Current portion of LT debt               9,227        2,999   +207.7%
+    Accrued compensation                    14,945       13,709     +9.0%
+    Short-term income taxes                  2,534        7,211    -64.9%
+    Short-term unearned revenue             72,965       64,555    +13.0%
+    Other current liabilities               26,738       25,020     +6.9%
+    Total current liabilities              168,825      141,218    +19.5%
+
+  Non-current liabilities:
+    Long-term debt                          31,067       40,152    -22.6%
+    Long-term income taxes                  28,647       25,986    +10.2%
+    Long-term unearned revenue               2,747        2,710     +1.4%
+    Deferred income taxes                    3,054        2,835     +7.7%
+    Operating lease liabilities             16,532       17,437     -5.2%
+    Other long-term liabilities             65,117       45,186    +44.1%
+    Total liabilities                      315,989      275,524    +14.7%
+
+  Stockholders' equity:
+    Common stock and paid-in capital       117,406      109,095     +7.6%
+    Retained earnings                      328,265      237,731    +38.1%
+    AOCI                                    (3,284)      (3,347)    -1.9%
+    Total stockholders' equity             442,387      343,479    +28.8%
+
+  Total liabilities + equity               758,376      619,003    +22.5%
+
+================================================================================
+  CASH FLOW STATEMENT — Three Months & Twelve Months Ended June 30
+================================================================================
+                                      Q4FY26   Q4FY25   FY2026   FY2025
+  Operations:
+  Net income                          35,766   27,233  133,749  101,832
+  D&A and other                       11,022    9,317   38,534   29,433
+  Stock-based compensation             3,122    3,073   12,405   11,974
+  Net (gains)/losses investments      (3,743)   1,942  (11,047)   5,329
+  Deferred income taxes                4,650   (2,221)  14,189   (7,056)
+  Changes in AR                      (21,084) (16,179) (12,737) (10,581)
+  Changes in inventory                  (178)     (81)    (461)     309
+  Changes in other CA                 (2,842)  (3,686)  (2,627)  (3,044)
+  Changes in other LT assets          (1,350)     418   (3,964)  (2,950)
+  Changes in AP                        2,365     (652)   5,268      569
+  Changes in unearned revenue         22,428   18,361    9,361    5,438
+  Changes in income taxes               (307)   1,043   (1,875)     (38)
+  Changes in other CL                  7,013    5,346    6,847    5,922
+  Changes in other LT liab            (1,421)  (1,267)  (4,707)    (975)
+  Net cash from operations            55,441   42,647  182,935  136,162
+
+  Financing:
+  Repayments of debt (90d)                 0        0        0   (5,746)
+  Repayments of debt                       0        0   (3,000)  (3,216)
+  Common stock issued                    520      548    2,009    2,056
+  Common stock repurchased            (4,579)  (4,546) (22,271) (18,420)
+  Common stock dividends paid         (6,758)  (6,169) (26,445) (24,082)
+  Other, net                            (962)    (677)  (2,839)  (2,291)
+  Net cash used in financing         (11,779) (10,844) (52,546) (51,699)
+
+  Investing:
+  Additions to PP&E (CapEx)          (35,802) (17,079)(115,948) (64,551)
+  Acquisitions + intangibles            (452)  (1,743)  (1,743)  (5,978)
+  Purchases of investments           (18,829) (21,631) (58,351) (29,775)
+  Maturities of investments            4,181    4,618   34,605   16,079
+  Sales of investments                 6,487    2,621   21,798    9,309
+  Other, net                         (10,416)   2,642  (19,861)   2,317
+  Net cash used in investing         (54,831) (30,572)(139,500) (72,599)
+
+  FX effect                               (1)     183     (196)      63
+  Net change in cash                (11,170)   1,414   (9,307)  11,927
+
+================================================================================
+  SEGMENT DATA — Three Months Ended June 30
+================================================================================
+  Productivity and Business Processes   Q4FY26   Q4FY25     YoY%
+    Revenue                             37,847   33,112   +14.3%
+    Cost of revenue                      6,989    6,042   +15.7%
+    Operating expenses                   8,958    8,077   +10.9%
+    Operating income                    21,900   18,993   +15.3%
+    OPM%                                 57.9%    57.4%   +0.5pp
+
+  Intelligent Cloud                     Q4FY26   Q4FY25     YoY%
+    Revenue                             39,306   29,878   +31.5%
+    Cost of revenue                     16,876   11,845   +42.5%
+    Operating expenses                   6,475    5,893    +9.9%
+    Operating income                    15,955   12,140   +31.4%
+    OPM%                                 40.6%    40.6%   +0.0pp
+
+  More Personal Computing               Q4FY26   Q4FY25     YoY%
+    Revenue                             12,854   13,451    -4.4%
+    Cost of revenue                      5,660    6,127    -7.6%
+    Operating expenses                   4,446    4,134    +7.5%
+    Operating income                     2,748    3,190   -13.9%
+    OPM%                                 21.4%    23.7%   -2.3pp
+
+================================================================================
+  SEGMENT DATA — Twelve Months Ended June 30
+================================================================================
+  Productivity and Business Processes   FY2026   FY2025     YoY%
+    Revenue                            139,996  120,810   +15.9%
+    Cost of revenue                     25,017   22,422   +11.6%
+    Operating expenses                  31,100   28,615    +8.7%
+    Operating income                    83,879   69,773   +20.2%
+    OPM%                                 59.9%    57.8%   +2.1pp
+
+  Intelligent Cloud                     FY2026   FY2025     YoY%
+    Revenue                            137,791  106,265   +29.7%
+    Cost of revenue                     57,876   40,171   +44.1%
+    Operating expenses                  22,943   21,505    +6.7%
+    Operating income                    56,972   44,589   +27.8%
+    OPM%                                 41.3%    42.0%   -0.7pp
+
+  More Personal Computing               FY2026   FY2025     YoY%
+    Revenue                             54,052   54,649    -1.1%
+    Cost of revenue                     23,481   25,238    -7.0%
+    Operating expenses                  16,185   15,245    +6.2%
+    Operating income                    14,386   14,166    +1.6%
+    OPM%                                 26.6%    25.9%   +0.7pp
+
+================================================================================
+  SELECTED PRODUCT/SERVICE REVENUE — Q4 Constant Currency Reconciliation
+================================================================================
+                                          YoY% (GAAP)  CC Impact  YoY% (CC)
+  Microsoft Cloud revenue                    27%         0%         27%
+  Commercial remaining perf. obligation      84%         0%         84%
+  M365 Commercial cloud revenue              14%         0%         14%
+  M365 Consumer cloud revenue                24%        (2)%        22%
+  LinkedIn revenue                           12%        (2)%        10%
+  Dynamics 365 revenue                       13%        (1)%        12%
+  Azure and other cloud services rev.        43%         0%         43%
+  Windows OEM and Devices revenue            (7)%        0%        (7)%
+  XBOX content and services revenue         (10)%        0%       (10)%
+  Search ad rev ex-TAC                       10%        (1)%         9%
+
+================================================================================
+  KEY RATIOS & DERIVED METRICS
+================================================================================
+  Q4 FY2026:
+    GPM: 67.2%  |  OPM: 45.1%  |  NM: 39.7%  |  Non-GAAP NM: 39.2%
+    R&D/Rev: 11.1%  |  SG&A/Rev: 8.4%  |  G&A/Rev: 2.5%
+    ETR: 18.8%
+
+    CFO: $55,441M  |  CapEx: $35,802M  |  FCF: $19,639M
+    FCF Margin: 21.8%  |  CapEx/Rev: 39.8%
+    CFO/NI: 1.55x  |  SBC/Rev: 3.5%
+    SBC-Adj FCF: $16,517M  |  SBC-Adj FCF Margin: 18.4%
+
+    DSO: 80.9 days (vs 82.3 days PY)
+    D&A: $11,022M  |  CapEx/D&A: 3.25x
+
+    Operating Leverage: 1.03x (OI YoY% / Rev YoY%)
+
+  FY2026:
+    GPM: 67.9%  |  OPM: 46.8%  |  NM: 40.3%  |  Non-GAAP NM: 38.8%
+    CapEx: $115,948M  |  CapEx/Rev: 34.9%
+    FCF: $66,987M  |  FCF Margin: 20.2%
+    CFO/NI: 1.37x
+    SBC: $12,405M  |  SBC/Rev: 3.7%
+    SBC-Adj FCF: $54,582M  |  SBC-Adj FCF Margin: 16.4%
+    D&A: $38,534M  |  CapEx/D&A: 3.01x
+
+  Balance Sheet (时点 Jun 30, 2026):
+    Total Debt: $40,294M ($9,227M current + $31,067M LT)
+    Net Cash: $36,549M ($76,843M cash+ST inv - $40,294M debt)
+    D/E: 9.1%
+    GW+Intangibles: $138,260M  |  GW+Intang/Equity: 31.3%
+    PP&E: $313,076M (+52.7% YoY)
+
+  ROIC (FY2026):
+    NOPAT = OI × (1-ETR) = $155,237 × 0.806 = $125,121M
+    Invested Capital = Equity + Debt - Cash = $442,387 + $40,294 - $20,935 = $461,746M
+    ROIC = 27.1%
+    Prior Year ROIC = 29.7% (NOPAT $105,907M / IC $356,388M)
+    Incremental ROIC = ΔNOPAT / ΔIC = $19,214M / $105,358M = 18.2%
+
+  Shareholder Return (FY2026):
+    Buybacks: $22,271M  |  Dividends: $26,445M  |  Stock Issued: $2,009M
+    Net Return: $46,707M
+    Diluted Shares: 7,443M → 7,461M PY = net -18M (-0.24% anti-dilutive)
+
+================================================================================

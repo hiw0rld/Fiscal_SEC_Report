@@ -1,0 +1,400 @@
+Adobe Inc. (ADBE) — Q3 FY2026 8-K Statements
+Source: 8-K EX-99.1 (adbeex991q326.htm), release date 2026-09-10
+Period: Three Months Ended Aug. 28, 2026 (fiscal Q3 FY2026; FY2026 ends Nov. 27, 2026)
+Currency: USD (in millions, except per share data; unaudited)
+Cross-verification: fiscal_data_verify.py ADBE --quarter 2026-Q3 → 4/4 math checks passed
+Notes/Footnotes: N/A (8-K Earnings Press has no Notes; 10-Q for quarter ended Aug 28 2026 not yet filed as of 2026-09-20)
+
+== Headline Anchors (from 8-K press release text; used to validate table extraction) ==  [确认]
+Total revenue: $6.76B, +13% YoY as reported (USD) / +12% constant currency (CC)
+GAAP diluted EPS: $4.62 | Non-GAAP diluted EPS: $6.13
+GAAP operating income: $2.35B | Non-GAAP operating income: $2.97B
+GAAP net income: $1.83B | Non-GAAP net income: $2.42B
+Cash flows from operations: $2.52B (Q3 record)
+Total Adobe ending ARR: $27.50B (+11.2% YoY, per CFO prepared remarks)
+RPO: $22.16B (+8% YoY); cRPO: 67% of RPO (+9% YoY, both USD and CC)
+Share repurchases: ~9.5 million shares
+AI-first ending ARR: >$650M, +>150% YoY
+MAU: >1 billion total (+>20% YoY); creative premium MAU >100M (+>70% YoY)
+
+== Customer Group Revenue ==  [确认]
+Metric | Q3 FY2026 | YoY (USD) | YoY (CC)
+Total Customer Group subscription revenue | 6,560 | +14% | +13%
+Business Professionals & Consumers (BP&C) subscription revenue | 1,910 | +16% | +15%
+Creative & Marketing Professionals (C&MP) subscription revenue | 4,650 | +13% | +12%
+
+== Income Statement (GAAP) — Three Months ==  [确认]
+Metric | Q3 FY2026 | Q3 FY2025 | YoY
+Subscription revenue | 6,582 | 5,791 | +13.7%
+Product revenue | 67 | 68 | -1.5%
+Services and other revenue | 111 | 129 | -14.0%
+Total revenue | 6,760 | 5,988 | +12.9%
+Subscription cost of revenue | 633 | 510 | +24.1%
+Product cost of revenue | 5 | 5 | 0.0%
+Services and other cost of revenue | 125 | 127 | -1.6%
+Total cost of revenue | 763 | 642 | +18.8%
+Gross profit | 5,997 | 5,346 | +12.2%
+Research and development | 1,288 | 1,088 | +18.4%
+Sales and marketing | 1,827 | 1,639 | +11.5%
+General and administrative | 488 | 408 | +19.6%
+Amortization of intangibles | 40 | 38 | +5.3%
+Total operating expenses | 3,643 | 3,173 | +14.8%
+Operating income | 2,354 | 2,173 | +8.3%
+Interest expense | (66) | (67) | -1.5%
+Investment gains (losses), net | 21 | 23 | -8.7%
+Other income (expense), net | 48 | 58 | -17.2%
+Total non-operating income (expense), net | 3 | 14 | -78.6%
+Income before income taxes | 2,357 | 2,187 | +7.8%
+Provision for income taxes | 530 | 415 | +27.7%
+Net income | 1,827 | 1,772 | +3.1%
+Basic EPS | 4.63 | 4.18 | +10.8%
+Diluted EPS | 4.62 | 4.18 | +10.5%
+Basic shares | 395 | 423 | -6.6%
+Diluted shares | 395 | 424 | -6.8%
+
+== Income Statement (GAAP) — Nine Months ==  [确认]
+Metric | 9M FY2026 | 9M FY2025 | YoY
+Total revenue | 19,776 | 17,575 | +12.5%
+Total cost of revenue | 2,142 | 1,902 | +12.6%
+Gross profit | 17,634 | 15,673 | +12.5%
+Total operating expenses | 10,624 | 9,228 | +15.1%
+Operating income | 7,010 | 6,445 | +8.8%
+Interest expense | (194) | (197) | -1.5%
+Income before income taxes | 7,017 | 6,470 | +8.5%
+Provision for income taxes | 1,589 | 1,196 | +32.9%
+Net income | 5,428 | 5,274 | +2.9%
+Diluted EPS | 13.47 | 12.26 | +9.9%
+Diluted shares | 403 | 430 | -6.3%
+
+== GAAP Margins ==  [推算: 由上表计算]
+Metric | Q3 FY2026 | Q3 FY2025 | Change
+Gross margin | 88.7% | 89.3% | -60bp
+Operating margin | 34.8% | 36.3% | -150bp
+Pre-tax margin | 34.9% | 36.5% | -160bp
+Net margin | 27.0% | 29.6% | -260bp
+Effective tax rate | 22.5% | 19.0% | +350bp
+
+== Non-GAAP Reconciliation ==  [确认]
+Metric | Q3 FY2026 | Q3 FY2025 | Q2 FY2026
+GAAP operating income | 2,354 | 2,173 | 2,238
+ + Stock-based and deferred compensation expense | 544 | 521 | 556
+ + Impairment of goodwill | — | — | 70
+ + Amortization of intangibles | 58 | 79 | 46
+ + Acquisition-related expenses | 18 | — | 5
+ + Loss contingency | — | — | 30
+Non-GAAP operating income | 2,974 | 2,773 | 2,945
+GAAP net income | 1,827 | 1,772 | 1,712
+ + Stock-based and deferred compensation expense | 544 | 521 | 556
+ + Impairment of goodwill | — | — | 70
+ + Amortization of intangibles | 58 | 79 | 46
+ + Acquisition-related expenses | 18 | — | 5
+ + Loss contingency | — | — | 30
+ - Investment (gains) losses, net | (21) | (23) | (18)
+ - Income tax adjustments | (2) | (97) | (1)
+Non-GAAP net income | 2,424 | 2,252 | 2,400
+GAAP diluted EPS | 4.62 | 4.18 | 4.25
+Non-GAAP diluted EPS | 6.13 | 5.31 | 5.96
+Diluted shares | 395 | 424 | 402
+
+== Non-GAAP Margins ==  [推算]
+Metric | Q3 FY2026 | Q3 FY2025 | YoY Change | Q2 FY2026 | QoQ Change
+Non-GAAP operating margin | 44.0% | 46.3% | -230bp | 44.5% | -50bp
+Non-GAAP net margin | 35.9% | 37.6% | -170bp | 36.3% | -40bp
+Non-GAAP EPS YoY | +15.4% | — | — | — | —
+
+== Tax Rate Reconciliation (Q3 FY2026) ==  [确认]
+GAAP effective income tax rate | 22.5%
+ Income tax adjustments | (1.5)
+ Stock-based and deferred compensation expense | (3.0)
+Non-GAAP effective income tax rate | 18.0%
+
+== Balance Sheet ==  [确认]
+Metric | Aug 28 2026 | Nov 28 2025 | Change
+Cash and cash equivalents | 4,359 | 5,431 | -1,072
+Short-term investments | 1,280 | 1,164 | +116
+Cash + short-term investments | 5,639 | 6,595 | -956
+Trade receivables, net | 2,081 | 2,344 | -263
+Prepaid expenses and other current assets | 1,438 | 1,224 | +214
+Total current assets | 9,158 | 10,163 | -1,005
+Property and equipment, net | 1,870 | 1,873 | -3
+Operating lease right-of-use assets, net | 286 | 312 | -26
+Goodwill | 14,037 | 12,857 | +1,180
+Other intangibles, net | 956 | 495 | +461
+Deferred income taxes | 1,928 | 2,186 | -258
+Other assets | 1,746 | 1,610 | +136
+Total assets | 29,981 | 29,496 | +485
+Trade payables | 529 | 417 | +112
+Accrued expenses and other current liabilities | 2,516 | 2,648 | -132
+Debt, current | 1,597 | — | +1,597
+Deferred revenue, current | 7,094 | 6,905 | +189
+Income taxes payable, current | 63 | 153 | -90
+Operating lease liabilities, current | 89 | 77 | +12
+Total current liabilities | 11,888 | 10,200 | +1,688
+Debt, long-term | 4,766 | 6,210 | -1,444
+Deferred revenue, long-term | 110 | 125 | -15
+Income taxes payable, long-term | 567 | 469 | +98
+Operating lease liabilities, long-term | 310 | 361 | -51
+Other liabilities | 576 | 508 | +68
+Total liabilities | 18,217 | 17,873 | +344
+Additional paid-in capital | 16,992 | 15,361 | +1,631
+Retained earnings | 50,594 | 45,354 | +5,240
+Accumulated other comprehensive income (loss) | (203) | (245) | +42
+Treasury stock, at cost | (55,619) | (48,847) | -6,772
+Total stockholders' equity | 11,764 | 11,623 | +141
+Total liabilities and stockholders' equity | 29,981 | 29,496 | +485
+
+== Balance Sheet Derived ==  [推算]
+Metric | Aug 28 2026 | May 29 2026 | Nov 28 2025
+Total debt (current + long-term) | 6,363 | 6,645 | 6,210
+Total debt incl. operating leases | 6,762 | 7,065* | 6,648*
+Net cash (debt) = Cash+STI - Total debt | (724) | (1,019) | +385
+Total deferred revenue | 7,204 | 7,250 | 7,030
+Goodwill + Intangibles | 14,993 | 15,053 | 13,352
+Goodwill + Intangibles / Total equity | 127.4% | n/a | 114.9%
+*FMP-derived; 8-K does not break out lease liabilities for prior periods in this release
+
+== Cash Flow Statement — Three Months ==  [确认]
+Metric | Q3 FY2026 | Q3 FY2025 | YoY
+Net income | 1,827 | 1,772 | +3.1%
+Depreciation, amortization and accretion | 215 | 208 | +3.4%
+Stock-based compensation | 539 | 497 | +8.5%
+Other non-cash adjustments | 71 | (101) | n/m
+Changes in deferred revenue | (46) | 200 | n/m
+Changes in other operating assets and liabilities | (83) | (378) | n/m
+Net cash provided by operating activities (CFO/OCF) | 2,523 | 2,198 | +14.8%
+Purchases, sales and maturities of short-term investments, net | (564) | (169) | n/m
+Purchases of property and equipment (CapEx) | (85) | (72) | +18.1%
+Purchases and sales of long-term investments, intangibles, other, net | (19) | (21) | n/m
+Acquisitions, net of cash acquired | — | (17) | n/m
+Net cash used for investing activities | (668) | (279) | n/m
+Repurchases of common stock | (2,232) | (2,057) | +8.5%
+Proceeds from treasury stock re-issuances, net of taxes paid | 86 | 142 | -39.4%
+Repayment of debt | (250) | — | n/m
+Other financing activities, net | (19) | 39 | n/m
+Net cash used for financing activities | (2,415) | (1,876) | +28.7%
+Effect of exchange rate changes on cash | — | 8 | n/m
+Net change in cash and cash equivalents | (560) | 51 | n/m
+Cash and cash equivalents, beginning of period | 4,919 | 4,931 | -0.2%
+Cash and cash equivalents, end of period | 4,359 | 4,982 | -12.5%
+Free cash flow (FCF) = OCF - CapEx | 2,438 | 2,126 | +14.7%
+SBC-adjusted FCF = FCF - SBC | 1,899 | 1,629 | +16.6%
+
+== Quarterly Trend (single quarter, 8-K verified) ==  [确认]
+Metric | Q3FY25 | Q4FY25 | Q1FY26 | Q2FY26 | Q3FY26
+Total revenue | 5,988 | 6,194 | 6,398 | 6,618 | 6,760
+Revenue YoY (USD) | +10.7% | +10.5% | +12.0% | +12.7% | +12.9%
+Operating income (GAAP) | 2,173 | 2,261 | 2,418 | 2,238 | 2,354
+Net income (GAAP) | 1,772 | 1,856 | 1,889 | 1,712 | 1,827
+Non-GAAP operating margin | 46.3% | n/a | 47.2% | 44.5% | 44.0%
+OCF | 2,198 | 3,160 | 2,958 | 2,165 | 2,523
+OCF YoY | +8.8% | +8.2% | +19.2% | -1.2% | +14.8%
+CapEx | 72 | 34 | 37 | 58 | 85
+FCF | 2,126 | 3,126 | 2,921 | 2,107 | 2,438
+FCF YoY | +8.2% | +8.8% | +18.9% | -1.7% | +14.7%
+OCF / CapEx | 30.5x | 92.9x | 79.9x | 37.3x | 29.7x
+Share repurchases ($M) | 2,057 | 2,474 | 2,478 | 2,111 | 2,232
+Diluted shares | 424 | ~412 | 411 | 402 | 395
+Note: FMP reports Q2 FY2026 OCF as $2,512M; the Q2 FY2026 8-K reports $2,165M. 8-K is authoritative — FMP's Q2 FY2026 record is unreliable (its buyback figure of $4,883M also conflicts with the 8-K's $2,111M). All other quarters reconcile.
+
+== TTM Aggregates ==  [推算]
+Metric | TTM to Q3FY26 | TTM to Q3FY25 | YoY
+Revenue | 25,970 | 23,181 | +12.0%
+Revenue TTM YoY trend | Q4FY25 +10.5% → Q1FY26 +11.0% → Q2FY26 +11.5% → Q3FY26 +12.0% (accelerating)
+OCF | 10,806 | 9,792 | +10.4%
+CapEx | 214 | 193 | +10.9%
+FCF | 10,592 | 9,599 | +10.3%
+SBC | 2,071 | 1,894 | +9.3%
+SBC-adjusted FCF | 8,521 | 7,705 | +10.6%
+EBITDA (OI + D&A) | ~9,981 | ~9,560 | +4.4%
+Share repurchases | 9,295 | 11,307 | -17.8%
+
+== Key Ratios / Metrics ==  [推算]
+Metric | Q3 FY2026 | Q3 FY2025 | Note
+CFO / GAAP Net Income | 1.38x | 1.24x | ≥1.0x healthy (Rule 9)
+CFO / Non-GAAP Net Income | 1.04x | 0.98x | —
+DSO (AR / (Qtr Rev / 90)) | 27.7 days | 31.5 days | -3.8 days, improving
+AR YoY vs Revenue YoY | -0.6% vs +12.9% | — | -13.5pp gap,收入质量改善
+Inventory | N/A | N/A | software company
+CapEx / Revenue | 1.26% | 1.20% | asset-light
+OCF / CapEx | 29.7x | 30.5x | >>1.5x, no stress (Rule 17)
+SBC / Revenue | 8.0% | 8.3% | within 5-15% norm (Rule 11)
+SBC / FCF | 22.1% | 23.4% | <50%
+Net dilution (diluted shares YoY) | -6.8% | — | buybacks exceed SBC issuance (accretive)
+Operating leverage (OI YoY / Rev YoY) | 0.65x | — | <1.0x, opex eroding (Rule 12)
+ROIC (annualized NOPAT / IC) | 51.5% | 52.5% | IC = Equity + Total Debt - Cash
+Incremental ROIC (YoY) | 34.3% | — | ΔNOPAT $255M / ΔIC $743M, >>WACC ~9%
+Debt / TTM EBITDA | 0.64x (0.68x incl. leases) | 0.69x | <1.0x low leverage (Rule 18 #18)
+EBITDA / Interest expense | 38.9x | 36.7x | strong coverage (Rule 18 #19)
+Goodwill+Intangibles / Equity | 127.4% | — | >50% flag (Rule 13)
+COGS vs Revenue scissor (total) | +18.8% vs +12.9% | — | 5.9pp scissor (Rule 2)
+COGS vs Revenue scissor (subscription) | +24.1% vs +13.7% | — | 10.4pp scissor — AI inference cost
+
+== Core (non-operating adjusted) Earnings Quality ==  [推算, Rule 2]
+Metric | Q3 FY2026 | Q3 FY2025 | Q2 FY2026
+GAAP net income | 1,827 | 1,772 | 1,712
+Less: after-tax investment gains (net) | (16) | (19) | (14)
+Less: one-time income tax benefit | — | (97) | —
+Core net income | 1,811 | 1,656 | 1,698
+Core net margin | 26.8% | 27.7% | 25.7%
+Core diluted EPS | 4.59 | 3.91 | 4.22
+Core EPS YoY | +17.4% | — | —
+Core EPS QoQ | +8.8% | — | —
+Non-core share of GAAP NI | 0.9% | 6.5% | 0.8%
+Conclusion: 非核心损益占比 <20% 阈值，盈利质量清洁；但 Q3 FY2025 基数含 $97M 一次性税收优惠，
+导致报表 GAAP NI YoY (+3.1%) 严重低估真实盈利动能（核心口径 +17.4%）。
+
+== Forward-Looking Metrics ==  [确认]
+Metric | Q3 FY2026 | Q2 FY2026 | Trend
+Total Adobe ending ARR | $27.50B (+11.2% YoY) | $27.10B (+12.5% YoY) | 减速 -130bp
+Net new ARR (QoQ) | +$0.40B | — | 管理层电话会确认 YoY -36~37%
+AI-first ending ARR | >$650M (+>150% YoY) | >$500M (~3x YoY) | +$150M QoQ，增速由 ~200% 降至 150%
+Firefly ending ARR (app + credit packs) | +40% QoQ | — | —
+RPO | $22.16B (+8% YoY) | $22.27B (+13% YoY) | 减速 -500bp，且环比 -$110M
+cRPO (% of RPO) | 67% (+9% YoY) | 67% (+12% CC) | —
+RPO / LTM Revenue coverage | 0.85x | 0.88x | <1.0x，可见性一般
+RPO YoY vs Revenue YoY | +8% vs +12.9% | — | RPO 落后 4.9pp — 风险信号 (Rule 12)
+Total deferred revenue | $7,204M | $7,250M | QoQ -$46M
+CF "Changes in deferred revenue" | -$46M | -$223M | Q3FY25 为 +$200M，同比恶化 $246M
+MAU — total | >1.0B (+>20% YoY) | — | —
+MAU — BP&C (Acrobat + Express) | >900M (+>25% YoY) | — | —
+MAU — Creative freemium | >100M (+>70% YoY) | — | Firefly/Express/web+mobile PS/PR/LR
+Acrobat AI Assistant MAU | 2x QoQ | — | —
+
+== Guidance: New vs Prior ==  [确认]
+FY2026 Target | Sep-10 Guide (new) | Jun-11 Guide (prior) | Change (midpoint)
+Total revenue | $26.576B - $26.626B | $26.50B - $26.60B | +$51M (+0.19%)
+BP&C subscription revenue | $7.470B - $7.490B | $7.44B - $7.48B | +$20M
+C&MP subscription revenue | $18.242B - $18.272B | $18.21B - $18.27B | +$17M
+Total Adobe ending ARR growth | 10.2% YoY | 10.2% YoY | unchanged
+GAAP EPS | $18.12 - $18.17 | $17.90 - $18.00 | +$0.195
+Non-GAAP EPS | $24.45 - $24.50 | $24.35 - $24.45 | +$0.075
+Non-GAAP operating margin | ~45.0% | ~45.0% | unchanged
+GAAP tax rate | ~22.5% | — | —
+Non-GAAP tax rate | ~18.0% | — | —
+Diluted share count | ~400M | — | —
+Note: FY 收入上调幅度 (+$51M) 小于 Q3 单季超指引幅度 (+$65M)，即 Q4 隐含被小幅下修；
+CFO Steven Day 归因于「slight FX headwind coming into Q4」，明确否认业务层面变化。
+
+Q4 FY2026 Target (new)
+Total revenue | $6.80B - $6.85B
+BP&C subscription revenue | $1.93B - $1.95B
+C&MP subscription revenue | $4.665B - $4.695B
+GAAP EPS | $4.65 - $4.70
+Non-GAAP EPS | $6.30 - $6.35
+GAAP operating margin | ~34.0%
+Non-GAAP operating margin | ~44.0%
+GAAP tax rate | ~22.0%
+Non-GAAP tax rate | ~18.0%
+Diluted share count | ~389M
+Implied Q4 net new ARR | ~$0.78B (= $28.28B FY-end target - $27.50B Q3 ending), vs Q3 actual $0.40B
+
+== Actual vs Consensus ==  [确认, source: FMP earnings surprise]
+Metric | Actual | Consensus | Surprise
+Q3 FY2026 Revenue | $6,760M | $6,693.9M | +$66.1M (+1.0%)
+Q3 FY2026 Non-GAAP EPS | $6.13 | $6.08 | +$0.05 (+0.8%)
+Q4 FY2026 Revenue (guide mid) | $6,825M | $6,834.1M | -$9.1M (-0.1%)
+Q4 FY2026 Non-GAAP EPS (guide mid) | $6.325 | $6.32 | +$0.005 (in line)
+Q3 vs own prior guidance | Rev $6,760M vs $6,670-6,720M guide (mid $6,695M) | — | +$65M beat
+Q3 vs own prior guidance | Non-GAAP EPS $6.13 vs $6.05-6.10 guide (mid $6.075) | — | +$0.055 beat
+Q3 vs own prior guidance | GAAP EPS $4.62 vs $4.40-4.45 guide (mid $4.425) | — | +$0.195 beat
+
+== Market Reaction (close-to-close) ==  [确认, source: FMP daily prices]
+Date | Close | Chg% | Note
+2026-08-31 | $292.79 | +0.44% | 财报前高点
+2026-09-04 | $266.51 | -6.73% | CEO 交接消息（8-K 事件日 9/2，申报日 9/8）
+2026-09-08 | $257.26 | -3.47% | —
+2026-09-09 | $254.86 | -0.93% | 财报前一日
+2026-09-10 | $248.83 | -2.37% | 财报当日（盘后 2:00pm PT 发布）
+2026-09-11 | $252.23 | +1.37% | 财报后首个交易日
+2026-09-14 | $265.60 | +5.30% | 反弹高点，累计 +6.7%
+2026-09-15 | $257.76 | -2.95% | —
+2026-09-16 | $250.50 | -2.82% | CEO Form 144 申报 125,000 股
+2026-09-17 | $252.67 | +0.87% | —
+2026-09-18 | $248.92 | -1.48% | 完全回吐，低于财报前一日 $254.86
+
+Price context (as of 2026-09-18 close $248.92):
+52-week high | $368.73 | -32.5% from high
+52-week low | $190.12 | +30.9% above low
+YTD (vs 2025-12-31 $349.99) | -28.9%
+1-year (vs 2025-09-18 $367.46) | -32.3%
+Market cap | $98.95B
+Shares outstanding | 397.5M
+
+== Valuation ==  [推算, price $248.92 @ 2026-09-18]
+Metric | Value | Note
+Market cap | $98,946M | —
+Enterprise value (EV) | $99,670M | = MktCap + Total Debt $6,363M - Cash&STI $5,639M
+TTM GAAP diluted EPS | ~$17.97 | Q3FY26 4.62 + Q2 4.25 + Q1 4.60 + Q4FY25 ~4.50
+TTM Non-GAAP diluted EPS | $23.65 | 6.13 + 5.96 + 6.06 + 5.50
+P/E (TTM GAAP) | 13.9x | —
+P/E (TTM Non-GAAP) | 10.5x | —
+P/E (FY26 guide GAAP mid $18.145) | 13.7x | forward
+P/E (FY26 guide Non-GAAP mid $24.475) | 10.2x | forward
+EV / TTM EBITDA | 10.0x | —
+EV / TTM Revenue | 3.84x | —
+P / TTM FCF | 9.3x | —
+P / TTM SBC-adjusted FCF | 11.6x | 更保守口径 (Rule 11)
+Shareholder yield | ~9.4% | TTM buyback $9,295M / MktCap; no dividend
+Remaining buyback authorization | $24.55B | April 2026 authorization; March 2024 authorization fully used
+
+== Insider Trading (Form 4 / Form 144) ==  [确认, source: sec_insider_trades.py ADBE 50]
+Scan: 50 Form 4 records, 2026-07-15 ~ 2026-09-17; plus 30 Form 144 filings, 2024-07-15 ~ 2026-09-16
+Open-market purchases (Code P): 无记录
+Open-market sales (Code S): 13 笔, 125,416 shares, $31,454,837
+Date | Insider | Role | Shares | Avg Price | Value
+2026-09-17 | NARAYEN SHANTANU | Chair and CEO | 50,500 | ~$249.6 | $12,603,319
+2026-09-16 | NARAYEN SHANTANU | Chair and CEO | 74,500 | ~$251.6 | $18,741,557
+2026-07-29 | Forusz Jillian | SVP & CAO | 416 | $264.33 | $109,961
+Ending beneficial ownership after 2026-09-17 sales: 238,724 shares
+Related Form 144: 2026-09-16, Narayen Family Trust, 125,000 shares, ~$31.4M (matches executed sales)
+Prior Form 144s: 2026-06-16 Durn Daniel 42,700 sh (~$9.6M); 2026-04-28 Narayen Family Trust 75,000 sh (~$18.3M)
+Script signal: Score 2/5 「注意」— 仅有卖出；30d/90d/180d 均为净卖出
+Net: -125,416 shares, -$31,454,837
+
+== Rule 17 Signal Cascade (Bubble Top Early Warning) ==  [推算]
+# | Indicator | Reading | Status
+1 | OCF YoY 拐点 | +14.8% (vs Q2 -1.2%, Q1 +19.2%) — 无连续放缓 | 🟢 无预警
+2 | OCF / CapEx | 29.7x，远高于 1.5x 阈值 | 🟢 无预警
+3 | Revenue YoY 二阶导 | +12.0% → +12.7% → +12.9%，连续加速 | 🟢 无预警
+4 | FCF | $2,438M，为正且 YoY +14.7% | 🟢 无预警
+5 | EBITDA YoY | +4.3%，慢于营收但绝对值创新高 | 🟡 轻微
+判定：全面健康档（无级联预警）。注意：前瞻指标 RPO/ARR 已减速，但属于订单端而非本规则覆盖的现金流/损益级联。
+
+== Rule 18 Convergence (19-Indicator Framework) ==  [推算]
+类别 | 指标读数 | 触发?
+① 市场定价 (#1 月均股价) | 股价自 2024 年初历史高点持续下行；YTD -28.9%，距 52W 高 -32.5% | ✅ 触发
+② 成长/需求 (#2 单季营收YoY, #3 TTM营收YoY) | 单季 +12.9% 加速；TTM +12.0% 连续 4 季加速 | ❌ 未触发
+③ 盈利能力 (#4 NI绝对值, #5 NI YoY, #6 EBITDA绝对值) | NI $1,827M 环比回升；EBITDA $2,569M 创新高；NI YoY +3.1%（核心口径 +17.4%） | ❌ 未触发
+④ 现金流质量 (#7-10 OCF/FCF 绝对值+同比) | OCF $2,523M Q3 记录 +14.8%；FCF $2,438M +14.7% | ❌ 未触发
+⑤ 资本开支强度 (#11-15) | CapEx/Rev 1.26%；OCF/CapEx 29.7x | ❌ 未触发
+⑥ 营运资本+债务 (#16-19) | AR/Rev 30.8%↓(去年35.0%)；存货 N/A；Debt/EBITDA 0.64x↓；利息覆盖 38.9x↑ | ❌ 未触发
+财务类别收敛计数：0 / 5 — 远低于 3/5 阈值，不构成周期见顶
+① 市场定价单独触发：按规则升一档 → 仍为「监测」级别，未达系统性见顶
+结论：财务面未发出见顶收敛信号；市场定价已先行大幅下修。属「估值压缩」而非「盈利崩塌」情形。
+真正的前瞻风险不在本框架的 19 个指标内，而在订单端：RPO +8%（落后营收 4.9pp）与净新增 ARR YoY -36%。
+
+== Notes / Footnotes Scan ==
+N/A — 8-K Earnings Press Release 不含完整附注（Notes to Financial Statements）。
+截至 2026-09-20，对应 10-Q（fiscal quarter ended Aug 28, 2026）尚未提交 SEC；
+公司在 8-K 中称 "expects to file in Sept. 2026"（历史规律：业绩 8-K 后约 13 天，即 ~2026-09-23）。
+P0/P1 级附注风险（或有负债与诉讼、后续事项、债务到期表、Level 3 公允价值、
+递延收入 current/non-current 分解、收入确认政策变化）待 10-Q 发布后补充扫描。
+已知待跟踪事项：
+- Topaz Labs 收购（已签署协议，预计 Q4 FY2026 完成，需监管批准）— 对价未披露
+- Semrush 收购（Q2 FY2026 完成，现金对价 $1,560M）的 purchase price allocation 终稿
+- Q2 FY2026 曾计提 goodwill impairment $70M 与 loss contingency $30M（Q1 $62M）；Q3 无新增
+- $1,597M 债务于 12 个月内到期；Q3 已偿还 $250M
+
+== Extraction Verification Log ==
+Step 1 Headline 锚定: ✅ Revenue $6.76B / GAAP EPS $4.62 / Non-GAAP EPS $6.13 / GAAP NI $1.83B /
+        GAAP OI $2.35B / Non-GAAP OI $2.97B / OCF $2.52B — 全部与详细报表一致
+Step 2 列对齐: ✅ IS 取 "Three Months Ended August 28, 2026"（非 Nine Months 列）；
+        BS 为 Aug 28 2026 vs Nov 28 2025（财年初）两列；CF 为 Three Months 两列
+Step 3 数学自洽: ✅ 6,760 - 763 = 5,997 (GP) | 5,997 - 3,643 = 2,354 (OI) |
+        4.62 × 395 = 1,825 ≈ 1,827 (NI, 0.1%) | 2,523 - 85 = 2,438 (FCF)
+Step 4 FMP 交叉验证: ✅ 4/4 通过。差异说明：
+        - FMP COGS $803M vs 8-K $763M：FMP 将 amortization of intangibles $40M 计入 COGS，
+          故 FMP GPM 88.1% vs 8-K 口径 88.7%。本底稿采用 8-K 口径。
+        - FMP Total Debt $6,762M vs 8-K $6,363M：FMP 含经营租赁负债 $399M。两者均已列示。
+        - FMP Q2 FY2026 单季 OCF/回购数据不可靠（见 Quarterly Trend 注），已改用 8-K 原文。
+Step 5 置信度: 本底稿数据除标注 [推算] 外均为 [确认]。无 [存疑] 项。

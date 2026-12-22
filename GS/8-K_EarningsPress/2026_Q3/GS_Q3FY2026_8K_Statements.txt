@@ -1,0 +1,372 @@
+GOLDMAN SACHS GROUP, INC. (GS)
+Q3 FY2026 EARNINGS DATA WORKPAPER
+Period ended: 2026-09-30
+Release date: 2026-10-13
+Currency: USD millions, except per-share data, ratios, and items explicitly stated in billions
+
+PRIMARY SOURCES
+- Local 8-K Exhibit 99.1: 8-K_2026_Q3_ReleaseDate_2026-10-13.htm
+- Goldman Sachs 3Q26 Earnings Results Presentation (official IR; non-GAAP ROTE/TBV and supplemental metrics)
+- EarningsCall_GS_2026_Q3.txt
+- FMP verification: ../../log/GS_FMP_Verify_2026Q3.json
+
+SCOPE / LIMITATIONS
+- The earnings release contains a consolidated earnings statement and condensed balance sheet, but no cash-flow statement.
+- Q3 2026 10-Q was not locally available at analysis time. Detailed CECL assumptions, loan-category ACL,
+  nonaccrual/NPL detail, legal contingencies, debt maturities, and cash-flow statement remain pending.
+- [CONFIRMED] = directly disclosed in 8-K or official presentation.
+- [CALCULATED] = arithmetic using disclosed values; formula shown.
+- [N/A] = not disclosed in the available source; no estimate inserted.
+
+================================================================================
+1. HEADLINE ANCHOR CHECK
+================================================================================
+
+Metric                                      Q3 2026       Q2 2026       Q3 2025       YoY        QoQ
+Net revenues [CONFIRMED]                     18,679        20,338        15,184       +23%        -8%
+Net earnings [CONFIRMED]                      5,294         6,628         4,098       +29%       -20%
+Net earnings to common [CONFIRMED]            5,122         6,399         3,860       +33%       -20%
+Diluted EPS [CONFIRMED]                       $17.01        $20.98        $12.25       +39%       -19%
+ROE, annualized [CONFIRMED]                    18.7%         23.5%         14.2%      +4.5pp     -4.8pp
+ROTE, annualized [CONFIRMED, non-GAAP]         20.5%         25.5%         15.2%      +5.3pp     -5.0pp
+Efficiency ratio [CONFIRMED]                   60.5%         57.4%         62.3%      -1.8pp     +3.1pp
+
+Special item:
+- Accelerated charitable contribution: approximately $450M pre-tax.
+- Disclosed effect: approximately -$1.00 diluted EPS, -1.1pp ROE, -1.1pp ROTE.
+- Excluding this contribution: EPS approximately $18.00, ROE approximately 20.0%, ROTE approximately 21.5%.
+
+================================================================================
+2. CONSOLIDATED STATEMENT OF EARNINGS
+================================================================================
+
+THREE MONTHS ENDED
+Metric                                      Q3 2026       Q2 2026       Q3 2025       YoY        QoQ
+
+REVENUES
+Investment banking                            3,233         3,400         2,659       +22%        -5%
+Investment management                         4,102         3,378         2,952       +39%       +21%
+Commissions and fees                           1,515         1,525         1,110       +36%        -1%
+Market making                                  5,658         7,637         3,868       +46%       -26%
+Other principal transactions                     401           444           743       -46%       -10%
+Total non-interest revenues                   14,909        16,384        11,332       +32%        -9%
+Interest income                               22,793        22,047        20,822        +9%        +3%
+Interest expense                              19,023        18,093        16,970       +12%        +5%
+Net interest income                            3,770         3,954         3,852        -2%        -5%
+TOTAL NET REVENUES                            18,679        20,338        15,184       +23%        -8%
+
+CREDIT
+Provision for credit losses                      368           102           339        +9%      +261%
+
+OPERATING EXPENSES
+Compensation and benefits                      5,122         6,104         4,680        +9%       -16%
+Transaction based                              3,021         3,052         1,968       +54%        -1%
+Market development                               183           198           171        +7%        -8%
+Communications and technology                    674           635           545       +24%        +6%
+Depreciation and amortization                    537           509           531        +1%        +6%
+Occupancy                                        249           244           242        +3%        +2%
+Professional fees                                424           372           432        -2%       +14%
+Other expenses                                 1,098           559           884       +24%       +96%
+TOTAL OPERATING EXPENSES                      11,308        11,673         9,453       +20%        -3%
+
+Pre-tax earnings                               7,003         8,563         5,392       +30%       -18%
+Provision for taxes                            1,709         1,935         1,294       +32%       -12%
+NET EARNINGS                                   5,294         6,628         4,098       +29%       -20%
+Preferred stock dividends                        172           229           238       -28%       -25%
+NET EARNINGS TO COMMON                         5,122         6,399         3,860       +33%       -20%
+
+Basic EPS                                     $17.24        $21.27        $12.42       +39%       -19%
+Diluted EPS                                   $17.01        $20.98        $12.25       +39%       -19%
+Average basic shares                           296.1         300.1         309.6        -4%        -1%
+Average diluted shares                         301.1         304.9         315.0        -4%        -1%
+
+NINE MONTHS ENDED
+Metric                                     9M 2026       9M 2025       YoY
+Total non-interest revenues                   44,965        34,978       +29%
+Net interest income                           11,279         9,851       +14%
+Total net revenues                            56,244        44,829       +25%
+Provision for credit losses                      785         1,010       -22%
+Total operating expenses                      33,407        27,822       +20%
+Pre-tax earnings                              22,052        15,997       +38%
+Net earnings                                  17,552        12,559       +40%
+Net earnings to common                        16,924        11,916       +42%
+Diluted EPS                                   $55.56        $37.33       +49%
+Efficiency ratio                               59.4%         62.1%      -2.7pp
+ROE                                            20.7%         14.6%      +6.1pp
+ROTE [non-GAAP]                                22.4%         15.6%      +6.8pp
+
+================================================================================
+3. GLOBAL BANKING & MARKETS
+================================================================================
+
+Metric                                      Q3 2026       Q2 2026       Q3 2025       YoY        QoQ
+Advisory                                        1,654         1,378         1,404       +18%       +20%
+Equity underwriting                               666           985           465       +43%       -32%
+Debt underwriting                                 904         1,032           788       +15%       -12%
+INVESTMENT BANKING FEES                         3,224         3,395         2,657       +21%        -5%
+
+FICC intermediation                             2,264         3,376         2,437        -7%       -33%
+FICC financing                                  1,207         1,216         1,056       +14%        -1%
+FICC                                            3,471         4,592         3,493        -1%       -24%
+
+Equities intermediation                         3,076         4,157         2,020       +52%       -26%
+Equities financing                              3,365         3,259         1,716       +96%        +3%
+EQUITIES                                        6,441         7,416         3,736       +72%       -13%
+
+Other                                              322           117           282       +14%      +175%
+GBM NET REVENUES                               13,458        15,520        10,168       +32%       -13%
+GBM provision for credit losses                   345            75            82      +321%      +360%
+GBM operating expenses                          7,331         7,964         5,810       +26%        -8%
+GBM pre-tax earnings                            5,782         7,481         4,276       +36%       -23%
+GBM return on average common equity              20.7%         27.5%         15.3%      +5.4pp     -6.8pp
+
+Supplemental:
+- Investment banking backlog: down QoQ, driven mainly by Advisory; still described as robust.
+- Advisory revenue was a quarterly record.
+- Year-to-date combined FICC + Equities financing revenue: $12.7B, record, >40% of combined revenue.
+- GBM assets: $1.94T; loans: $200B; Q3 net interest income: $2.32B.
+
+================================================================================
+4. ASSET & WEALTH MANAGEMENT
+================================================================================
+
+Metric                                      Q3 2026       Q2 2026       Q3 2025       YoY        QoQ
+Management and other fees                      3,587         3,355         2,943       +22%        +7%
+  Asset management [supplemental]               1,550           N/A           N/A         N/A        N/A
+  Wealth management [supplemental]              2,040           N/A           N/A         N/A        N/A
+Incentive fees                                    587           112            76      +672%      +424%
+Private banking and lending                       827           689         1,057       -22%       +20%
+Investments                                        50           441           342       -85%       -89%
+AWM NET REVENUES                                5,051         4,597         4,418       +14%       +10%
+AWM provision for credit losses                    23            27           -22         N.M.      -15%
+AWM operating expenses                         3,712         3,465         3,285       +13%        +7%
+AWM pre-tax earnings                           1,316         1,112         1,155       +14%       +18%
+AWM return on average common equity              16.1%         13.8%         13.7%      +2.4pp     +2.3pp
+
+ASSETS UNDER SUPERVISION (USD billions)
+Metric                                      Q3 2026       Q2 2026       Q3 2025       YoY        QoQ
+Alternative investments                          491           459           390       +26%        +7%
+Equity                                          1,150         1,123           914       +26%        +2%
+Fixed income                                    1,405         1,394         1,297        +8%        +1%
+Total long-term AUS                             3,046         2,976         2,601       +17%        +2%
+Liquidity products                              1,051         1,065           851       +24%        -1%
+TOTAL AUS                                       4,097         4,041         3,452       +19%        +1%
+
+Q3 rollforward:
+Beginning AUS                                   4,041
+Long-term net inflows                              97
+Liquidity-product net outflows                    -14
+Total net inflows                                  83
+Net market depreciation                           -27
+Ending AUS                                      4,097
+
+Long-term inflow channels:
+Wealth management                                 $47B
+Institutional                                     $31B
+Third-party distributed                           $19B
+
+Alternatives:
+Alternative AUS                                  $491B
+Alternative management and other fees            $860M, +43% YoY
+Gross third-party fundraising                     $37B in Q3; $122B YTD
+Updated FY2026 fundraising outlook                approximately $150B
+On-balance-sheet alternative investments          $24.3B
+
+================================================================================
+5. PLATFORM SOLUTIONS
+================================================================================
+
+Metric                                      Q3 2026       Q2 2026       Q3 2025       YoY        QoQ
+Net revenues                                       170           221           598       -72%       -23%
+Provision for credit losses                          0             0           270      -100%          —
+Operating expenses                                 265           267           337       -21%        -1%
+Pre-tax earnings / (loss)                          -95           -46            -9      -956%      -107%
+Net earnings / (loss)                              -76           -62           -18      -322%       -23%
+Return on average common equity                   -9.2%          -5.8%          -2.4%      -6.8pp     -3.4pp
+
+Supplemental:
+- Total assets: $30B; loans: $20B; Q3 net interest income: $704M.
+- Revenue decline reflected net markdowns on the Apple Card loan portfolio transferred to held for sale in Q4 2025.
+
+================================================================================
+6. LOANS, CREDIT LOSS AND FUNDING
+================================================================================
+
+LOANS BY TYPE (USD billions)
+Metric                                      Q3 2026       Q2 2026       Q3 2025       YoY        QoQ
+Corporate                                           39            36            32       +22%        +8%
+Commercial real estate                              42            40            34       +24%        +5%
+Residential real estate                             38            36            30       +27%        +6%
+Securities-based                                    22            19            18       +22%       +16%
+Other collateralized                               113           109            90       +26%        +4%
+Credit cards                                        20            19            20         0%        +5%
+Other                                                4             4             3       +33%         0%
+Allowance for loan losses                           -2            -2            -5       -60%         0%
+TOTAL LOANS                                        276           261           222       +24%        +6%
+
+Gross loans by accounting classification:
+- Amortized cost: $249B
+- Fair value: $5B
+- Held for sale: $24B
+- 85% of total gross loans were secured.
+
+CREDIT QUALITY / RESERVES
+- PCL: $368M (Q3), $102M (Q2), $315M (Q1), and a $2.12B net benefit (Q4 2025, driven by
+  the Apple Card held-for-sale transfer; not comparable to ordinary provision quarters).
+- Net charge-offs: $154M; annualized NCO rate: 0.3%.
+- Total allowance for loan losses and losses on lending commitments: $3.11B.
+- Funded-loan allowance: $2.31B.
+- ALLL / gross loans at amortized cost: 0.9%.
+- [CALCULATED] Approximate reserve build = PCL $368M - NCO $154M = +$214M.
+  Scope caveat: PCL includes lending commitments and impairment items; this is directional, not a formal rollforward.
+- [CALCULATED] Total allowance / annualized NCO = $3.11B / ($154M x 4) = 5.05x years.
+- [CALCULATED] Funded allowance / annualized NCO = $2.31B / ($154M x 4) = 3.75x years.
+- ACL / NPL: N/A; nonaccrual/NPL balance not disclosed in the available 8-K/presentation.
+- Delinquency rates: N/A; not disclosed.
+- Portfolio-level CECL unemployment/GDP/downside weights: N/A; pending Q3 10-Q.
+- Category ACL / loan ratios: N/A; pending Q3 10-Q.
+
+DEPOSITS / LIQUIDITY (USD billions)
+Deposits                                           568           558           N/A         N/A        +2%
+  Consumer                                         230
+  Private bank                                     105
+  Transaction banking                              93
+  Brokered CDs                                      52
+  Deposit sweep programs                            42
+  Other                                             46
+Average global core liquid assets                  574           555           N/A         N/A        +3%
+Liquidity coverage ratio: exact ratio not disclosed; management said it was highest in peer group.
+NIM: N/A; not disclosed.
+NII ±100bp sensitivity: N/A; not disclosed.
+
+================================================================================
+7. CONDENSED CONSOLIDATED BALANCE SHEET
+================================================================================
+
+AS OF (USD billions)
+Metric                                      2026-09-30    2026-06-30      QoQ
+
+ASSETS
+Cash and cash equivalents                           177           187       -5%
+Collateralized agreements                           359           366       -2%
+Customer and other receivables                      226           230       -2%
+Trading assets                                      832           789       +5%
+Investments                                         273           256       +7%
+Loans                                               276           261       +6%
+Other assets                                         39            39        0%
+TOTAL ASSETS                                      2,182         2,128       +3%
+
+LIABILITIES AND SHAREHOLDERS' EQUITY
+Deposits                                            568           558       +2%
+Collateralized financings                           395           357      +11%
+Customer and other payables                         289           300       -4%
+Trading liabilities                                 331           324       +2%
+Unsecured short-term borrowings                      92            90       +2%
+Unsecured long-term borrowings                      352           348       +1%
+Other liabilities                                    30            28       +7%
+Total liabilities                                 2,057         2,005       +3%
+Shareholders' equity                                125           123       +2%
+TOTAL LIABILITIES AND EQUITY                      2,182         2,128       +3%
+
+COMMON / TANGIBLE EQUITY RECONCILIATION (USD millions)
+Metric                                      2026-09-30    2026-06-30    2025-12-31
+Total shareholders' equity                      124,929       122,742       124,972
+Preferred stock                                 -14,778       -13,028       -15,153
+Common shareholders' equity                     110,151       109,714       109,819
+Goodwill                                         -7,338        -7,342        -5,949
+Identifiable intangible assets                   -1,886        -1,929          -842
+Tangible common shareholders' equity            100,927       100,443       103,028
+Basic shares                                      295.6         298.4         307.1
+Book value per share                            $372.64       $367.67       $357.60
+Tangible book value per share [non-GAAP]        $341.43       $336.61       $335.49
+
+================================================================================
+8. CAPITAL, RWA AND CAPITAL RETURN
+================================================================================
+
+Metric                                      Q3 2026       Q2 2026       Q4 2025
+Standardized CET1 capital ($B)                    101.4         101.7           N/A
+Standardized RWA ($B)                               817           791           N/A
+Standardized CET1 ratio                            12.4%         12.9%         14.3%
+Advanced RWA ($B)                                   745           747           N/A
+Advanced CET1 ratio                                13.6%         13.6%         15.1%
+Supplementary leverage ratio                        4.3%          4.3%          5.2%
+Current CET1 requirement                           11.4%
+CET1 management buffer                              1.0pp / 100bp
+
+CAPITAL RETURN
+Common share repurchases                          $3.00B
+Shares repurchased                                  2.9M
+Average repurchase price                       $1,048.73
+Common dividends                                  $1.49B
+Total common capital returned                     $4.49B
+Declared quarterly dividend                      $5.00/share
+
+[CALCULATED] Capital returned / net earnings to common = $4.49B / $5.122B = 87.7%.
+[CALCULATED] Repurchase price / Q3 TBVPS = $1,048.73 / $341.43 = 3.07x.
+
+================================================================================
+9. VALUATION SNAPSHOT AND CONSENSUS
+================================================================================
+
+Reference date: 2026-10-13 completed session
+Closing price [external market data]                $891.91
+TBVPS                                                $341.43
+BVPS                                                 $372.64
+[CALCULATED] P/TBV                                     2.61x
+[CALCULATED] P/B                                       2.39x
+TTM diluted EPS = Q4'25 $14.01 + Q1'26 $17.55 + Q2'26 $20.98 + Q3'26 $17.01 = $69.55
+[CALCULATED] Trailing P/E                              12.82x
+
+Consensus ranges (provider differences retained):
+- LSEG: EPS $13.02; net revenue $16.71B.
+- Investing.com: EPS $13.09; net revenue $16.86B.
+- MarketBeat: EPS $12.86; net revenue $16.83B.
+- Line estimates: Investment banking fees approximately $2.97B; FICC approximately $3.72B;
+  Equities approximately $4.68B (LSEG/IG preview).
+
+Actual vs consensus:
+- EPS $17.01: beat by $3.92 to $4.15, approximately 30%-32%.
+- Net revenue $18.679B: beat by $1.82B to $1.97B, approximately 11%-12%.
+- Investment banking fees $3.224B: approximately $254M above $2.97B.
+- FICC $3.471B: approximately $249M below $3.72B.
+- Equities $6.441B: approximately $1.761B above $4.68B.
+
+================================================================================
+10. MATHEMATICAL AND FMP CROSS-CHECKS
+================================================================================
+
+[PASS] Non-interest revenue $14,909M + NII $3,770M = net revenue $18,679M.
+[PASS] Net revenue $18,679M - PCL $368M - operating expenses $11,308M = pre-tax earnings $7,003M.
+[PASS] Pre-tax earnings $7,003M - taxes $1,709M = net earnings $5,294M.
+[PASS] Net earnings $5,294M - preferred dividends $172M = common earnings $5,122M.
+[PASS] Common earnings $5,122M / diluted shares 301.1M = $17.01 diluted EPS.
+[PASS] Total assets $2,182B = liabilities $2,057B + shareholders' equity $125B.
+[PASS] Ending tangible common equity $100,927M / basic shares 295.6M = $341.43 TBVPS.
+
+FMP VERIFICATION
+- FMP NI $5,294M and EPS $17.01 match the company filing.
+- FMP operating income/pre-tax proxy $7,003M matches pre-tax earnings.
+- FMP reported "Revenue" $37,702M equals gross interest income $22,793M plus non-interest
+  revenue $14,909M, not Goldman's net-revenue presentation.
+- FMP COGS/gross-profit fields are non-economic mappings for a financial institution and were not used.
+- FMP balance-sheet fields map trading assets into short-term investments and should not be interpreted
+  as corporate cash. Company-reported balance-sheet classifications control.
+- The FMP script had no CFO, CapEx or FCF data; no values were invented.
+
+================================================================================
+11. RULE 15 FINANCIAL-COMPANY MISSING-DATA REGISTER
+================================================================================
+
+- NIM: not disclosed; NII reported instead.
+- NII sensitivity ±100bp: not disclosed.
+- Four-quarter NCO rate / delinquency trend: only Q3 NCO and rate disclosed in current presentation.
+- ACL / NPL and categorized ACL / Loans: not disclosed; pending Q3 10-Q.
+- CECL macro assumptions: not disclosed; pending Q3 10-Q.
+- CRE categorized ACL and criticized loans: not disclosed; Q3 CRE loan balance was $42B.
+- NBFI exposure: no separately labeled balance disclosed; "other collateralized" loans of $113B
+  are not a valid substitute and are not relabeled as NBFI.
+- Leveraged-loan exposure / covenant breaches: not disclosed. League-table rank is not risk exposure.
+- Cash-flow statement / CFO / FCF: absent from available 8-K.
+
+END OF WORKPAPER

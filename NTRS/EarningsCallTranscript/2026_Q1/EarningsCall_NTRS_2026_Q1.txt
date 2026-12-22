@@ -1,0 +1,174 @@
+# NTRS 2026_Q1 Earnings Call Transcript
+# Source: https://www.fool.com/earnings/call-transcripts/2026/01/22/northern-trust-ntrs-q4-2025-earnings-transcript/
+# Downloaded: 2026-04-22 13:18
+================================================================================
+
+Operator: Thank you. If you're dialed in via the telephone and would like to ask a question, please signal by pressing star 1 on your telephone keypad. If you're using a speakerphone, please make sure your mute function is turned off to allow your signal to reach our equipment. Please limit yourself to one question and one follow-up in order to allow everyone an opportunity to ask a question again. Press star 1 to ask a question. And our first question is going to come from Brennan Hawken from BMO Capital Markets.
+
+Brennan Hawken: Good morning. Thank you for taking my questions. Good morning.
+
+David W. Fox: Hi. Hi, Mike. Really encouraging to see the targets moved higher on the medium term. And actually, looks like really some encouraging ambition in the targets.
+
+Brennan Hawken: Can you speak to your conviction in driving change across the organization? And like when you think the timing of some of this traction could start to come through in the financial results?
+
+Michael O’Grady: So I would say, Brennan, that we have a high level of conviction that we're seeing the change transmit through the entire company. I talked about in my comments there just the fact that this is an effort on the part of all of our employees, all of our partners to do this. And I think you're seeing you know, what I think I'll call the early days of the results from a financial perspective. And that to the extent we continue to maintain that conviction and execute on the strategy, we'll continue to see consistently high performance like we did this quarter.
+
+That's why we had the confidence to move the targets up in the medium term, which we look at as kind of a three to five-year time frame. And if you just think about, you know, what Dave has said even for the year that we're in right now, trying to generate more positive, operating leverage, you know, that will take us in the direction towards those targets.
+
+Brennan Hawken: Right. Okay. Thank you for the timing around that. And definitely really encouraging to see it. I it was great. Maybe one on the balance sheet. So the deposit cost trends were encouraging. Here in the quarter. Can you speak to what drove the lower cost on the IB side? We saw the net the NIBs, the noninterest-bearing balances move higher, but sometimes that's seasonal. So you spoke to I think, stable deposits in the outlook. For the NII, does that mean that include maybe the IB composition normalizing and how sustainable is the ability to drive down the interest-bearing deposit costs? Thanks.
+
+David W. Fox: Yeah. So there's a lot to unpack in that question. I would say generally speaking, fourth quarter growth in NIB particularly, I think had a lot of Definitely seasonal, but also keep in mind that the government was closed for forty-three days during the quarter. And I do think there was some cash stockpiling during that period because of the lack of economic data. So I think it may have been a little inflated because of that. And going forward, into Q1, you should expect the seasonality of that to fall. Too soon to say when and how.
+
+Usually, it happens sort of after audit season when they when the funded admin companies decide that they've spent all their money for the that particular quarter. So it will normalize at some point during Q1. I would just say that Q4 is definitely not a jumping-off point. For NII going forward into Q1. It will Q1 will definitely be lower in terms of total NII. In terms of the deposit pricing, know, we continue to spend a lot of time through our liquidity solutions efforts to look at our deposit pricing. We still have a lot of tools in our tool shed to continue to lower that going forward.
+
+We also had in the quarter, though, some expensive wholesale funding that rolled off, and we need to replace it. And so because of that more stability there, we're able to bring down our deposit cost accordingly.
+
+Brennan Hawken: Okay. Thanks for that color, Dave.
+
+David W. Fox: Sure.
+
+Operator: And our next question is going to come from Ebrahim Poonawala from Bank of America.
+
+Ebrahim Poonawala: Hey. Good morning.
+
+Michael O’Grady: Morning.
+
+Ebrahim Poonawala: I guess, maybe Paul, if you could just start on the fee growth side.
+
+David W. Fox: And just talk to us, I appreciate you don't want to sort of pin down the guidance if we assume a relatively sort of a steady state macro backdrop, One, what does that imply for fee growth this year? And then you and just talk to us in terms of, like, one or two areas you think drives trends. You talked about GFO ending 25 on a strong note. Would love to get some color around sort of the two or three drivers of growth that you are seeing on the fee side. For 2026? Thank you.
+
+David W. Fox: Yeah. So, you know, the way we look at '26 and we just finished our planning period, is if the market conditions as are you as the way you described, we would think that we would be around mid-single digits in revenue growth. And trust fee and revenue growth, maybe revenue growth a bit higher, but around mid-single digits. And that would also give you an implication in terms of where we wanna solve for our expense growth for the year as well. So that's sort of how we're thinking about it going into '26. You know, in terms of the fee growth, you know, as you know, in GFO, the business there can be very lumpy.
+
+And when you win, you usually win very large amounts. And so the traction win rate in GFO really picked up in Q3. And because of the quarter lag, you saw a lot of it in Q4. We even had additional inflows in GFO of another $5 billion, and Q4, which you're going to see primarily in Q1. So that's driving a lot of the growth. The other thing I would say, and Mike can comment on this as well is the traction we're getting in the ultra-high-net-worth segment around from the front of or the family office solutions.
+
+Which really we're finding our win rate and our traction and our backlog in that particular area of the $100 million plus that don't have a family office. Has really picked up considerably.
+
+Michael O’Grady: Yeah. And I would just add beyond wealth management that in the asset servicing business, again, with our strategy focused on moving upmarket, just meaning some of the larger more complex asset owners, where we had the success in the wins, in 2025. You know, some of those are being onboarded now. So you'll see some of the strength in the fee growth, in '26, and that's both in The Americas, but also, UK and more broadly. And on the asset management front, you know, we've, as you've heard, continued to have strong flows in liquidity. And in many respects, that's been offset from a flow perspective by outflows on the index side.
+
+To the extent that slows down, that drag goes away, and we still have the strength and liquidity, know, that'll add a boost on the asset management front.
+
+Ebrahim Poonawala: Got it. And just maybe just sticking with asset management, you know, this leadership changes eighteen months ago. You we've seen the results in terms of the targets. When we think about on a go forward basis, the capital position that you have where the stock's trading, are there opportunities in asset management to bolster that business inorganically? Via tuck-in deals or something larger? Just give us a sense of how you're thinking about that business over the next year or two. Thank you. Sure.
+
+Michael O’Grady: Yeah. So and as you heard in my opening comments there, the strategy is pretty focused, in asset management. And so, know, looking to continue to execute on that. From an organic perspective. To the extent that we can accelerate it, with inorganic opportunities, whether that's acquisitions or partnerships, we're certainly open and looking to do that. If you think about where those might be, on the capability side, you know, you've heard about the success we've had in alternatives, but it is an area that continues to grow. And so that's an area that we certainly look at ways to increase our exposure there. And then on the other side, opportunities to expand our distribution.
+
+You know, the majority of, NTM product is distributed through the partners in the business through wealth management and through the asset servicing side and quite well. But anything we can do to expand to know, third-party intermediary, which we do, but it's right now a smaller portion than we'd like to see long term.
+
+Operator: And our next question is going to come from Michael Mayo from Wells Fargo.
+
+Michael Mayo: Hi. What is it about now that gives you the confidence to increase your pretax return targets? And three to five years, I guess, that would be what, somewhere between 2029 and 2031 if I'm reading that correctly.
+
+Michael O’Grady: Yeah. And Mike, I would say it's a few things. And they're aligned with strategy and with what we're seeing. So the from the first perspective is we've talked about optimized growth. And we've talked about it now for a few years here. And the whole point on that was focusing on scalable growth focusing on profitable growth. And that has a couple dynamics. One is just the mix overall for the company. So the emphasis on growing the wealth management business faster and asset management and those two businesses have higher margins. So just the mix shift that we'd like to see as we grow those businesses.
+
+And then even within asset servicing, focusing on, again, scalable opportunities, and where we've built out our capabilities. In those specialized areas or segments. Where we have the scale to not only compete effectively but do so in a profitable way. So we're seeing that work. So that's the first thing I'll say. They that gives us confidence as we go forward. The second is around productivity. You know, again, you heard me mention our productivity for 2025 was about 4% of our expense base. And this year, you know, we bumped that up. It's gonna be know, closer to 5%. And a lot of that is because of the impact we're seeing of AI.
+
+It lends itself to a lot of our activities. Across the company, but I would say particularly in asset servicing and in the COO organization. So that makes the business more scalable is what we're seeing. Long way to go. But that's why, you know, I'll say that three to five-year time frame makes sense. To see that. And then the third is on returns. We have a strong capital position. We always wanna have a strong capital position. You know? So we feel good about the level that we're at. And as you saw, we purchased repurchased more than a 100% of our net income this year.
+
+Dave mentioned we'll be, you know, somewhere in that neighborhood next year or excuse me, 2026. So that is a demonstration of just the level of capital we think we need in the business. But, also, I would say, the clarity and stability on the capital regime and regulations around that also gives us more confidence in that level. So you put that together and also just trying to raise the bar to make sure that we're doing everything we can to meet the financial expectations of our shareholders. And, there's still the lingering question about Wood Northern combined with another bank. I assume your board saw these revised targets, approved that.
+
+Michael Mayo: So I guess that puts a fork in the idea of you doing anything other than this organic growth you know Yeah. To the into the medium term. And but if you can confirm that, but also as far as you pursuing acquisitions, I mean, seeing some of your peers do some smaller deal. Deals. Sure. So as we've said consistent, we have to earn our independence. And so, yes, that involves having strong financial performance like that. And so that is absolutely our strategy and our intention. And as always, you know, the board also takes its fiduciary duties very seriously and has to always consider, you know, what would be best, for our stakeholders and for our shareholders.
+
+So that is absolutely the plan. And, yes, to your point, you know, we'll look at acquisitions. We do look at acquisitions. But we're primarily focused on organic growth and generating these types of results. If we see opportunities that we think can help in those areas that I mentioned, along the strategy, that's when we look to deploy capital. Or we think we can get an attractive return on it. Will help us further, meet those targets.
+
+Operator: And our next question is going to come from Steven Chubak from Wolfe Research.
+
+Steven Chubak: Hi, good morning, and thanks for taking my questions.
+
+Michael O’Grady: Sure. Good morning.
+
+Steven Chubak: So maybe to start just on the expense to trust fee ratio. When we think about the in margins that are contemplated in the medium-term guidance, given some of the enhanced focus on improved profitability at what expense to trust ratio are you underwriting new business today? And does the mid-single-digit revenue growth that's contemplated in the guide for earnings this coming year, assume any revenue attrition from shedding less profitable business? Just trying to gauge how the enhanced focus on profitability might impact some of that through the cycle revenue growth.
+
+Michael O’Grady: So the answer to the first part of your question is, yes. When we price new business, we absolutely look at that expense to trust fee ratio. But that's at a, I'll call it, high level. Just meaning that it really depends on the nature of the business as to what the right expense to trust fee ratio is. So you can just imagine, you know, certain relationships, the fee portion of that relationship is going to be you know, higher or lower relative to other, other businesses, other relationships that you're looking to price. So that's one, you know, important factor.
+
+Second is it gets broken down even further as to the types of expenses as a percentage of those fees. So it's very much you know, the expense of trust fee we use is the broader metric. It breaks down much further by business, by product, and by client type on that front. And I would just say that to the second part of your question, yes. We continually look at client profitability. That's something that we view is a part of good relationship management. It's something where, you know, we don't wanna have relationships that are not value generating for both partners, meaning ourselves and our clients.
+
+And we look to, you know, address those relationships in a way that we can get improved profitability as opposed to just necessarily exiting relationships. But from time to time, if it's not aligned, that's when we have to take those types of actions. I wouldn't say there's anything you know, dramatic in there, but it is just something we do on a continual basis.
+
+Steven Chubak: That's great. And for my follow-up, just on the NII and maybe the NIM outlook more specifically, NIM in the quarter reached a post GF high. You guys have been very focused on optimizing the balance sheet. Was hoping you could unpack as we think about the glide path towards a 33% margin, how much of that is a function of continued benefit from rate tailwinds versus volume? Just trying to gauge what's gonna how you're thinking about sustainable NII growth over the next couple of years, so beyond 2026?
+
+David W. Fox: Yeah. So a couple of things. The NIM in the quarter, of course, was artificially boosted by about three points because of the FTE true-up that we did. So think more high one seventies than one eighty one. The second thing would be that as we go forward, we have a lot of levers we can pull both on the asset and the liability side. And we don't see a lot of compression in the NIM until we get to much lower interest rates. And so from our perspective, we think during the course at least of 26, would never wanna do an estimate of 27 at this point.
+
+But in '26, we think we can keep the NIM pretty stable during the course of the year in the January. And that's how we're looking at it going forward. So obviously, deposit growth something that we're looking at. Quite carefully and in particular in the wealth management business. There is an effort going on to get our loan to deposit ratio higher within that business. And so from that perspective, we're trying to drive more deposit growth, but we're also looking at both sides, asset and liability side, to make sure we have offsetting measures.
+
+And we really feel like we have a lot we can still do I would also tell you to keep in mind that a lot of deposit pricing actions that we took we took in the middle to the end of last year. And so we haven't lapped those yet. So as we go into the first and second quarters, it gives us more confidence around our NII guide, and our ability to continue to kinda grow that line going forward.
+
+Operator: And our next question is going to come from Betsy Graseck from Morgan Stanley.
+
+Betsy Graseck: Thank you. Just one follow-up on the deposit question here. I know you indicated there was a bit of a boost in the quarter with the government shutdown. And when I look at the balance sheet, it looks like most of that boost came from non-US offices and interest-bearing. I just anticipate that the q increase that we got there around $7 billion comes out over the course of the quarter. As you've been discussing, it's gonna take some time to flow out. Is that the level about that you see as being unusually high from the government shutdown.
+
+David W. Fox: No. I mean, I think the increase in the noninterest bearing was around 3 I do think there was a lot of new business as well that we grow with new business, but I think there was also some cash hoarding as I mentioned previously, because of the lack of economic data. So I wouldn't take out the entire $7 billion. A lot of that was just normal growth that we would have in the quarter.
+
+Betsy Graseck: Okay. Perfect. And then follow-up question here is on the buyback. You indicate, you know, over a 100% payout ratio. And I just wanted to understand, what's the governor on the buyback? Which capital ratios are you thinking about with regard to how high and how long you let that over a 100% ride? Thank you.
+
+David W. Fox: Yeah. It's a good question. And, you know, the variables the number of variables in that decision are many. It's regulatory capital. It's earnings power. It's ROE, loan growth, dividends, m and a. You go through the entire menu of what you're looking at, and then share price obviously has a role. But at the end of the day, if we feel there's an opportunity to reinvest in the business, that's also compelling. But right now, we feel as if we'll have that ability going forward into 2026 sort of the same way we did in 2027. That's how we're looking at it.
+
+Operator: And our next question is gonna come from Glenn Schorr from Evercore.
+
+Glenn Schorr: Let's start with an easy one. FX trading was strong, better than peers. In the text, you talk about lower FX swap activity on your part. Could we just break down what's what's you driven versus client driven and just so we can get our expectations going forward? Thanks.
+
+David W. Fox: Yeah. So, obviously, volatility and volumes will help us quite a bit in the quarter, but we also added quite a few new clients. And one of the things we don't talk about a lot as it relates to foreign exchange flows is the integrated trading solutions business or the outsourced business we have in both FX and brokerage. And we've seen a much greater adoption as clients start to realize that they can offload middle and back office functions on an agency basis to us. As a result of that, we get more flows because of it. So the growth in that ITS business has really been strong and continues to be strong.
+
+So I would say it's a combination of volume, I'd also say it's also a lot to do with the traction we've gotten in our integrated solutions business and outsourcing going forward.
+
+Michael O’Grady: And just to add to that, Glenn, that level of activity that Dave's talking about, is more consistent than what comes through the FX line there because of that swap activity. And so this quarter, just the nature of the swap activity, I resulted in more of that showing up in the FX line and less in NII. Even though know, the actual level of activity was not that much greater than the previous quarters.
+
+Glenn Schorr: Okay. I don't wanna put words in your mouth, but does that mean this quarter is as good as we got as a jumping-off point?
+
+David W. Fox: But, know, obviously, dependent on the markets. Yeah. I mean, volatility is gonna play a huge role there. I do think it's gonna steadily tick up because of the additional clients we're bringing in. So I would just say that in that business generally, there is more traction than just waiting around for clients to make a decision around their hedging. There's proactive sourcing of new business going on as well.
+
+Operator: And our next question is gonna come from Ken Usdin from Autonomous Research.
+
+Ken Usdin: Hi. Good morning, guys. This is Bob Chetzalin in for Ken. Sure. How are you guys talking about growing the wealth and asset businesses, which helps the PTM. How do you guys just think about the split between the two businesses? Do you still envision high twenties for the asset servicing while wealth grows at current? PTM margins?
+
+Michael O’Grady: Yeah. So I would say that with the asset servicing business, it had a good quarter from a margin perspective, but there's still more work that needs to be done in order to get it consistently at the level of margins that we expect for that business in the high 20s. And with the wealth management business, it already has very attractive margins. We're looking to grow that business faster. And, you know, to the extent that came at some margin dilution, if it if you will, that would be okay if we were getting the growth that's creating more value, on that side.
+
+So it's you know, in the right range, but not something where we operate that business in order to just maintain high margins.
+
+Bob Chetzalin: Got it. And just in terms of just organic growth trends, within each business, what was the organic growth rate for this quarter? And how do you envision that to pick up over the next few years? Any color on that would be great.
+
+Michael O’Grady: Sure. So within the wealth management business, the organic growth rate was somewhere in the for the year which is also consistent with the quarter, kind of the 1% to 2% range. As Dave talked about earlier, there are different parts of the business that are growing faster or slower within that. So a GFO, for example, is at a higher organic growth rate. The business the ultra-high-net-worth, so think about families with a net worth above $10 million. Growing faster. And then also, the advisory, component of what we do. Has a higher organic growth rate right now, whereas the product portion, of the fee has been flat.
+
+And so as we go forward, we expect that combination, to increase. And that's why the strategies that I talked about are focused on that. Asset servicing, it had strong organic growth rate in the fourth quarter. You know, closer to kind of 2%, 3%. And as we've talked about before, very focused on making sure that's scalable profitable growth for us. So it's at an attractive level for us, at this point.
+
+Operator: And our next question is going to come from David Smith from Truist Securities.
+
+David Smith: Good morning. I was wondering if you'd help us frame out how the degree of operating leverage might move depending on the revenue backdrop I think this past year, for example, you did about 7% revenue growth and got closer to 200 points of operating leverage. You know, if the revenue environment ends up being similar next year, you know, is that 200 basis points, like, plus or minus a decent way to think about how you might, you know, keep the expense growth moving.
+
+And on the flip side, you know, how you know, painful would the revenue environment have to be for you to feel like you would be better served going below a point of operating leverage in order to keep all the all the investments that you still wanna make for the longer-term health of the business?
+
+David W. Fox: Yeah. I think the way I would have you guys this year focus on the expense line in particular and then the operating leverage that comes out of that is the fact that our planning process this year is a little bit different than it was last year. In that, we start with productivity. We don't start with, I got this much last year in expenses, and I'm gonna increase it by x or y. We start with productivity. And then we look at that number relative to the investments we wanna make during the course of the year. And that implies an expense growth rate.
+
+And you kinda go back and forth that until you sort of land where you think you should land. And so from our perspective, keeping that 1% is critical. In any environment. And the idea is from my perspective, not to be attached to a particular expense growth number but to know that we have the discipline built in the muscle memory developed within the company to flex up or flex down if we need to. We don't wanna starve our businesses of growth opportunities. And right now, we're seeing a lot of really interesting growth opportunities organically within the company.
+
+And so to the extent that the environment lets us do that, we wanna maintain the one point of operating leverage, but at the same time, be able to invest in those businesses. So we don't sell for one, two, three, four. We sell for greater than one. Right? And so and then we look at every quarter in terms of the relative investments we wanna make, and we balance that against know, what we're seeing in the following quarter as well.
+
+David Smith: Okay. I mean, just in your base case, though, if you're doing about five points of efficiency, and net expenses are growing something like 4%, you know, of those 9% of, like, gross expense growth approximately, could you break it down for us how much of that would be volume and revenue related versus new investments to grow the bank?
+
+David W. Fox: Well and obviously, a large part of our expense base is compensation. Right? And then it's gonna be our technology spending. If you look at equipment and software as an example of that, you know, depreciation is two-thirds of that. So when you think a little bit about the additional investment we're gonna be making in the course of the year, a lot of that is gonna be growth investment. Right, from the business perspective. So that's really what I'm talking about is the growth investment. So if we're able to free anything up, during the course of the year, it's going to go towards the business growth. Not towards the, you know, the operate the bank growth, for example.
+
+We feel like we've got a very good handle on our tech expenses, on our modernization expenses at this point. So that additional dollar flow would go into those growth levers.
+
+Operator: And our next question is going to come from Gerard Cassidy from RBC Capital Markets.
+
+Gerard Cassidy: Thank you. Hi, Mike. Hi, Dave.
+
+Michael O’Grady: Good morning.
+
+David W. Fox: At the risk of being called a commotion again like I was on one of your peer calls earlier in the week. Can you guys the setup for yourselves, your peers, the banking industry is very positive. Going into 2026. And you know, we always are looking at, you know, both the positives and risks. Can you share with us, aside from the geopolitical environment that we're all dealing with, what when you look around corners, what are you guys watching for? Is that know, you gotta make sure we don't get surprised by as we as 2026 unfolds.
+
+Michael O’Grady: Sure. So as you know, Gerard, that can be either incredibly complex, or relatively simple. And I would say we look around all the corners as best we can. We worry about everything. But if you boil your question down to, okay, what can have a very negative impact on the environment, which to your point right now is very positive, certainly, on one front, if interest rates change dramatically, that is more difficult for us and for other financial institutions to adjust. You know, we've seen that in the past. When interest rates go up 500 basis points in a year, that is a challenge to the financial models of financial institutions. So that can be up.
+
+Certainly, one direction, it creates big issues. And also down. When you think about the impact on zero rates, when you have waivers on money market funds, things like that. That's where, like, big impact second, obviously, is the market. You know, much of what we do is priced on AUM levels, AUC levels, AUA levels that are based on the market. And a lot of our growth that we've had this year is based on those strong market levels. So anything that obviously causes the markets to go down, almost like regardless of what it is, is concerning, and we'll have a big financial impact to us.
+
+Then the last thing I would just say is you have challenging operational environments. Just given the nature of our business. The pandemic is certainly an example of that. Where it's extreme and how you have to be able to operate the business to continue to provide the services to your clients. And once again, hard to predict those. We try to do a lot. To prepare for them, to anticipate them, and you've seen in the last few years, invest to be able to deal with those types of environments as well. So trying to do everything we can. Can't predict it, but, you know, hope for the best.
+
+Gerard Cassidy: No. Very helpful. I appreciate the insights, Mike. Thank you.
+
+Michael O’Grady: Sure.
+
+Operator: And there are no further questions in the queue at this time. I'd like to turn the conference back to Jennifer Childe for any additional or closing remarks.
+
+Jennifer Childe: Thanks for joining us, and we look forward to speaking with you again soon.
+
+Operator: And this concludes today's call. We appreciate your participation. You may now disconnect.
+
+This article is a transcript of this conference call produced for The Motley Fool. While we strive for our Foolish Best, there may be errors, omissions, or inaccuracies in this transcript. Parts of this article were created using Large Language Models (LLMs) based on The Motley Fool's insights and investing approach. It has been reviewed by our AI quality control systems. Since LLMs cannot (currently) own stocks, it has no positions in any of the stocks mentioned. As with all our articles, The Motley Fool does not assume any responsibility for your use of this content, and we strongly encourage you to do your own research, including listening to the call yourself and reading the company's SEC filings. Please see our Terms and Conditions for additional details, including our Obligatory Capitalized Disclaimers of Liability.

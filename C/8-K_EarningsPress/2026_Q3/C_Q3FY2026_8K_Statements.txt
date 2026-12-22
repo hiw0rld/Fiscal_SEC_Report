@@ -1,0 +1,303 @@
+CITIGROUP INC. (NYSE: C) — Q3 FY2026 FINANCIAL STATEMENTS & BANK-SPECIFIC DATA WORKPAPER
+Release date: 2026-10-13
+Period ended: 2026-09-30
+Currency: USD in millions, except per-share data, ratios and where explicitly stated as USD billions
+Primary source: 8-K Exhibit 99.2 / Citigroup Quarterly Financial Data Supplement
+Supporting sources: Q3 FY2026 earnings call transcript; Q2 FY2026 Form 10-Q; FY2025 Form 10-K
+Confidence tags: [确认] company filing/transcript; [核验] company filing matched to FMP; [限制] latest 8-K does not disclose requested portfolio detail
+
+================================================================================
+1. HEADLINE ANCHOR AND FMP VERIFICATION
+================================================================================
+
+Headline anchors [确认]
+Revenue, net of interest expense (Q3):                 $23,845
+Citigroup net income (Q3):                              $5,245
+Diluted EPS (Q3):                                         $2.85
+Average diluted shares (Q3):                             1,706.6
+Income for diluted EPS purposes (Q3):                    $4,861
+RoTCE (Q3):                                                11.5%
+
+Mathematical checks
+Diluted EPS × company average diluted shares:
+  $2.85 × 1,706.6m = $4,863.8m vs income for EPS purposes $4,861m;
+  difference 0.06%, PASS. Net income is higher because preferred dividends and
+  NCI/earnings allocation are reflected before arriving at EPS-purpose income.
+
+FMP verification run on 2026-10-24 [核验]
+FMP period / filing date:                    2026-09-30 / 2026-10-13
+FMP revenue:                                            $23,813
+Company revenue:                                        $23,845
+Difference:                                                  $32 (0.13%)
+FMP net income / company net income:             $5,245 / $5,245
+FMP diluted EPS / company diluted EPS:              $2.85 / $2.85
+FMP EPS × standardized shares check:                  0.1% difference
+Conclusion: core Revenue/NI/EPS are verified; the $32m revenue difference is a
+standardization/classification difference and company 8-K figures govern.
+Saved verification JSON:
+../log/C_FMP_Verify_2026Q3.json
+
+================================================================================
+2. CONSOLIDATED INCOME STATEMENT — FIVE-QUARTER TREND
+================================================================================
+
+USD millions                         Q3'25    Q4'25    Q1'26    Q2'26    Q3'26    QoQ      YoY
+Interest income                      36,690   36,649   35,513   37,662   38,765    +3%      +6%
+Interest expense                     21,750   20,984   19,772   20,537   21,783    +6%       0%
+Net interest income (NII)            14,940   15,665   15,741   17,125   16,982    -1%     +14%
+Non-interest revenue                  7,150    4,206    8,892    7,641    6,863   -10%      -4%
+Total revenue                        22,090   19,871   24,633   24,766   23,845    -4%      +8%
+Operating expenses                   14,290   13,840   14,311   14,215   13,952    -2%      -2%
+PCL on loans                          2,259    2,200    2,605    2,603    2,416    -7%      +7%
+Total provisions/PBC                  2,450    2,220    2,805    2,522    2,586    +3%      +6%
+Pretax income                         5,350    3,811    7,517    8,029    7,307    -9%     +37%
+Income tax                            1,559    1,288    1,578    2,005    1,887    -6%     +21%
+Net income before NCI                 3,790    2,522    5,938    6,024    5,420   -10%     +43%
+Citigroup net income                  3,752    2,471    5,785    5,831    5,245   -10%     +40%
+Diluted EPS ($)                        1.86     1.19     3.06     3.15     2.85   -10%     +53%
+
+Q3'25 comparability: operating expenses included a $726m Mexico goodwill
+impairment ($714m after tax). Q3'26 net income grew 17% against Q3'25 net income
+excluding that notable item ($4,466m), versus reported growth of 40%.
+
+================================================================================
+3. BANK-SPECIFIC PROFITABILITY AND CAPITAL — FIVE-QUARTER TREND
+================================================================================
+
+Metric                               Q3'25    Q4'25    Q1'26    Q2'26    Q3'26
+NIM (net interest margin)              2.40%    2.49%    2.46%    2.54%    2.43%
+Efficiency ratio                       64.7%    69.6%    58.1%    57.4%    58.5%
+RoTCE                                  8.0%     5.1%    13.1%    13.0%    11.5%
+RoCE / common-equity ROE               7.1%     4.5%    11.5%    11.4%    10.1%
+CET1 ratio (binding approach)          13.27%   13.18%   12.75%   12.78%   12.8%
+SLR                                    5.52%    5.48%    5.25%    5.15%    5.0%
+TBVPS ($)                              95.72    97.06    99.01   100.89   101.59
+BVPS ($)                              108.41   110.01   112.22   114.74   115.61
+
+NIM is the taxable-equivalent NII divided by average interest-earning assets.
+Q3'26 taxable-equivalent NII was $17,009m and average interest-earning assets
+were $2,776.3bn. NIM declined 11bp QoQ but increased 3bp YoY.
+
+CET1 detail (USD millions)             Q3'25    Q4'25    Q1'26    Q2'26    Q3'26
+CET1 capital                           158,480   157,099   154,729   157,547   157,424
+Standardized RWA                     1,194,274 1,192,174 1,214,025 1,232,309 1,231,898
+Standardized CET1 ratio                 13.27%    13.18%    12.75%    12.78%    12.8%
+
+Current Q3'26 regulatory minimum: 11.6%; management buffer: approximately
+120bp. Management's directional CET1 target is 13.1%, assuming the regulatory
+minimum rises to 13.1% from January 2028; final capital-rule uncertainty remains.
+
+NII sensitivity (latest filed Q2'26 Form 10-Q; static-balance-sheet, +100bp shock)
+USD NII impact:                                           -$342
+Non-USD NII impact:                                      +$1,576
+Total 12-month NII impact:                               +$1,234
+Initial after-tax AOCI impact:                           -$3,046
+Initial CET1 impact:                                        -18bp
+Interpretation: aggregate asset-sensitive due to non-USD Services balances, but
+higher rates have a near-term AOCI/CET1 cost and USD NII is liability-sensitive.
+
+================================================================================
+4. BALANCE SHEET, LOANS AND DEPOSITS
+================================================================================
+
+USD billions                         Q3'25    Q4'25    Q1'26    Q2'26    Q3'26    QoQ      YoY
+Total assets                         2,642.5  2,657.2  2,777.7  2,894.7  2,941.3   +2%     +11%
+Gross loans                            733.9    752.2    761.6    793.7    819.7   +3%     +12%
+Consumer loans                         398.6    408.5    402.4    416.5    418.4    0%      +5%
+Corporate loans                        335.3    343.7    359.2    377.1    401.3   +6%     +20%
+Deposits                             1,383.9  1,403.6  1,446.2  1,492.6  1,505.3   +1%      +9%
+U.S. deposits                          709.6    734.7    756.9    788.1    805.3   +2%     +13%
+International deposits                 674.3    668.9    689.3    704.5    700.0   -1%      +4%
+Long-term debt                         315.8    315.8    307.6    333.7    345.8   +4%      +9%
+Common equity                          194.0    192.2    191.4    192.5    191.4   -1%      -1%
+Tangible common equity                 171.3    169.6    168.9    169.2    168.1   -1%      -2%
+
+Q3'26 liquidity: average LCR 114%; available liquidity resources >$1tn.
+Deposit mix risk: U.S. interest-bearing deposits rose 15% YoY while U.S.
+non-interest-bearing deposits rose 3%, evidencing migration toward paid funding.
+
+Q3'26 loan detail (USD billions)
+Corporate North America / International:                    184.1 / 217.2
+Services / Markets / Banking corporate loans:              103.8 / 203.5 / 85.5
+USCC GPCC / PLCC / installment EOP loans:                  150.3 / 27.6 / 4.1
+
+================================================================================
+5. CREDIT QUALITY — PCL, NCO, ACL AND NPL (RULE 15)
+================================================================================
+
+USD millions unless stated           Q3'25    Q4'25    Q1'26    Q2'26    Q3'26
+PCL on loans                           2,259    2,200    2,605    2,603    2,416
+NCO / NCL                              2,214    2,190    2,208    2,404    2,217
+Loan reserve build (PCL - NCO)            45       10      397      199      199
+ACLL balance                          19,206   19,247   19,636   19,961   20,091
+ACLL / total loans                      2.65%    2.58%    2.61%    2.54%    2.48%
+Annualized NCO rate                     1.21%    1.18%    1.19%    1.23%    1.09%
+Non-accrual loans                      3,678    3,619    3,371    3,229    3,254
+NPL / total loans                       0.50%    0.48%    0.44%    0.41%    0.40%
+ACLL / NPL                               522%      532%      582%      618%      617%
+
+Q3'26 ACLL / annualized NCO:
+  $20,091m / ($2,217m × 4) = 2.27 years.
+
+Q3'26 total ACL detail
+ACLL:                                                   $20,091
+ACL on unfunded lending commitments:                     $2,044
+ACLL + ACLUC:                                           $22,135
+Other ACL:                                                 $240
+Total ACL:                                              $22,375
+
+Q3'26 company-reported firmwide net reserve build was $369m, comprising the
+$199m loan reserve build plus reserve changes on unfunded commitments and other
+credit/benefit items. This differs from the strict Rule 15 PCL-on-loans minus NCO
+measure of $199m; both are retained to avoid mixing scopes.
+
+Q3'26 portfolio ACL detail
+Portfolio                  ACLL balance     ACLL / loans    Q3 reserve build/(release)
+U.S. Cards                    $13,731m           7.72%              +$213m
+Total USCC                    $14,144m             N/D              +$207m
+Total consumer               $16,721m           4.00%              +$271m
+Total corporate               $3,370m           0.86%               -$72m
+
+CECL macro assumptions [确认, transcript]
+Eight-quarter weighted-average unemployment rate:            5.3%
+Downside-scenario average unemployment rate:                nearly 7%
+Scenario weights and Q3 GDP path:                           not disclosed in 8-K/call
+Latest filed Q2 base-case assumptions were 4.3% eight-quarter unemployment and
+2.0% U.S. real GDP growth for 2026-2028; the Q3 weighted figure is not directly
+comparable because it includes scenario weighting.
+
+================================================================================
+6. U.S. CREDIT CARDS — FIVE-QUARTER TREND
+================================================================================
+
+Metric                               Q3'25    Q4'25    Q1'26    Q2'26    Q3'26
+GPCC NCO rate                          3.85%    3.78%    3.87%    4.01%    3.51%
+PLCC NCO rate                          4.67%    4.77%    5.05%    4.79%    4.19%
+Installment NCO rate                   6.43%    6.00%    6.19%    6.54%    5.65%
+GPCC 90+ delinquency                   1.27%    1.32%    1.39%    1.21%    1.21%
+PLCC 90+ delinquency                   2.08%    2.13%    2.15%    1.92%    1.92%
+GPCC 30-89 delinquency                 1.21%    1.23%    1.20%    1.17%    1.16%
+PLCC 30-89 delinquency                 2.07%    1.99%    1.98%    1.84%    1.96%
+GPCC EOP loans ($bn)                   137.7    143.2    138.7    149.2    150.3
+PLCC EOP loans ($bn)                    29.8     30.5     28.3     28.4     27.6
+
+Q3'26 portfolio quality: approximately 86% of balances were to customers with
+FICO scores of at least 660. Management reduced FY2026 total U.S. card NCO-rate
+guidance to around 4%, the low end of its prior range.
+
+================================================================================
+7. CRE, NBFI/PRIVATE CREDIT AND LEVERAGED FINANCE
+================================================================================
+
+CRE [latest detailed filing is Q2'26 10-Q]
+CRE/construction/land-development unfunded commitments:
+  June 30, 2026: $16,132m vs December 31, 2025: $14,811m (+8.9%).
+Wealth classifiably managed loans were approximately $52bn (25% of Wealth loan
+portfolios), including securities-based lending, CRE, personal/small-business
+and other loans; 68% were investment grade. The filing does not separately state
+Q3 CRE funded loans, CRE criticized balances, office-only balances or CRE NCO
+rate. No estimate is inserted.
+
+NBFI/private credit [latest detailed filing is Q2'26 10-Q]
+Pure NBFI exposure is not separately quantified in the available 8-K/10-Q.
+Closest disclosed broad category, "Banks and finance companies":
+  Total / funded / unfunded exposure:        $115,640m / $81,060m / $34,580m
+  Investment grade:                         $103,937m (89.9% of total)
+  Criticized performing / non-performing:   $1,156m / $93m
+  NCO:                                      $1m
+Because this category includes banks, it must not be relabeled as pure NBFI.
+
+Leveraged loans
+No separate funded leveraged-loan balance, criticized balance or covenant-
+breach count is disclosed in the available Q3 8-K, call, or Q2 10-Q. The Q2
+10-Q says hedges cover the leveraged-finance pipeline; the Q3 call stated Citi
+led an $11bn high-yield offering, which is underwriting activity, not retained
+credit exposure. No exposure figure is inferred.
+
+================================================================================
+8. CAPITAL RETURN, TRANSFORMATION AND REGULATORY REMEDIATION
+================================================================================
+
+Capital return [确认]
+Q3 common buybacks:                                       $3.0bn
+Q3 total common capital returned incl. dividends:         $4.1bn
+YTD common buybacks:                                     $13.3bn
+Quarterly common dividend increase:                          12%
+Q3 common shares outstanding:                           1,655.2m
+YoY reduction in common shares outstanding:                   7%
+Repurchase authorization:                                  $30bn program
+
+Transformation / investment [确认]
+FY2025 transformation-related expenses:                    ~$3.3bn (+14% YoY)
+YTD Q3'26 severance:                                       >$1.0bn
+Q3'26 severance:                                           ~$200m
+H2'26 investment pull-forward:                             ~$500m
+Three-year incremental investment envelope:                 ~$5bn
+The $500m is inside, not additional to, the $5bn plan; about half landed in Q3.
+Exit/wind-down stranded-cost run rate:                      ~$100m per quarter
+Direct staff:                                               217k, -4% YoY
+
+Regulatory remediation [confirmed from FY2025 10-K and Q3 call context]
+The October 2020 FRB and OCC consent orders remain the core remediation program.
+The OCC terminated its July 2024 amendment in December 2025, but that is not the
+same as terminating the original 2020 order. The program covers enterprise risk
+management, compliance, data quality/governance and internal controls.
+Management said >80% of transformation programs were at or near target state at
+FY2025 year-end. Q3 management emphasized declining transformation costs and
+modernized technology, but did not announce termination of the 2020 orders.
+
+================================================================================
+9. GUIDANCE, CONSENSUS, MARKET REACTION AND VALUATION
+================================================================================
+
+FY2026 updated guidance [Q3 call]
+RoTCE:                                                     above 11%
+NII ex-Markets growth:                                     mid-to-high 6%
+Prior original NII ex-Markets growth:                      5%-6%
+Efficiency ratio:                                          below 60%
+U.S. card NCO rate:                                        around 4%
+Q4 Markets revenue seasonality:                            about -20% QoQ,
+                                                           possibly slightly more
+Near-term RoTCE target:                                    11%-13%
+Long-term sustainable RoTCE target:                        14%-15%
+
+Consensus and market reaction (sources dated 2026-10-13)
+Reported EPS / LSEG consensus:                             $2.85 / $2.66
+Reported revenue / consensus range:                        $23.845bn / ~$23.66-23.72bn
+Efficiency ratio / four-analyst average:                   58.5% / 61.0%
+TBVPS / four-analyst average:                              $115.61 / $115.47
+Share price pre-release close / release-day close:         $131.92 / $124.53
+Release-day move:                                          -5.6%
+Reuters midday move:                                       -3.2%
+
+P/TBV at release-day close:
+  $124.53 / $101.59 = 1.23x.
+This is not an absolute discount to tangible book; the "discount" thesis is a
+relative franchise/return discount that can close only if RoTCE sustainably
+exceeds cost of equity and regulatory execution risk declines.
+
+Illustrative re-rating using Q3 TBVPS $101.59 (not a price target):
+  1.10x P/TBV = $111.75
+  1.23x P/TBV = $124.96
+  1.30x P/TBV = $132.07
+  1.50x P/TBV = $152.39
+
+Gordon justified P/TBV = (RoTCE - g) / (COE - g), using illustrative COE 10%
+and g 3%:
+  RoTCE 11.5% -> 1.21x
+  RoTCE 12.0% -> 1.29x
+  RoTCE 14.5% -> 1.64x
+These are scenario mechanics, not observed consensus or forecasts.
+
+================================================================================
+10. DATA LIMITATIONS
+================================================================================
+
+1. Q3 Form 10-Q was not in the local source set; Q3 8-K has no full Notes.
+2. Q3 portfolio-specific CRE, pure NBFI/private-credit and leveraged-loan
+   exposures were not disclosed in the available materials and are not inferred.
+3. Q3 CECL scenario weights and base-case GDP path were not disclosed.
+4. P/TBV market calculation uses the 2026-10-13 close, the documented immediate
+   market-reaction date, rather than an unverified 2026-10-24 intraday quote.
+5. Bank statements do not use manufacturing COGS/gross-profit/FCF conventions;
+   NII/NIM, credit, capital, RoTCE and P/TBV are the governing analytical frame.

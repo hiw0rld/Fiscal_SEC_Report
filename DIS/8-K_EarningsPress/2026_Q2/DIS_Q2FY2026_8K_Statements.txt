@@ -1,0 +1,285 @@
+==================================================================================
+DIS — Q2 FY2026 Financial Statements (8-K Earnings Press Release)
+==================================================================================
+Currency: USD (In millions, except per share data)
+Data Source: 8-K EX-99.1 (Release Date: 2026-05-06)
+Fiscal Quarter Ended: March 28, 2026 (Q2 FY2026)
+Prior Year Quarter: March 29, 2025 (Q2 FY2025)
+FMP Cross-Validation: ✅ Passed (2026-07-28)
+
+==================================================================================
+Consolidated Income Statement (GAAP)            Q2 FY2026    Q2 FY2025    YoY%
+==================================================================================
+Revenues
+  Services                                        22,684       21,258      +7%
+  Products                                         2,484        2,363      +5%
+Total Revenues                                    25,168       23,621      +7%    [确认]
+
+Costs and Expenses
+  Cost of services (excl D&A)                    -14,417      -13,378      -8%
+  Cost of products (excl D&A)                     -1,484       -1,432      -4%
+  Selling, general, admin and other               -4,073       -3,981      -2%
+  Depreciation and amortization                   -1,405       -1,324      -6%
+Total Costs and Expenses                         -21,379      -20,115      -6%
+
+Implied Operating Income (Rev - Total Costs)       3,789        3,506      +8%
+  Implied OPM                                     15.1%        14.8%    +24bp
+
+Restructuring and impairment charges                -239         -109      N/M
+Interest expense, net                               -240         -346     +31%
+  — Interest expense (gross)                        -473         -471       —
+  — Interest income, invest income & other           233          125     +86%
+Equity in the income of investees                     57           36     +58%
+
+Income before income taxes                         3,367        3,087      +9%
+Income taxes                                        -902          314      N/M
+  Effective Tax Rate (GAAP)                        26.8%       -10.2%
+  ETR excl prior-year tax benefit                  26.8%        22.8%
+Net income                                         2,465        3,401     -28%
+  NI attributable to NCI                            -218         -126     -73%
+Net income attributable to Disney                  2,247        3,275     -31%
+  Net Margin (to Disney)                            8.9%        13.9%
+
+Diluted EPS                                        $1.27        $1.81     -30%    [确认]
+Basic EPS                                          $1.27        $1.81     -30%
+Diluted Shares Outstanding                         1,772        1,814     -2.3%
+Basic Shares Outstanding                           1,766        1,808     -2.3%
+
+==================================================================================
+Non-GAAP Adjusted EPS Reconciliation             Q2 FY2026    Q2 FY2025
+==================================================================================
+GAAP Diluted EPS                                   $1.27        $1.81
+  + Acquisition Amortization                       +0.12        +0.16
+  + Restructuring & impairment charges             +0.12        +0.05
+  + Non-cash tax (NFL Transaction)                 +0.05           —
+  - Resolution of prior-year tax matter               —         -0.56
+Adjusted (Non-GAAP) EPS                            $1.57        $1.45      +8%    [确认]
+
+Adjusted Pre-Tax Income                            3,919        3,592      +9%
+Adjusted Tax Expense                                -879         -819
+Adjusted After-Tax Income (before NCI)             3,040        2,773     +10%
+Adjusted ETR                                       22.4%        22.8%
+
+==================================================================================
+Total Segment Operating Income                   Q2 FY2026    Q2 FY2025    YoY%
+==================================================================================
+Income before income taxes                         3,367        3,087
+  + Corporate & unallocated shared expenses          380          395
+  + Equity in loss of India JV                        64          103
+  + Restructuring & impairment                       239          109
+  + Interest expense, net                            240          346
+  + Acquisition Amortization                         313          396
+Total Segment Operating Income                     4,603        4,436      +4%    [确认]
+  Segment OI Margin                                18.3%        18.8%    -50bp
+
+==================================================================================
+Segment Revenue & Operating Income               Q2 FY2026    Q2 FY2025    YoY%
+==================================================================================
+ENTERTAINMENT
+  Subscription and affiliate fees                  7,801        6,858     +14%
+  Advertising                                      1,670        1,598      +5%
+  Content sales                                    1,725        1,594      +8%
+  Other                                              519          632     -18%
+  Total Revenue                                   11,715       10,682     +10%
+  Segment Operating Income                         1,336        1,258      +6%
+  Segment OI Margin                                11.4%        11.8%    -35bp
+
+  — SVOD Revenue                                   5,486        4,862     +13%
+    — Subscription fees                            4,708        4,057     +16%
+    — Advertising                                    821          733     +12%
+    — Other                                          -43           72      N/M
+  — SVOD Operating Income                           582          310     +88%
+  — SVOD Operating Margin                          10.6%         6.4%   +424bp
+  — Other Entertainment OI                           754          948     -20%
+
+SPORTS
+  Subscription and affiliate fees                  3,251        3,080      +6%
+  Advertising                                      1,132        1,157      -2%
+  Other                                              226          297     -24%
+  Total Revenue                                    4,609        4,534      +2%
+  Segment Operating Income                           652          687      -5%
+  Segment OI Margin                                14.1%        15.2%   -103bp
+
+EXPERIENCES
+  Theme park admissions                            3,092        2,919      +6%
+  Resorts and vacations                            2,564        2,359      +9%
+  Parks & Exp merch, food & bev                    2,199        2,101      +5%
+  Merchandise licensing and retail                   962          937      +3%
+  Parks licensing and other                          670          573     +17%
+  Total Revenue                                    9,487        8,889      +7%
+  Segment Operating Income                         2,615        2,491      +5%
+  Segment OI Margin                                27.6%        28.0%    -47bp
+
+  — Domestic P&E Revenue                           6,917        6,499      +6%
+  — International P&E Revenue                      1,596        1,441     +11%
+  — Consumer Products Revenue                       974          949      +3%
+  — Domestic P&E OI                                1,909        1,823      +5%
+  — International P&E OI                             227          225      +1%
+  — Consumer Products OI                             479          443      +8%
+
+Eliminations (Revenue)                              -643         -484     -33%
+
+==================================================================================
+Condensed Consolidated Balance Sheet             Mar 28, 2026  Sep 27, 2025
+==================================================================================
+ASSETS
+  Cash and cash equivalents                        5,682        5,695
+  Receivables, net                                14,390       13,217
+  Inventories                                      2,080        2,134
+  Content advances                                 1,167        2,063
+  Other current assets                             1,280        1,158
+  Total Current Assets                            24,599       24,267
+
+  Produced and licensed content costs             30,360       31,327
+  Investments                                      8,397        8,097
+  Parks, resorts and other property
+    Gross PP&E                                    86,202       82,041
+    Accumulated depreciation                     -48,098      -48,889
+    Net PP&E                                      38,104       33,152
+    Projects in progress                           4,966        6,911
+    Land                                           1,185        1,192
+    Total Parks, resorts property                 44,255       41,255
+  Intangible assets, net                          10,062        9,272
+  Goodwill                                        74,682       73,294
+  Other assets                                    12,862       10,002
+  Total Assets                                   205,217      197,514
+
+LIABILITIES
+  AP and other accrued liabilities                19,961       21,203
+  Current portion of borrowings                    8,887        6,711
+  Deferred revenue and other                       7,375        6,248
+  Total Current Liabilities                       36,223       34,162
+
+  Borrowings (Long-Term)                          38,471       35,315
+  Deferred income taxes                            5,050        3,524
+  Other long-term liabilities                     10,161        9,901
+
+EQUITY
+  Common stock + APIC                             62,256       59,814
+  Retained earnings                               62,393       60,410
+  AOCI                                            -2,951       -2,914
+  Treasury stock                                 -12,990       -7,441
+  Total Disney Shareholders' Equity              108,708      109,869
+  Noncontrolling interests                         6,604        4,743
+  Total Equity                                   115,312      114,612
+
+  Total Liabilities and Equity                   205,217      197,514
+
+--- Supplemental BS ---
+Total Debt (Current + LT Borrowings)              47,358       42,026
+Net Debt (Total Debt - Cash)                      41,676       36,331
+Working Capital (CA - CL)                        -11,624       -9,895
+Shares Outstanding (net of treasury), M            1,745        1,791
+Goodwill + Intangibles                            84,744       82,566
+  GW+Intang / Disney Equity                        78.0%        75.1%
+
+==================================================================================
+Cash Flow Statement (GAAP)                        H1 FY2026   H1 FY2025    Q2 FY2026  Q2 FY2025
+==================================================================================
+OPERATING ACTIVITIES
+  Net income                                       4,949        6,045
+  Depreciation and amortization                    2,721        2,600
+  Deferred income taxes                              918           93
+  Equity in income of investees                     -150         -128
+  Cash distributions from equity investees           152           79
+  Net change in content costs & advances           1,999        1,889
+  Equity-based compensation (SBC)                    737          647
+  Other, net                                          55          205
+  Receivables                                     -1,165         -367
+  Inventories                                          3           -1
+  Other assets                                      -350           10
+  AP and other liabilities                          -508       -1,025
+  Income taxes                                    -1,712          -89
+Cash Provided by Operations (CFO)                  7,649        9,958       6,914      6,753
+
+INVESTING ACTIVITIES
+  Investments in parks, resorts (CapEx)           -4,986       -4,328      -1,973     -1,862
+  Acquisitions & investments, net                   -540          -83
+  Other, net                                          57          -62
+Cash Used in Investing (CFI)                      -5,469       -4,473
+
+FINANCING ACTIVITIES
+  Commercial paper, net                            3,480         -791
+  Borrowings                                       5,046        1,057
+  Reduction of borrowings                         -3,537       -2,913
+  Dividends                                       -1,337         -905
+  Repurchases of common stock                     -5,500       -1,785
+  Other, net                                        -314         -216
+Cash Used in Financing (CFF)                      -2,162       -5,553
+
+FX impact                                           -28          -76
+Change in Cash                                       -10         -144
+Cash, beginning                                    5,799        6,102
+Cash, end                                          5,789        5,958
+
+--- Supplemental CF ---
+Free Cash Flow (CFO - CapEx)
+  Quarterly                                                                4,941      4,891
+  H1                                               2,663        5,630
+  FCF Margin (Q2)                                                          19.6%      20.7%
+  FCF Margin (H1)                                   5.2%        11.7%
+
+CapEx as % Revenue (Q2)                                                     7.8%       7.9%
+CapEx as % Revenue (H1)                             9.7%         9.0%
+
+==================================================================================
+Key Metrics & Ratios (Q2 FY2026)
+==================================================================================
+Profitability
+  Gross Profit (Rev - COS - COP)                  9,267        8,811      +5.2%
+  Gross Margin                                     36.8%        37.3%    -50bp
+  Segment OI Margin                                18.3%        18.8%    -50bp
+  Implied OPM (pre-restructuring)                  15.1%        14.8%    +24bp
+  GAAP Net Margin (to Disney)                       8.9%        13.9%      N/M
+  Adjusted Net Margin (approx)                     11.1%        11.1%      —
+  EBITDA (FMP)                                     5,245        4,866      +8%
+  EBITDA Margin                                    20.8%        20.6%    +26bp
+
+Capital Efficiency
+  ROIC (annualized, based on implied OI)             7.1%
+  Invested Capital (Equity+Debt-Cash)            150,384
+  Interest Coverage (Implied OI / Gross IntExp)     8.0x         7.4x
+
+Shareholder Returns (H1 FY2026)
+  Share Repurchases                                5,500
+  Dividends Paid                                   1,337
+  Net Shares Repurchased (H1)                       ~51M
+  YoY Share Count Change (Diluted)                 -2.3%
+
+Balance Sheet Health
+  Total Debt / Disney Equity                        0.44x        0.43x (FY2024)
+  Net Debt / Disney Equity                          0.38x        0.40x (FY2024)
+  GW+Intang / Disney Equity                        78.0%        ⚠️ HIGH
+  Current Ratio                                     0.68x        0.71x
+
+Cash Conversion (Q2)
+  CFO / NI (to Disney)                              3.08x        (healthy)
+  DSO (Receivables / Rev × 90)                      51 days
+  SBC / Revenue (FMP, Q2)                            1.6%
+
+Debt Detail (10-Q)
+  Commercial paper                                  5,580
+  USD denominated borrowings                       40,441
+  Asia Theme Parks borrowings                       1,094
+  Foreign currency & other                            243
+  Total Borrowings                                 47,358
+  Undrawn Credit Facilities                        12,250
+  Feb 2026 new issuance                             3,500 (3-10yr, 3.75-5.05%)
+  Bank covenant: EBITDA interest coverage met by significant margin
+
+==================================================================================
+Notes / Flags
+==================================================================================
+1. DIS has no explicit Operating Income line; implied OI = Revenue - Total Costs & Expenses
+2. Prior year Q2 FY2025 GAAP EPS $1.81 inflated by $1,016M tax benefit (resolution of
+   prior-year tax matter); adjusted EPS $1.45 is the proper comparison base
+3. Q2 FY2026 restructuring: $147M A+E equity investment impairment + $92M severance
+4. CFO H1 decline due to $1,712M tax payments (California wildfire deferral catch-up)
+   vs only $89M prior year; Q2 quarterly CFO actually improved $6,914M vs $6,753M
+5. Fubo Transaction (Oct 2025): +~4% to Entertainment revenue, 70% DIS ownership
+6. NFL Transaction (Jan 2026): ESPN acquired NFL Network for 10% NCI in ESPN;
+   ~$3B transaction value; ~$0.03 dilutive to FY2026 adj EPS due to NCI increase
+7. No standalone COGS line; Gross Profit derived from Cost of Services + Cost of Products
+8. CapEx = "Investments in parks, resorts and other property"
+9. SBC from FMP ($405M Q2); H1 equity-based comp from 10-Q CF = $737M
+10. FMP cross-validation: Revenue/GP/OI/NI/EPS/CFO/CapEx/FCF all confirmed ✅

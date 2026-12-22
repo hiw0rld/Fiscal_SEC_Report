@@ -1,0 +1,12 @@
+# 排除所有个人分析报告与验证日志目录 (log/)
+**/log/
+**/logs/
+*.log
+
+# 系统与缓存文件
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.tmp
+*.swp

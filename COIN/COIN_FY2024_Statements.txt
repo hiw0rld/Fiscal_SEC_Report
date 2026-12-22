@@ -1,0 +1,158 @@
+==================================================================================
+COIN — FY2024 Financial Statements
+==================================================================================
+Currency: USD (In thousands, except per share data)
+Fiscal Year End: December 31
+Data Sources: 10-K
+
+==================================================================================
+Income Statement (GAAP)                                    FY2024        FY2023
+==================================================================================
+Revenue:
+  Transaction Revenue                                     3,986,113     1,519,654
+  Subscription & Services Revenue                         2,307,133     1,406,886
+  Total Net Revenue                                       6,293,246     2,926,540
+  Other Revenue                                             270,782       181,843
+  Total Revenue                                           6,564,028     3,108,383
+
+Operating Expenses:
+  Transaction Expense                                       897,707       420,705
+  Technology & Development                                1,468,252     1,324,541
+  Sales & Marketing                                         654,444       332,312
+  General & Administrative                                1,300,257     1,074,308
+  Gains on Crypto Assets Held for Operations, Net           -71,725             —
+  Crypto Asset Impairment, Net                                    —       -34,675
+  Restructuring                                                   —       142,594
+  Other Operating Expense, Net                                7,933        10,260
+  Total Operating Expenses                                4,256,868     3,270,045
+
+Operating Income (Loss)                                   2,307,160      -161,662
+  Operating Margin %                                          35.2%        -5.2%
+  Interest Expense                                           80,645        82,766
+  Gains on Crypto Assets Held for Investment, Net          -687,055             —
+  Other (Income) Expense, Net                               -29,074      -167,583
+Income Before Tax (EBT)                                   2,942,644       -76,845
+Provision for (Benefit from) Income Taxes                   363,578      -171,716
+  Effective Tax Rate                                          12.4%           n/a
+Net Income (Loss)                                         2,579,066        94,871
+  Net Margin % (on Net Revenue)                               41.0%          3.2%
+
+Net Income Attributable to Common Stockholders:
+  Basic                                                   2,577,755        94,752
+  Diluted                                                 2,591,248        94,751
+Diluted EPS                                                   $9.48         $0.37
+Basic EPS                                                    $10.42         $0.40
+Diluted Shares Outstanding                                  273,377       254,391
+Basic Shares Outstanding                                    247,374       235,796
+
+--- EBITDA (from GAAP) ---
+EBITDA (GAAP OI + D&A)                                    2,434,678       -22,020
+  EBITDA Margin % (on Net Revenue)                            38.7%        -0.8%
+
+==================================================================================
+Balance Sheet (GAAP)                                       FY2024        FY2023
+==================================================================================
+--- Assets ---
+Total Assets                                             22,541,951    14,753,901
+  Cash & Cash Equivalents                                 8,543,903     5,139,351
+  Restricted Cash & Cash Equivalents                         38,519        22,992
+  USDC                                                    1,241,808       576,028
+  Customer Custodial Funds                                6,158,949     4,570,845
+  Crypto Assets Held for Operations                          82,781        74,103
+  Loan Receivables                                          475,370       193,425
+  Crypto Assets Held as Collateral                          767,484       354,008
+  Crypto Assets Borrowed                                    261,052        45,212
+  Accounts Receivable, Net                                  265,251       168,290
+  Other Current Assets                                      277,536       212,540
+  Total Current Assets                                   18,112,653    11,356,794
+  Crypto Assets Held for Investment                       1,552,995       330,610
+  Deferred Tax Assets                                       941,298     1,272,233
+  Software & Equipment, Net                                 200,080       192,550
+  Goodwill                                                1,139,670     1,139,670
+  Intangible Assets, Net                                     46,804        86,422
+  Other Non-Current Assets                                  548,451       375,622
+
+--- Liabilities ---
+Total Liabilities                                        12,265,109     8,472,252
+  Customer Custodial Fund Liabilities                     6,158,949     4,570,845
+  Accounts Payable                                           63,316        39,294
+  Crypto Asset Borrowings                                   300,110        62,980
+  Obligation to Return Collateral                           792,125       355,071
+  Accrued Expenses & Other Current Liabilities              626,820       456,889
+  Total Current Liabilities                               7,941,320     5,485,079
+  Long-Term Debt                                          4,234,081     2,979,957
+  Other Non-Current Liabilities                              89,708         7,216
+
+--- Shareholders' Equity ---
+Total Stockholders' Equity                               10,276,842     6,281,649
+  Common Stock (Class A + B)                                      2             2
+  Additional Paid-in Capital (APIC)                       5,365,990     4,491,571
+  Accumulated Other Comprehensive Loss                      -50,051       -30,270
+  Retained Earnings                                       4,960,901     1,820,346
+
+--- Supplemental ---
+Total Debt (Book Value)                                   4,234,081     2,979,957
+  Net Debt                                               -4,309,822    -2,159,394
+Working Capital                                          10,171,333     5,871,715
+Book Value per Share                                         $40.48        $25.96
+Tangible Book Value                                       9,090,368     5,055,557
+
+==================================================================================
+Cash Flow Statement (GAAP)                                 FY2024        FY2023
+==================================================================================
+--- Operating Activities ---
+Cash from Operations (CFO)                                2,556,844       922,951
+  Net Income                                              2,579,066        94,871
+  Depreciation & Amortization                               127,518       139,642
+  Stock-Based Compensation                                  912,838       780,668
+  Deferred Income Taxes                                     151,315      -216,334
+  Investment Impairment Expense                              18,717        29,375
+  Gains on Crypto Assets Held for Operations, Net           -71,725             —
+  Gains on Crypto Assets Held for Investment, Net          -687,055             —
+  Gain on Extinguishment of LT Debt, Net                          —      -117,383
+  Other Operating Activities, Net                             4,172        97,340
+  Net Changes in Operating Assets & Liabilities            -478,002       326,206
+
+--- Investing Activities ---
+Cash from Investing (CFI)                                  -282,385         5,392
+  Fiat Loans Originated                                  -1,700,055      -586,691
+  Proceeds from Repayment of Fiat Loans                   1,488,500       513,698
+  Business Combinations, Net                                      —       -30,730
+  Other Investing, Net                                      -70,830       -74,843
+
+--- Financing Activities ---
+Cash from Financing (CFF)                                 2,828,921      -811,332
+  Issuance of Common Stock                                  126,140        47,944
+  Taxes Related to Net Share Settlement                    -117,225      -277,798
+  Customer Custodial Fund Liabilities                     1,638,087      -274,822
+  Issuance of Convertible Senior Notes, Net               1,246,025             —
+  Purchases of Capped Calls                                -104,110             —
+  Repayment of Long-Term Debt                                     —      -303,533
+  Fiat Received as Collateral                               567,806        66,014
+  Fiat Received as Collateral Returned                     -544,228       -64,952
+  Other                                                      16,426        16,297
+
+--- Supplemental ---
+Free Cash Flow (CFO - CapEx)                                    n/a           n/a
+  (CapEx not separately disclosed; PP&E additions in Other Investing)
+Net Change in Cash (incl. restricted)                     5,103,380       117,011
+Effect of Exchange Rates                                    -48,367         8,772
+Cash at Beginning of Period                               9,555,429     9,429,646
+Cash at End of Period                                    14,610,442     9,555,429
+
+==================================================================================
+Key Ratios (FY2024)
+==================================================================================
+  Operating Margin % (on Net Revenue)   35.2%    (OI 2,307,160 / Net Rev 6,293,246)
+  Net Margin % (on Net Revenue)         41.0%
+  EBITDA Margin % (on Net Revenue)      38.7%
+  ROE                                   31.2%    (NI / avg Equity)
+  ROA                                   13.8%    (NI / avg Total Assets)
+  Total Debt / Equity                   0.41x
+  Net Debt / Equity                     -0.42x
+
+Note: COIN is a crypto exchange with unique balance sheet items.
+  - Customer Custodial Funds ($6.2B) are offset by matching liabilities.
+  - "Net Revenue" excludes "Other Revenue" (corporate interest).
+  - CapEx is not separately disclosed; capital spending is minimal.
+  - OI Margin calculated on Net Revenue (excl Other Revenue) per roic.ai convention.

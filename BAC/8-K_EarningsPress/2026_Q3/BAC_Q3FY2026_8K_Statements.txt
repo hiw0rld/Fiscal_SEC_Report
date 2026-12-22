@@ -1,0 +1,432 @@
+Bank of America Corporation (BAC)
+Q3 FY2026 8-K / Earnings Release — Auditable Statements & Banking Supplement
+Period ended: 2026-09-30
+Release date: 2026-10-14
+Currency: USD millions, except per-share data, ratios and where otherwise stated
+Status: Current-period information is preliminary
+
+PRIMARY SOURCE
+  Local SEC/IR exhibit:
+  8-K_2026_Q3_ReleaseDate_2026-10-14.htm
+
+SOURCE MAP
+  Consolidated Financial Highlights                 Supplemental table 1
+  Consolidated Statement of Income                  Supplemental table 3
+  NII and Noninterest Income                        Supplemental table 6
+  Consolidated Balance Sheet                        Supplemental table 8
+  Capital Management / Basel 3                      Supplemental tables 10, 12
+  Average Balances and Rates (FTE)                  Supplemental table 14
+  Supplemental Financial Data                      Supplemental table 18
+  Outstanding Loans and Leases                     Supplemental table 44
+  Commercial Credit Exposure by Industry           Supplemental table 48
+  NPL / Criticized Exposure                        Supplemental tables 50, 52
+  Quarterly NCO and NCO Ratios                     Supplemental table 54
+  ACL by Product Type                              Supplemental table 58
+  Tangible Equity / TBV Reconciliation             Supplemental table 61
+  Q4-2025 and Q1-2026 ACL bridge                   2026_Q1 supplemental table 54
+  Q2-2026 ACL bridge                               2026_Q2 supplemental table 58
+  Adjusted metrics / settlement reconciliation     Official 3Q26 press release, pp. 1-2, 10
+
+IMPORTANT SCOPE NOTE
+  The local Q3 earnings supplement contains a consolidated income statement,
+  consolidated balance sheet and extensive bank-specific schedules, but does
+  NOT contain a consolidated statement of cash flows. Cash-flow-statement rows
+  are therefore marked N/A rather than inferred. For a bank, NII/NIM, deposits,
+  loans, credit losses, liquidity and regulatory capital are the decision-useful
+  substitutes. A full GAAP cash-flow statement must be added from the 10-Q when
+  available.
+
+===============================================================================
+1. HEADLINE ANCHOR CHECK
+===============================================================================
+Official press-release headline:
+  Revenue, net of interest expense                 29,958  (~$30.0B)
+  Revenue, FTE                                     30,119  (~$30.1B)
+  Net interest income                              16,449  (~$16.4B)
+  Net interest income, FTE                         16,610  (~$16.6B)
+  Net income                                        6,933  (~$6.9B)
+  Diluted EPS                                       $0.91
+  Regulatory settlement charge                     1,200  ($0.17/share)
+  Adjusted net income                               8,133  (~$8.1B)
+  Adjusted diluted EPS                              $1.08
+
+Result: [CONFIRMED] Detailed statements agree with headline anchors.
+
+===============================================================================
+2. CONSOLIDATED STATEMENT OF INCOME — GAAP
+===============================================================================
+                                             Q3-2025  Q4-2025  Q1-2026  Q2-2026  Q3-2026   YoY      QoQ
+Interest income                                35,366    34,261    33,359    33,832    34,257   -3.1%    +1.3%
+Interest expense                               20,133    18,511    17,614    17,835    17,808  -11.5%    -0.2%
+Net interest income                            15,233    15,750    15,745    15,997    16,449   +8.0%    +2.8%
+
+Fees and commissions                           10,337    10,181    10,549    11,080    10,797   +4.5%    -2.6%
+Market making and similar activities            3,203     2,074     3,637     4,177     2,360  -26.3%   -43.5%
+Other income                                      267       362       341       304       352  +31.8%   +15.8%
+Total noninterest income                       13,807    12,617    14,527    15,561    13,509   -2.2%   -13.2%
+Total revenue, net of interest expense         29,040    28,367    30,272    31,558    29,958   +3.2%    -5.1%
+
+Provision for credit losses                     1,295     1,308     1,337     1,366     1,269   -2.0%    -7.1%
+
+Compensation and benefits                      10,523    10,602    11,334    10,987    10,969   +4.2%    -0.2%
+Information processing and communications       1,827     1,913     2,018     1,924     2,008   +9.9%    +4.4%
+Occupancy and equipment                         1,872     1,884     1,900     1,914     1,967   +5.1%    +2.8%
+Product delivery and transaction related        1,025     1,011     1,126     1,327     1,170  +14.1%   -11.8%
+Professional fees                                 606       682       583       573       606    0.0%    +5.8%
+Marketing                                         572       563       533       736       669  +17.0%    -9.1%
+Other general operating                           912       782     1,037     1,166     2,333 +155.8%  +100.1%
+Total noninterest expense                      17,337    17,437    18,531    18,627    19,722  +13.8%    +5.9%
+
+Income before income taxes                     10,408     9,622    10,404    11,565     8,967  -13.8%   -22.5%
+Income tax expense                              2,076     1,975     1,820     2,491     2,034   -2.0%   -18.3%
+Net income                                      8,332     7,647     8,584     9,074     6,933  -16.8%   -23.6%
+Preferred stock dividends                         429       328       429       326       392   -8.6%   +20.2%
+Net income applicable to common shareholders    7,903     7,319     8,155     8,748     6,541  -17.2%   -25.2%
+
+Basic EPS                                       $1.06     $0.99     $1.12     $1.22     $0.93  -12.3%   -23.8%
+Diluted EPS                                     $1.04     $0.98     $1.11     $1.21     $0.91  -12.5%   -24.8%
+Average diluted common shares                  7,627.1   7,546.9   7,417.5   7,294.2   7,222.2  -5.3%    -1.0%
+
+Nine months ended September 30:
+                                                     2025      2026      YoY
+Net interest income                                44,346    48,191    +8.7%
+Noninterest income                                 40,384    43,597    +8.0%
+Total revenue                                      84,730    91,788    +8.3%
+Provision for credit losses                         4,367     3,972    -9.0%
+Noninterest expense                                52,290    56,880    +8.8%
+Net income                                         22,862    24,591    +7.6%
+Diluted EPS                                         $2.84     $3.23   +13.7%
+
+===============================================================================
+3. NON-GAAP / FTE RECONCILIATION
+===============================================================================
+Q3-2026 regulatory settlement (non-tax-deductible):
+  Reported noninterest expense                    19,722
+  Less: regulatory settlement charge              (1,200)
+  Adjusted noninterest expense                    18,522  (~$18.5B)
+
+  Reported pretax income                           8,967
+  Add: regulatory settlement charge                1,200
+  Adjusted pretax income                          10,167  (~$10.2B)
+
+  Reported net income                              6,933
+  Add: regulatory settlement charge                1,200
+  Adjusted net income                              8,133  (~$8.1B)
+
+  Reported diluted EPS                             $0.91
+  Add: settlement impact                           $0.17
+  Adjusted diluted EPS                             $1.08
+
+  Reported efficiency ratio (rounded)                 66%
+  Adjusted efficiency ratio (rounded)                 62%
+  Reported ROTCE                                    12.6%
+  Adjusted ROTCE                                    14.9%
+  Reported ROE                                       9.4%
+  Adjusted ROE                                      11.1%
+  Reported ROA                                      0.79%
+  Adjusted ROA                                      0.93%
+  Reported effective tax rate                         23%
+  Adjusted effective tax rate                         20%
+
+Fully taxable-equivalent (FTE):
+                                             Q3-2025  Q4-2025  Q1-2026  Q2-2026  Q3-2026   YoY      QoQ
+NII, FTE                                      15,387    15,915    15,907    16,160    16,610   +7.9%    +2.8%
+Net interest yield (NIM), FTE                  2.01%     2.08%     2.07%     2.08%     2.16%   +15bp     +8bp
+Revenue, FTE                                  29,194    28,532    30,434    31,721    30,119   +3.2%    -5.1%
+Efficiency ratio, FTE                         59.39%    61.11%    60.89%    58.72%    65.48%  +609bp   +676bp
+
+Fee-income ratio:
+  Q3-2026 noninterest income / GAAP revenue = 13,509 / 29,958 = 45.1%
+
+===============================================================================
+4. CONSOLIDATED BALANCE SHEET
+===============================================================================
+                                                2025-09-30  2026-06-30  2026-09-30   YoY      QoQ
+Cash and cash equivalents                           246,507      229,745      249,643   +1.3%    +8.7%
+Federal funds sold / securities borrowed or resold  325,800      412,415      347,125   +6.5%   -15.8%
+Trading account assets                              335,566      358,748      332,475   -0.9%    -7.3%
+Derivative assets                                    42,115       45,336       53,148  +26.2%   +17.2%
+Debt securities at fair value                       404,636      363,419      345,636  -14.6%    -4.9%
+Held-to-maturity debt securities                    531,414      505,799      496,398   -6.6%    -1.9%
+Total debt securities                               936,050      869,218      842,034  -10.0%    -3.1%
+Loans and leases                                  1,165,900    1,217,619    1,251,260   +7.3%    +2.8%
+Allowance for loan and lease losses                 (13,252)     (13,114)     (13,005)  -1.9%    -0.8%
+Loans and leases, net                             1,152,648    1,204,505    1,238,255   +7.4%    +2.8%
+Goodwill                                             69,021       69,021       69,021    0.0%     0.0%
+Total assets                                      3,403,149    3,499,191    3,427,704   +0.7%    -2.0%
+
+Noninterest-bearing deposits                         524,898      544,343      548,674   +4.5%    +0.8%
+Interest-bearing deposits                          1,477,310    1,480,781    1,490,084   +0.9%    +0.6%
+Total deposits                                     2,002,208    2,025,124    2,038,758   +1.8%    +0.7%
+Short-term borrowings                                 54,200       59,979       62,230  +14.8%    +3.8%
+Long-term debt                                       311,484      339,863      318,687   +2.3%    -6.2%
+Total liabilities                                  3,100,712    3,198,097    3,130,955   +1.0%    -2.1%
+Common shareholders' equity                         276,445      276,098      271,753   -1.7%    -1.6%
+Total shareholders' equity                          302,437      301,094      296,749   -1.9%    -1.4%
+
+Derived funding metric:
+  Loans / deposits (2026-09-30) = 1,251,260 / 2,038,758 = 61.4%
+
+Balance-sheet identity:
+  Total liabilities + equity = 3,130,955 + 296,749 = 3,427,704 [PASS]
+
+===============================================================================
+5. LOANS, DEPOSITS AND RATE DATA
+===============================================================================
+Ending loans by category:
+                                                2025-09-30  2026-06-30  2026-09-30   YoY      QoQ
+Residential mortgage                                235,429      236,316      236,522   +0.5%    +0.1%
+Home equity                                          26,482       27,114       27,417   +3.5%    +1.1%
+Credit card                                         102,109      105,659      107,342   +5.1%    +1.6%
+Direct/indirect consumer                            111,412      118,327      119,356   +7.1%    +0.9%
+Total consumer                                      475,766      487,757      490,949   +3.2%    +0.7%
+U.S. commercial                                     429,202      456,632      472,395  +10.1%    +3.5%
+Non-U.S. commercial                                 148,707      159,894      170,299  +14.5%    +6.5%
+Commercial real estate (CRE)                         66,986       71,097       75,222  +12.3%    +5.8%
+Commercial lease financing                           16,282       15,402       15,265   -6.2%    -0.9%
+U.S. small business commercial                       22,428       23,637       23,945   +6.8%    +1.3%
+Total commercial                                    690,134      729,862      760,311  +10.2%    +4.2%
+Total loans and leases                            1,165,900    1,217,619    1,251,260   +7.3%    +2.8%
+
+Average balance/rate highlights:
+                                                Q3-2025     Q2-2026     Q3-2026
+Average earning assets                          3,040,188    3,106,726    3,058,359
+Yield on earning assets                             4.64%        4.39%        4.47%
+Average interest-bearing deposits               1,478,715    1,489,699    1,485,388
+Rate on interest-bearing deposits                    2.40%        1.98%        2.03%
+Average noninterest-bearing deposits               512,719      533,251      536,695
+Average loans and leases                         1,153,035    1,216,519    1,226,018
+Loan yield                                            5.60%        5.24%        5.36%
+Net interest spread                                   1.24%        1.39%        1.44%
+Net interest yield / NIM, FTE                         2.01%        2.08%        2.16%
+
+Management call disclosure:
+  Total deposit rate                                  1.49% (Q3-2026), +3bp QoQ
+  Ending deposits                                    $2.039T, +$13.6B QoQ
+  Noninterest-bearing deposits supplied >75% of YoY deposit growth
+  NII sensitivity: +100bp parallel move above forward curve would add
+                   approximately $1.4B over the following 12 months.
+  A symmetric -100bp sensitivity was not disclosed; do not infer one.
+
+===============================================================================
+6. CREDIT QUALITY — FOUR-QUARTER TREND
+===============================================================================
+                                             Q4-2025  Q1-2026  Q2-2026  Q3-2026   Trend
+Provision for credit losses (PCL)               1,308     1,337     1,366     1,269   down QoQ
+Net charge-offs (NCO)                           1,287     1,409     1,412     1,349   down QoQ
+NCO ratio                                       0.44%     0.48%     0.47%     0.44%   improving
+Reserve build / (release) = PCL - NCO              21       (72)      (46)      (80)  release
+Allowance for loan & lease losses (ALLL)       13,203    13,148    13,114    13,005   declining
+Total allowance for credit losses (ACL)        14,380    14,309    14,264    14,184   declining
+ALLL / total loans                              1.12%     1.09%     1.08%     1.04%   declining
+ALLL / nonperforming loans                       228%      225%      228%      235%    improving
+ALLL / annualized NCO                           2.59x     2.30x     2.32x     2.43x   improving
+
+Q3-2026 reserve release EPS contribution:
+  Release amount                                      80
+  Adjusted tax rate                                   20%
+  After-tax release                                   64
+  Average diluted shares                           7,222.2
+  Approximate EPS contribution = 64 / 7,222.2       $0.009
+  Share of reported net income = 64 / 6,933           0.9%
+Conclusion: release modestly supported EPS but is below the 10% low-quality-
+earnings threshold.
+
+NCO by major category:
+                                             Q3-2025  Q4-2025  Q1-2026  Q2-2026  Q3-2026
+Credit card amount                                  880       882       924       919       859
+Credit card NCO rate                              3.46%     3.40%     3.64%     3.55%     3.22%
+Total consumer amount                               978       992     1,059     1,040       997
+Total consumer NCO rate                           0.82%     0.82%     0.89%     0.86%     0.81%
+Commercial real estate amount                       120        46        56         2       105
+CRE NCO rate                                      0.72%     0.27%     0.33%     0.01%     0.56%
+Total commercial amount                             389       295       350       372       352
+Total commercial NCO rate                         0.23%     0.17%     0.20%     0.20%     0.19%
+Total NCO amount                                   1,367     1,287     1,409     1,412     1,349
+
+Delinquency / nonperformance:
+                                             2025-09-30  2025-12-31  2026-03-31  2026-06-30  2026-09-30
+Total nonperforming loans and leases                 5,347       5,804       5,831       5,751       5,544
+NPL / total loans                                    0.46%       0.49%       0.49%       0.47%       0.44%
+Card 30+ days past due                               2,464       2,604       2,512       2,352       2,488
+Card 90+ days past due                               1,260       1,351       1,341       1,241       1,211
+Commercial criticized utilized exposure             26,332      24,748      24,339      22,074      19,906
+Criticized / reservable utilized exposure             3.67%       3.37%       3.21%       2.89%       2.49%
+
+Note: The supplement says both early- and late-stage card delinquency rates
+improved YoY for the sixth consecutive quarter, but it does not disclose the
+rates themselves. Dollar balances above are disclosed; no rate is fabricated.
+
+===============================================================================
+7. ACL BY PORTFOLIO
+===============================================================================
+                              2025-09-30        2026-06-30        2026-09-30        QoQ
+                           ACL     ACL/Loans   ACL    ACL/Loans   ACL    ACL/Loans   change
+Residential mortgage        321      0.14%      313     0.13%      313     0.13%       0
+Home equity                  87      0.33%      128     0.47%      128     0.47%       0
+Credit card               7,272      7.12%    7,060     6.68%    7,012     6.53%     (48)
+Direct/indirect consumer    713      0.64%      681     0.58%      663     0.56%     (18)
+Total consumer            8,452      1.78%    8,246     1.69%    8,170     1.66%     (76)
+U.S. commercial           2,896      0.64%    3,035     0.63%    3,100     0.62%      65
+Non-U.S. commercial         813      0.55%      868     0.54%      827     0.49%     (41)
+CRE                        1,045      1.56%      908     1.28%      854     1.14%     (54)
+Commercial lease             46      0.28%       57     0.37%       54     0.36%      (3)
+Total commercial          4,800      0.70%    4,868     0.67%    4,835     0.64%     (33)
+ALLL                     13,252      1.14%   13,114     1.08%   13,005     1.04%    (109)
+Unfunded commitments      1,109         —     1,150        —     1,179        —       29
+Total ACL                14,361         —    14,264        —    14,184        —      (80)
+
+Required coverage calculations (Q3-2026):
+  ALLL / total loans            = 13,005 / 1,251,260 = 1.04%
+  ALLL / NPL                    = 13,005 / 5,544     = 2.35x (235%)
+  ALLL / annualized NCO         = 13,005 / (1,349×4)= 2.41x
+  Company-disclosed ratio                                    2.43x
+  Difference is rounding / average-balance convention. [PASS]
+
+CECL macro assumptions:
+  Not disclosed in the 8-K earnings supplement or call. Unemployment, GDP and
+  downside-scenario weights must be added from the 10-Q note when available.
+
+===============================================================================
+8. FOUR REQUIRED RISK EXPOSURES
+===============================================================================
+CRE:
+  Loans                                            75,222, +12.3% YoY, +5.8% QoQ
+  CRE ACL                                             854, ACL/loans 1.14%
+  CRE NPL                                             888, -39.6% YoY, -16.9% QoQ
+  CRE NCO                                             105, rate 0.56%
+  Call: office reservable criticized exposure down approximately 50%-60% YoY;
+        absolute office balance was not disclosed.
+
+NBFI proxy — utilized commercial credit exposure:
+  Asset managers and funds                         168,022, +15.1% YoY, +5.7% QoQ
+  Finance companies                                100,138, +17.7% YoY, +8.3% QoQ
+  Combined proxy                                   268,160, +16.0% YoY, +6.6% QoQ
+  Limitation: these are utilized exposure categories, not a company-labelled
+  “NBFI loans” total. Portfolio-specific ACL is not disclosed, so whether
+  reserves grew in line with exposure cannot be verified.
+
+Leveraged loans:
+  No standalone leveraged-loan balance, downgrade count, covenant breach count
+  or ACL was disclosed in the local 8-K supplement or earnings call.
+  Status: [UNAVAILABLE — DO NOT INFER]; await 10-Q / regulatory disclosures.
+
+Deposit flight / funding:
+  Ending deposits                                  2,038,758, +1.8% YoY, +0.7% QoQ
+  Ending noninterest-bearing deposits                548,674, +4.5% YoY, +0.8% QoQ
+  Loan/deposit ratio                                   61.4%
+  Total deposit rate                                    1.49%, +3bp QoQ (call)
+  Conclusion: no aggregate deposit flight; mix remained favorable, although
+  higher rates still lifted pricing modestly.
+
+===============================================================================
+9. CAPITAL, RETURNS AND TANGIBLE BOOK
+===============================================================================
+                                                2025-09-30  2026-06-30  2026-09-30   YoY      QoQ
+CET1 capital — Standardized                         202,875      201,581      198,407   -2.2%    -1.6%
+Risk-weighted assets — Standardized               1,750,950    1,792,202    1,823,896   +4.2%    +1.8%
+CET1 ratio — Standardized                            11.6%        11.2%        10.9%    -70bp    -30bp
+Tier 1 ratio — Standardized                          13.1%        12.6%        12.2%    -90bp    -40bp
+Total capital ratio — Standardized                   15.0%        14.7%        14.2%    -80bp    -50bp
+Supplementary leverage ratio                          5.8%         5.5%         5.5%    -30bp      0bp
+Tangible common equity ratio                          6.2%         6.0%         6.0%    -20bp      0bp
+Tangible common shareholders' equity               206,392      206,090      201,760   -2.2%    -2.1%
+Tangible book value per common share                $28.16       $29.37       $29.14   +3.5%    -0.8%
+Ending common shares                               7,329.4      7,018.0      6,922.7   -5.5%    -1.4%
+
+Capital return in Q3-2026:
+  Common stock repurchases                           6,000
+  Common dividends                                   2,200
+  Total shareholder distributions                    8,300
+  Distribution / reported net income = 8,300 / 6,933 = 119.7%
+  Distribution / adjusted net income = 8,300 / 8,133 = 102.1%
+
+===============================================================================
+10. VALUATION ANCHORS
+===============================================================================
+Quarter-end implied share price:
+  Market capitalization / ending shares
+  = 376,802 / 6,922.7 = $54.43
+
+P/TBV at quarter end:
+  $54.43 / $29.14 = 1.87x
+
+Release-day close (external market data, 2026-10-14):
+  Close $51.39 / TBVPS $29.14 = 1.76x
+
+Run-rate adjusted P/E (not consensus forward P/E):
+  Q3 adjusted EPS × 4 = $1.08 × 4 = $4.32
+  $51.39 / $4.32 = 11.9x
+
+Gordon-growth sensitivity (illustrative only):
+  P/TBV = (ROTCE - g) / (COE - g)
+  At P/TBV 1.76x, COE 10%, g 3%, implied long-run ROTCE ≈ 15.3%.
+  This is close to Q3 adjusted ROTCE of 14.9%, implying the post-release price
+  still assumes approximately mid-teens normalized tangible returns.
+
+===============================================================================
+11. CONSOLIDATED CASH FLOW STATEMENT
+===============================================================================
+Cash from operating activities                       N/A
+Cash from investing activities                       N/A
+Cash from financing activities                       N/A
+Capital expenditures                                 N/A
+Free cash flow                                       N/A
+
+Reason: not included in the Q3 8-K earnings supplement. No bank cash-flow rows
+were inferred from balance-sheet movements.
+
+===============================================================================
+12. MATHEMATICAL AND CROSS-SOURCE VERIFICATION
+===============================================================================
+[PASS] NII:
+  Interest income 34,257 - interest expense 17,808 = 16,449.
+
+[PASS] Revenue:
+  NII 16,449 + noninterest income 13,509 = 29,958.
+
+[PASS] Pretax income:
+  Revenue 29,958 - PCL 1,269 - noninterest expense 19,722 = 8,967.
+
+[PASS] Net income:
+  Pretax income 8,967 - tax 2,034 = 6,933.
+
+[PASS] Common income:
+  Net income 6,933 - preferred dividends 392 = 6,541.
+
+[PASS] Diluted EPS:
+  Common income 6,541 / diluted shares 7,222.2 = $0.906 ≈ $0.91.
+
+[PASS] Adjusted EPS:
+  Settlement impact $1,200 / diluted shares 7,222.2 = $0.166 ≈ $0.17;
+  $0.91 + $0.17 = $1.08.
+
+[PASS] Balance sheet:
+  Liabilities 3,130,955 + equity 296,749 = assets 3,427,704.
+
+[PASS] Loan reconciliation:
+  Consumer 490,949 + commercial 760,311 = total loans 1,251,260.
+
+[PASS] ALLL:
+  Consumer 8,170 + commercial 4,835 = 13,005.
+
+[PASS] ACL:
+  ALLL 13,005 + unfunded reserve 1,179 = total ACL 14,184.
+
+[PASS] Reserve release:
+  PCL 1,269 - NCO 1,349 = -80.
+
+[PASS] TBVPS:
+  Tangible common equity 201,760 / ending shares 6,922.7 = $29.14.
+
+[WARNING — FMP BANK CLASSIFICATION]
+  BAC_FMP_Verify_2026Q3.json reports “revenue” 47,766 and “gross profit”
+  28,689. Those fields reflect a generic non-bank mapping and do not match
+  bank reporting conventions. Company-source revenue is 29,958 GAAP / 30,119
+  FTE. FMP net income 6,933 and EPS $0.91 do match and are cross-confirmed.
+
+DATA CONFIDENCE
+  [CONFIRMED] Company-source statement, balance-sheet, capital and credit rows.
+  [DERIVED] Explicit calculations shown with formula.
+  [UNAVAILABLE] Cash-flow statement, CECL macro scenario weights and standalone
+                leveraged-loan data; no values were invented.

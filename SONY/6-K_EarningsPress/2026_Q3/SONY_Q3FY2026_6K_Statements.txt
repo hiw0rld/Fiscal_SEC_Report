@@ -1,0 +1,183 @@
+================================================================================
+SONY GROUP CORPORATION (SONY) — Q3 FY2026 Data Statements
+================================================================================
+Source: 6-K EarningsPress (Quarterly Report, 3M ended Dec 31, 2025)
+Release Date: 2026-02-05
+Currency: JPY (Yen in millions, unless otherwise noted)
+Fiscal Year End: March 31
+Financial Services Spin-off: Effective Oct 1, 2025 (completed in Q3)
+================================================================================
+
+=== INCOME STATEMENT (Continuing Operations) — Q3 Standalone (Oct-Dec 2025) ===
+                                                    Q3 FY2025       Q3 FY2026
+                                                   (Oct-Dec24)     (Oct-Dec25)
+--------------------------------------------------------------------------------
+Sales                                              3,693,394       3,713,681
+Cost of sales                                      2,695,564       2,657,637
+  Gross Profit                                       997,830       1,056,044
+  Gross Margin                                        27.0%          28.4%
+Selling, general and administrative                  576,754         583,666
+Other operating (income) expense, net                 (6,028)        (37,726)
+Total costs and expenses                           3,266,290       3,203,577
+Share of profit (loss) of equity method               (4,135)          4,937
+Operating income                                     422,969         515,041
+  Operating Margin                                    11.5%          13.9%
+Financial income                                      41,942          16,602
+Financial expenses                                    17,220          31,434
+Income before income taxes                           447,691         500,209
+Income taxes                                         104,778         119,755
+Net income from continuing operations                342,913         380,454
+Net income attr to SONY (continuing)                 341,080         377,324
+Noncontrolling interests                               1,833           3,130
+
+=== INCOME STATEMENT (9M Cumulative, Apr-Dec 2025) ===
+                                                   9M FY2025      9M FY2026
+                                                  (Apr-Dec24)    (Apr-Dec25)
+--------------------------------------------------------------------------------
+Sales                                              9,229,979       9,443,203
+Operating income                                   1,061,431       1,283,970
+  Operating Margin                                    11.5%          13.6%
+Income before income taxes                         1,119,084       1,298,571
+Net income from continuing operations                850,341         961,681
+NI attr to SONY (continuing)                         842,989         947,776
+EPS Basic (continuing, Yen)                          138.80          158.86
+EPS Diluted (continuing, Yen)                        138.30          157.91
+
+=== BALANCE SHEET — As of December 31, 2025 ===
+                                                  Mar 31, 2025   Dec 31, 2025
+                                                                (post-Spinoff)
+--------------------------------------------------------------------------------
+ASSETS
+Cash and cash equivalents                          2,980,956       2,086,500
+Trade and other receivables                        1,943,184       2,213,801
+Inventories                                        1,310,770       1,263,689
+Other current assets                                 766,401         722,857
+FS segment investments (current)                     453,677               -
+Total current assets                               7,454,988       6,286,847
+
+Investments (equity method)                          347,718         559,083
+PP&E                                               1,513,660       1,480,530
+Right-of-use assets                                  521,685         534,605
+Goodwill                                           1,508,721       1,601,679
+Content assets                                     2,249,048       2,566,295
+Other intangible assets                              671,212         577,574
+Deferred tax assets                                  559,284         494,404
+Other financial assets                             1,164,630       1,240,481
+Other non-current assets                             565,929         543,473
+FS segment investments (non-current)              18,736,298               -
+Total non-current assets                          27,838,185       9,598,124
+TOTAL ASSETS                                      35,293,173      15,884,971
+
+LIABILITIES
+Short-term borrowings                              1,843,959          54,519
+Current portion of LT debt                           196,950          86,816
+Trade and other payables                           2,100,144       2,297,486
+Contract liabilities                                 590,719         606,141
+Income taxes payables                                 89,485         163,369
+Other current liabilities                          1,886,338       1,950,551
+Deposits (banking)                                 3,981,193               -
+Total current liabilities                         10,688,788       5,158,882
+
+Long-term debt                                     1,557,867         889,535
+Lease liabilities                                    508,975         533,635
+Defined benefit liabilities                          236,941         204,715
+Insurance contract liabilities                    12,689,306               -
+Other non-current liabilities                      1,101,145         579,109
+Total non-current liabilities                     16,094,234       2,206,994
+TOTAL LIABILITIES                                 26,783,022       7,365,876
+
+EQUITY
+Common stock                                         881,357         881,357
+Additional paid-in capital                         1,483,527       1,465,305
+Retained earnings                                  6,678,168       5,174,889
+AOCI                                                (566,447)      1,183,976
+Treasury stock                                      (296,860)       (542,426)
+Equity attr to SONY                                8,179,745       8,163,101
+NCI                                                  330,406         355,994
+TOTAL EQUITY                                       8,510,151       8,519,095
+TOTAL LIABILITIES & EQUITY                        35,293,173      15,884,971
+
+=== CASH FLOW STATEMENT (9M, Apr-Dec 2025) ===
+                                                   9M FY2025      9M FY2026
+--------------------------------------------------------------------------------
+Operating Activities (continuing):
+  Income before income taxes                       1,119,084       1,298,571
+  D&A incl. contract costs                           827,389         834,511
+  Other operating expense                            (18,816)        (23,682)
+  Gain on securities, net                            (57,512)        (23,964)
+  Equity method loss, net of dividends                14,408          10,213
+  Change in trade receivables                       (198,778)       (293,384)
+  Change in inventories                              147,099         114,146
+  Change in content assets                          (574,959)       (535,248)
+  Change in trade payables                           322,720         134,028
+  Income taxes paid                                 (222,780)       (154,652)
+  Other                                               74,877          13,430
+  Net cash from ops (continuing)                   1,432,732       1,373,969
+  Net cash from ops (discontinued)                   191,268         (20,675)
+  Net cash from operating activities               1,624,000       1,353,294
+
+Investing Activities (continuing):
+  CapEx (PP&E + intangibles)                        (516,048)       (295,159)
+  Business acquisitions                             (291,559)       (100,821)
+  Investments paid                                   (45,389)       (149,734)
+  Other                                               95,408          34,309
+  Net cash from investing (continuing)              (757,588)       (511,405)
+  Net cash from investing (discontinued)             (20,580)     (1,186,349)
+  Net cash from investing activities                (778,168)     (1,697,754)
+
+Financing Activities (continuing):
+  Change in short-term borrowings                     20,594           6,225
+  LT debt issuance                                    15,138          15,198
+  LT debt repayment                                  (55,475)       (123,128)
+  Lease payments                                     (74,140)        (66,886)
+  Dividends paid                                    (115,027)       (134,643)
+  Treasury stock purchases                          (257,609)       (302,430)
+  NCI capital contribution                           150,804          17,730
+  Other                                               13,991         (12,721)
+  Net cash from financing (continuing)              (301,724)       (600,655)
+  Net cash from financing (discontinued)              (7,859)         (9,253)
+  Net cash from financing activities                (309,583)       (609,908)
+
+FX effect on cash                                     48,587          59,912
+Net change in cash                                   584,836        (894,456)
+Cash at beginning                                  1,907,113       2,980,956
+Cash at end                                        2,491,949       2,086,500
+
+=== SEGMENT DATA (Q3 Standalone, Oct-Dec 2025) ===
+Segment Sales (Customers):          Q3 FY2025    Q3 FY2026     Change
+  Game & Network Services           1,619,876    1,575,656      -2.7%
+  Music                                476,968      538,662     +12.9%
+  Pictures                             397,186      351,673     -11.5%
+  Entertainment, Tech & Services       693,370      637,216      -8.1%
+  Imaging & Sensing Solutions          481,215      583,730     +21.3%
+  All Other                             20,801       20,909      +0.5%
+  Corporate                             4,578        5,835
+  Consolidated Total                 3,693,394    3,713,681      +0.5%
+
+Segment Operating Income:            Q3 FY2025    Q3 FY2026     Change
+  Game & Network Services             118,063      140,843     +19.3%
+  Music                                 97,424      106,411      +9.2%
+  Pictures                              34,025       30,859      -9.3%
+  Entertainment, Tech & Services        77,105       59,422     -22.9%
+  Imaging & Sensing Solutions           97,545      131,969     +35.3%
+  All Other                             (3,029)         815       n/m
+  Total                               421,133      470,319     +11.7%
+  Corporate & elimination               1,836       44,722
+  Consolidated OI                      422,969      515,041     +21.8%
+
+=== KEY RATIOS (Q3 Standalone) ===
+                                     Q3 FY2025    Q3 FY2026
+Gross Margin                           27.0%        28.4%
+Operating Margin                       11.5%        13.9%
+Net Margin (continuing)                 9.3%        10.2%
+Effective Tax Rate                     23.4%        23.9%
+COGS as % of Sales                     73.0%        71.6%
+SGA as % of Sales                      15.6%        15.7%
+
+=== FORECAST (as of Q3 release, Feb 5, 2026) ===
+FY2026 Full Year (Continuing Operations):
+  Sales:        ¥12,300,000M (+2.2% YoY)
+  OI:           ¥1,540,000M (+20.6% YoY)
+  IBT:          ¥1,550,000M (+15.4% YoY)
+  NI attr SONY: ¥1,130,000M (+5.9% YoY)
+================================================================================

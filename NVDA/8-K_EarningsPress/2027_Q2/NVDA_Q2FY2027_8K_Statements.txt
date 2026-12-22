@@ -1,0 +1,1056 @@
+NVIDIA Corporation (NVDA) — Q2 FY2027 8-K Statements
+Source (primary): 8-K EX-99.1 (q2fy27pr.htm), release date 2026-08-26
+Source (secondary): 10-Q for quarterly period ended 2026-07-26, filed 2026-08-26
+                    (https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)
+Source (subsequent event): 8-K filed 2026-09-03, event date 2026-09-02 — Item 8.01 Hugging Face acquisition
+Source (transcript): EarningsCall_NVDA_2027_Q2.txt (call held 2026-08-26, 2:00pm PT)
+Period: Three Months Ended July 26, 2026 (fiscal Q2 FY2027; FY2027 ends last Sunday of Jan 2027, 53-week year)
+Currency: USD (in millions, except per share data; unaudited)
+Cross-verification: fiscal_data_verify.py NVDA --quarter 2027-Q2 → 4/4 math checks passed
+Notes/Footnotes: 已扫描 P0–P3（10-Q Notes 1–14 完整附注可得）
+CIK: 0001045810 | Analysis date: 2026-09-23
+
+================================================================================
+== Headline Anchors (from 8-K press release text; used to validate table extraction) ==  [确认]
+================================================================================
+Total revenue: $96.221B, +106% YoY (USD), +18% QoQ
+Data Center revenue: $89.0B, +117% YoY (USD), +18% QoQ
+GAAP gross margin: 75.0% | Non-GAAP gross margin: 75.0%
+GAAP diluted EPS: $2.46 | Non-GAAP diluted EPS: $2.22
+GAAP operating income: $63,734M | Non-GAAP operating income: $63,956M
+GAAP net income: $59,688M | Non-GAAP net income: $53,954M
+Free cash flow: $21,341M | Net cash provided by operating activities: $24,077M
+Capital returned to shareholders: ~$26.0B ($19.7B buyback + $6.0B dividends)
+Remaining repurchase authorization: ~$99.0B (10-Q precise: $99.3B)
+Next dividend: $0.25/share payable Oct 1, 2026
+⚠️ 注意 Non-GAAP EPS ($2.22) < GAAP EPS ($2.46)：因 Non-GAAP 剔除了股权投资收益 $7,771M。
+⚠️ 口径变更：自 Q1 FY2027 起 NVDA 的 Non-GAAP 指标**不再剔除 SBC（股份支付）**，历史 Non-GAAP 数据已重述。
+   本底稿中所有 Non-GAAP 对比均为重述后口径（含 SBC）。
+⚠️ 所有增速为 USD 口径（As Reported）。NVDA 以美元计价、不披露 CC（固定汇率）口径，故全文无 CC 数据。
+
+================================================================================
+== Income Statement (GAAP) — Three Months ==  [确认, 8-K + 10-Q 双源一致]
+================================================================================
+Metric                                    | Q2 FY27 | Q1 FY27 | Q2 FY26 | YoY(USD) | QoQ
+Revenue                                   |  96,221 |  81,615 |  46,743 | +105.9%  | +17.9%
+Cost of revenue                           |  24,079 |  20,458 |  12,890 |  +86.8%  | +17.7%
+Gross profit                              |  72,142 |  61,157 |  33,853 | +113.1%  | +18.0%
+Research and development                  |   7,054 |   6,321 |   4,291 |  +64.4%  | +11.6%
+Sales, general and administrative         |   1,354 |   1,300 |   1,122 |  +20.7%  |  +4.2%
+Total operating expenses                  |   8,408 |   7,621 |   5,413 |  +55.3%  |  +10.3%
+Operating income                          |  63,734 |  53,536 |  28,440 | +124.1%  | +19.0%
+Other income, net                         |   7,773 |  16,367 |   2,766 | +181.0%  | -52.5%
+Income before income tax                  |  71,507 |  69,903 |  31,206 | +129.1%  |  +2.3%
+Income tax expense                        |  11,819 |  11,581 |   4,784 | +147.1%  |  +2.1%
+Net income                                |  59,688 |  58,321 |  26,422 | +125.9%  |  +2.3%
+Basic EPS                                 |    2.47 |    2.40 |    1.08 | +128.7%  |  +2.9%
+Diluted EPS                               |    2.46 |    2.39 |    1.08 | +127.8%  |  +2.9%
+Basic weighted-avg shares                 |  24,190 |  24,287 |  24,366 |   -0.7%  |  -0.4%
+Diluted weighted-avg shares               |  24,285 |  24,391 |  24,532 |   -1.0%  |  -0.4%
+注: Q1 FY27 的 R&D $6,321M / SG&A $1,300M 取自 Q1 FY2027 8-K 原文 [确认]，
+    并与 H1 减法交叉验证一致（13,375 - 7,054 = 6,321；2,654 - 1,354 = 1,300）✅
+
+== Income Statement (GAAP) — Six Months ==  [确认]
+Metric                          | 6M FY27 | 6M FY26 | YoY(USD)
+Revenue                         | 177,837 |  90,805 |  +95.8%
+Cost of revenue                 |  44,538 |  30,284 |  +47.1%
+Gross profit                    | 133,299 |  60,521 | +120.3%
+Research and development        |  13,375 |   8,280 |  +61.5%
+Sales, general and administrative|  2,654 |   2,163 |  +22.7%
+Total operating expenses        |  16,029 |  10,443 |  +53.5%
+Operating income                | 117,270 |  50,078 | +134.2%
+Other income, net               |  24,140 |   3,039 | +694.3%
+Income before income tax        | 141,410 |  53,117 | +166.2%
+Income tax expense              |  23,400 |   7,920 | +195.5%
+Net income                      | 118,010 |  45,197 | +161.1%
+Diluted EPS                     |    4.85 |    1.84 | +163.6%
+Diluted shares                  |  24,338 |  24,571 |   -0.9%
+
+================================================================================
+== GAAP Margins ==  [推算: 由上表计算]
+================================================================================
+Metric                  | Q2 FY27 | Q1 FY27 | Q2 FY26 | YoY Change | QoQ Change
+Gross margin            |  75.0%  |  74.9%  |  72.4%  |  +260bp    |  +10bp
+R&D / Revenue           |   7.3%  |   7.6%  |   9.2%  |  -190bp    |  -30bp
+SG&A / Revenue          |   1.4%  |   1.6%  |   2.4%  |  -100bp    |  -20bp
+Total OpEx / Revenue    |   8.7%  |   9.3%  |  11.6%  |  -290bp    |  -60bp
+Operating margin (OPM)  |  66.2%  |  65.6%  |  60.8%  |  +540bp    |  +60bp
+Pre-tax margin          |  74.3%  |  85.6%  |  66.8%  |  +750bp    | -1130bp
+Net margin              |  62.0%  |  71.5%  |  56.5%  |  +550bp    |  -950bp
+Effective tax rate (ETR)|  16.5%  |  16.6%  |  15.3%  |  +120bp    |  -10bp
+注: 10-Q MD&A 披露 Q2 FY27 / Q2 FY26 ETR 分别为 16.5% / 15.3%，H1 分别为 16.5% / 14.9% [确认]
+
+================================================================================
+== Non-GAAP Reconciliation (重述后口径：含 SBC) ==  [确认, 8-K Reconciliation 表]
+================================================================================
+Metric                                   | Q2 FY27 | Q1 FY27 | Q2 FY26 | 6M FY27 | 6M FY26
+GAAP cost of revenue                     |  24,079 |  20,458 |  12,890 |  44,538 |  30,284
+ - Acquisition-related and other costs(A)|     (46)|     (47)|     (49)|     (93)|    (170)
+ - Other                                 |      —  |     (28)|      —  |     (28)|      (4)
+Non-GAAP cost of revenue                 |  24,033 |  20,383 |  12,841 |  44,417 |  30,110
+Non-GAAP gross profit                    |  72,188 |  61,232 |  33,902 | 133,420 |  60,695
+Non-GAAP gross margin                    |  75.0%  |  75.0%  |  72.5%  |  75.0%  |  66.8%
+GAAP operating expenses                  |   8,408 |   7,621 |   5,413 |  16,029 |  10,443
+ - Acquisition-related and other costs(A)|    (176)|    (172)|     (37)|    (348)|     (74)
+ - Other                                 |      —  |      —  |     (15)|      —  |     (15)
+Non-GAAP operating expenses              |   8,232 |   7,449 |   5,361 |  15,681 |  10,354
+GAAP operating income                    |  63,734 |  53,536 |  28,440 | 117,270 |  50,078
+ + Total non-GAAP adj. to operating income|    222 |     247 |     101 |     469 |     263
+Non-GAAP operating income                |  63,956 |  53,783 |  28,541 | 117,739 |  50,341
+GAAP other income, net                   |   7,773 |  16,367 |   2,766 |  24,140 |   3,039
+ - Gains from equity securities, net     |  (7,771)|(15,936) | (2,247) |(23,707) | (2,073)
+ + Other (B)                             |     298 |      26 |       1 |     323 |       2
+Non-GAAP other income, net               |     300 |     457 |     520 |     756 |     968
+GAAP net income                          |  59,688 |  58,321 |  26,422 | 118,010 |  45,197
+ Total pre-tax impact of non-GAAP adj.   |  (7,251)|(15,663) | (2,145) |(22,915) | (1,808)
+ Income tax impact of non-GAAP adj.      |   1,517 |   2,890 |     438 |   4,407 |     418
+ Tax expense from OBBBA                  |      —  |      —  |      48 |      —  |      48
+Non-GAAP net income                      |  53,954 |  45,548 |  24,763 |  99,502 |  43,855
+GAAP diluted EPS                         |    2.46 |    2.39 |    1.08 |    4.85 |    1.84
+Non-GAAP diluted EPS                     |    2.22 |    1.87 |    1.01 |    4.09 |    1.78
+Diluted shares                           |  24,285 |  24,391 |  24,532 |  24,338 |  24,571
+(A) Acquisition-related and other costs 明细 — Q2 FY27: COGS $46M / R&D $170M / SG&A $6M = $222M
+(B) 含股权衍生品损益、收购对价折现利息、权益法投资损益、股息收入
+
+== H20 / H200 中国相关费用（8-K 脚注 + 10-Q）==  [确认]
+FY2026 Q1: H20 excess inventory & purchase obligations 计提 $4,500M（拖累 H1 FY26 GM 5.9pp）
+FY2026 Q2: H20 释放（benefit）$180M
+FY2027 H1: H200 excess inventory & purchase obligations 计提 $0.4B（约 $400M）
+FY2027 Q2: H20/H200 净影响 insignificant
+Q2 FY27 存货及采购义务计提合计 $985M，冲回 $177M，净拖累 GM -0.8pp
+H1 FY27 存货及采购义务计提合计 $2,100M，冲回 $280M，净拖累 GM -1.0pp
+（对比 Q2 FY26 计提 $1,000M / 冲回 $501M / 净拖累 -1.1pp；H1 FY26 $6,300M / $937M / -5.9pp）
+
+================================================================================
+== Non-GAAP Margins ==  [推算]
+================================================================================
+Metric                      | Q2 FY27 | Q1 FY27 | Q2 FY26 | YoY Change | QoQ Change
+Non-GAAP gross margin       |  75.0%  |  75.0%  |  72.5%  |  +250bp    |    0bp
+Non-GAAP operating margin   |  66.5%  |  65.9%  |  61.1%  |  +540bp    |  +60bp
+Non-GAAP net margin         |  56.1%  |  55.8%  |  53.0%  |  +310bp    |  +30bp
+Non-GAAP EPS YoY            | +119.8% | +139.7% |    —    |     —      |    —
+Non-GAAP EPS QoQ            |  +18.7% |  +17.6% |    —    |     —      |    —
+
+================================================================================
+== Revenue by Market Platform (10-Q Note 13 + MD&A) ==  [确认]
+================================================================================
+Platform                          | Q2 FY27 | Q1 FY27 | Q2 FY26 | YoY(USD) | QoQ  | % of Rev
+Data Center                       |  89,023 |  75,246 |  41,096 | +116.6%  | +18.3%|  92.5%
+  ├ Hyperscale                    |  48,710 |  43,050 |  24,168 | +101.5%  | +13.1%|  50.6%
+  └ AI Clouds, Industrial & Ent.  |  40,313 |  32,196 |  16,928 | +138.1%  | +25.2%|  41.9%
+Edge Computing                    |   7,198 |   6,369 |   5,647 |  +27.5%  | +13.0%|   7.5%
+Total revenue                     |  96,221 |  81,615 |  46,743 | +105.9%  | +17.9%| 100.0%
+6M FY27: Data Center 164,269 (+104.8%) | Hyperscale 91,761 (+97.6%) | ACIE 72,508 (+114.6%) | Edge 13,568 (+28.0%)
+注: Q1 FY2027 起 NVDA 变更「按市场平台」收入列示口径，可比期已重述；
+    Q2 FY2027 将一家公司从 ACIE 重分类至 Hyperscale，前期已重述 [确认]
+
+== Revenue by Reportable Segment (10-Q Note 13) ==  [确认]
+Segment                | Q2 FY27 Rev | Q2 FY26 Rev | YoY  | Q2 FY27 Seg OI | Q2 FY26 Seg OI | YoY  | Seg OPM FY27 | Seg OPM FY26
+Compute & Networking   |     88,299  |     41,331  |+113.6%|       62,696   |      28,363    |+121.1%|    71.0%     |    68.6%
+Graphics               |      7,922  |      5,412  | +46.4%|        3,899   |       2,242    | +73.9%|    49.2%     |    41.4%
+Total segment          |     96,221  |     46,743  |+105.9%|       66,595   |      30,605    |+117.6%|    69.2%     |    65.5%
+Segment OI → Consolidated pre-tax bridge (Q2 FY27): 66,595 - SBC 2,027 - 未分配 OpEx 612 - 收购相关 222 + 其他收入 7,773 = 71,507 ✅
+Segment D&A (Q2 FY27): Compute & Networking $642M | Graphics $204M
+
+== Revenue by Geography (按直接客户总部所在地) ==  [确认]
+Region                 | Q2 FY27 | % | Q2 FY26 | % | 6M FY27 | % | 6M FY26 | %
+United States          |  60,074 |62.4%|  32,897 |70.4%| 123,843 |69.6%|  58,582 |64.5%
+Taiwan                 |  26,985 |28.0%|   8,902 |19.0%|  38,991 |21.9%|  16,550 |18.2%
+China (incl. Hong Kong)|   7,880 | 8.2%|   3,985 | 8.5%|  12,430 | 7.0%|  13,644 |15.0%
+Other                  |   1,282 | 1.3%|     959 | 2.1%|   2,573 | 1.4%|   2,029 | 2.2%
+Total                  |  96,221 |100% |  46,743 |100% | 177,837 |100% |  90,805 |100%
+非美国客户占比: Q2 FY27 38% | 6M FY27 30% | Q2 FY26 30% | 6M FY26 35%
+⚠️ 关键辨析: 上表"中国"按直接客户总部归属（含 AIB/ODM/经销商），非终端地。
+   实际数据中心算力对华出货: Q2 FY27 < 1% of Data Center revenue（约 <$0.9B）[确认, 10-Q + 管理层电话会]
+   Q3 FY27 指引**未包含任何来自中国的数据中心算力收入** [确认]
+
+================================================================================
+== Balance Sheet ==  [确认, 8-K + 10-Q 双源一致]
+================================================================================
+Metric                                 | Jul 26 2026 | Jan 25 2026 | Change
+Cash and cash equivalents              |     22,443  |     10,605  |  +11,838
+Marketable debt securities             |     34,143  |     39,065  |   -4,922
+Marketable equity securities           |     42,783  |     12,886  |  +29,897
+Accounts receivable, net               |     63,059  |     38,466  |  +24,593
+Inventories                            |     31,575  |     21,403  |  +10,172
+Prepaid expenses and other current     |      3,409  |      3,180  |     +229
+Total current assets                   |    197,412  |    125,605  |  +71,807
+Property and equipment, net            |     14,285  |     10,383  |   +3,902
+Operating lease assets                 |      5,390  |      2,867  |   +2,523
+Goodwill                               |     21,125  |     20,832  |     +293
+Intangible assets, net                 |      2,998  |      3,306  |     -308
+Deferred income tax assets             |     12,159  |     13,258  |   -1,099
+Non-marketable securities              |     51,157  |     22,251  |  +28,906
+Other assets                           |     15,746  |      8,301  |   +7,445
+Total assets                           |    320,272  |    206,803  | +113,469
+Accounts payable                       |     15,059  |      9,812  |   +5,247
+Accrued and other current liabilities  |     26,960  |     21,352  |   +5,608
+Short-term debt                        |      1,000  |        999  |       +1
+Total current liabilities              |     43,019  |     32,163  |  +10,856
+Long-term debt                         |     32,366  |      7,469  |  +24,897
+Long-term operating lease liabilities  |      4,985  |      2,572  |   +2,413
+Other long-term liabilities            |     10,918  |      7,306  |   +3,612
+Total liabilities                      |     91,288  |     49,510  |  +41,778
+Common stock                           |         24  |         24  |       0
+Additional paid-in capital             |      9,828  |     10,118  |     -290
+Accumulated other comprehensive income |        (25) |        178  |     -203
+Retained earnings                      |    219,157  |    146,973  |  +72,184
+Total shareholders' equity             |    228,984  |    157,293  |  +71,691
+Total liabilities and equity           |    320,272  |    206,803  | +113,469
+
+== Balance Sheet Derived ==  [推算]
+Metric                                              | Jul 26 2026 | Jan 25 2026
+Total debt (short + long term, 10-Q Note 9 口径)    |     33,366  |      8,468
+Total debt incl. operating leases                   |     38,860  |     11,040
+Cash + marketable debt securities                   |     56,586  |     49,670
+Net cash (= Cash+MDS - Total debt)                  |    +23,220  |    +41,202
+Net cash incl. marketable equity securities         |    +66,003  |    +54,088
+Total equity investments (marketable+non-mkt+other) |     98,897  |     39,977
+  └ 10-Q MD&A 口径「equity investments」            |     ~99,000 |      —
+Goodwill + Intangibles                              |     24,123  |     24,138
+Goodwill + Intangibles / Total equity               |      10.5%  |     15.3%  (<50%，无减值集中风险)
+Total deferred revenue (current 4,616 + LT 1,796)   |      6,412  |      2,572
+  └ 其中客户预付款 (customer advances)              |      2,800  |        160
+Excess inventory purchase obligations (负债)        |      2,138  |      2,739
+Product warranty accrual                            |      2,938  |      2,807
+Customer program accruals                           |      7,391  |      5,318
+Accrued purchase consideration (Groq 许可协议)      |        986  |      3,921
+Unrecognized tax benefits (含利息罚金 $503M)        |      5,000  |        —
+Inventory breakdown: Raw materials 11,341 / WIP 13,377 / Finished goods 6,857 (Jan 25: 3,807 / 8,822 / 8,774)
+  ⚠️ 原材料 YTD +198%、WIP +52%，成品 -22% — 结构上是为 Vera Rubin 备产而非成品滞销
+
+================================================================================
+== Cash Flow Statement — Three Months ==  [确认, 8-K 三个月列]
+================================================================================
+Metric                                          | Q2 FY27  | Q2 FY26  | YoY
+Net income                                      |  59,688  |  26,422  | +125.9%
+Stock-based compensation expense                |   2,027  |   1,624  |  +24.8%
+Depreciation and amortization                   |   1,127  |     668  |  +68.7%
+Deferred income taxes                           |    (602) |      18  |   n/m
+Gains from equity securities, net               |  (7,771) |  (2,247) |   n/m
+Other                                           |     315  |    (100) |   n/m
+Δ Accounts receivable                           | (22,346) |  (5,675) |   n/m
+Δ Inventories                                   |  (5,784) |  (3,622) |   n/m
+Δ Prepaid expenses and other assets             |  (5,497) |     387  |   n/m
+Δ Accounts payable                              |   1,915  |   1,314  |  +45.7%
+Δ Accrued and other current liabilities         |     252  |  (4,053) |   n/m
+Δ Other long-term liabilities                   |     753  |     629  |  +19.7%
+Net cash provided by operating activities (OCF) |  24,077  |  15,365  |  +56.7%
+Proceeds from sales/maturities of debt sec.     |  24,592  |   3,150  |   n/m
+Proceeds from sales of equity securities        |   7,215  |      70  |   n/m
+Purchases of equity securities                  | (15,822) |    (346) |   n/m
+Purchases of debt securities                    | (21,777) |  (7,812) |   n/m
+Purchases related to PP&E and intangibles(CapEx)|  (2,677) |  (1,894) |  +41.3%
+Acquisitions, net of cash acquired              |    (211) |    (294) |  -28.2%
+Other (investing)                               |     (15) |      —   |   n/m
+Net cash used in investing activities           |  (8,695) |  (7,126) |  +22.0%
+Proceeds related to issuance of debt, net       |  24,896  |      —   |   n/m
+Proceeds related to employee stock plans        |      —   |      —   |   n/m
+Payments related to repurchases of common stock | (19,732) |  (9,721) | +103.0%
+Dividends paid                                  |  (6,047) |    (244) |   n/m
+Payments related to employee stock plan taxes   |  (2,402) |  (1,848) |  +30.0%
+Groq, Inc.                                      |  (2,944) |      —   |   n/m
+Principal payments on PP&E and intangibles      |     (59) |     (21) | +181.0%
+Other (financing)                               |     112  |      —   |   n/m
+Net cash used in financing activities           |  (6,176) | (11,834) |  -47.8%
+Change in cash and cash equivalents             |   9,206  |  (3,595) |   n/m
+Cash, beginning of period                       |  13,237  |  15,234  |  -13.1%
+Cash, end of period                             |  22,443  |  11,639  |  +92.8%
+Free cash flow (8-K 官方口径 = OCF - CapEx - 本金支付) |  21,341  |  13,450  |  +58.7%
+SBC-adjusted FCF = FCF - SBC                    |  19,314  |  11,826  |  +63.3%
+⚠️ 「Groq, Inc. $(2,944)M」列示于筹资活动，与 BS 上「Accrued purchase consideration」从 $3,921M 降至 $986M 对应，
+   系 Groq 非独占许可协议对价支付（10-Q Note 7 脚注 3）[确认]
+
+== Cash Flow — Six Months ==  [确认, 10-Q]
+Metric                          | 6M FY27  | 6M FY26  | YoY
+Net income                      | 118,010  |  45,197  | +161.1%
+Stock-based compensation        |   3,954  |   3,099  |  +27.6%
+Depreciation and amortization   |   2,124  |   1,280  |  +65.9%
+Gains from equity securities    | (23,707) |  (2,073) |   n/m
+Δ Accounts receivable           | (24,590) |  (4,743) |   n/m
+Δ Inventories                   | (10,204) |  (4,880) |   n/m
+OCF                             |  74,421  |  42,779  |  +74.0%
+CapEx                           |  (4,434) |  (3,122) |  +42.0%
+Principal payments on PP&E      |     (92) |     (73) |  +26.0%
+Free cash flow                  |  69,895  |  39,584  |  +76.6%
+Repurchases of common stock     | (39,044) | (23,815) |  +64.0%
+Dividends paid                  |  (6,290) |    (488) |   n/m
+Debt issuance proceeds, net     |  24,896  |      —   |   n/m
+
+================================================================================
+== Quarterly Trend (single quarter, 8-K verified) ==  [确认]
+================================================================================
+Metric              | Q3FY25 | Q4FY25 | Q1FY26 | Q2FY26 | Q3FY26 | Q4FY26 | Q1FY27 | Q2FY27
+Revenue             | 35,082 | 39,331 | 44,062 | 46,743 | 57,006 | 68,127 | 81,615 | 96,221
+Revenue YoY (USD)   | +93.6% | +77.9% | +69.2% | +55.6% | +62.5% | +73.2% | +85.2% |+105.9%
+Revenue QoQ         | +16.8% | +12.1% | +12.0% |  +6.1% | +22.0% | +19.5% | +19.8% | +17.9%
+GAAP gross margin   |  74.6% |  73.0% |  60.5% |  72.4% |  73.4% |  75.0% |  74.9% |  75.0%
+Operating income    | 21,869 | 24,034 | 21,638 | 28,440 | 36,010 | 44,299 | 53,536 | 63,734
+GAAP OPM            |  62.3% |  61.1% |  49.1% |  60.8% |  63.2% |  65.0% |  65.6% |  66.2%
+Net income (GAAP)   | 19,309 | 22,091 | 18,775 | 26,422 | 31,910 | 42,960 | 58,321 | 59,688
+Net income YoY      |+108.9% | +79.8% | +26.2% | +59.2% | +65.3% | +94.5% |+210.6% |+125.9%
+Core net income*    | 19,277 | 21,454 | 18,925 | 24,519 | 30,771 | 38,279 | 45,025 | 53,201
+Core NI YoY         |     —  |     —  |     —  |     —  | +59.6% | +78.4% |+137.9% |+117.0%
+Operating EBITDA**  | 22,347 | 24,577 | 22,249 | 29,109 | 36,761 | 45,111 | 54,533 | 64,861
+Op. EBITDA YoY      |     —  |     —  |     —  |     —  | +64.5% | +83.5% |+145.1% |+122.8%
+OCF                 | 17,627 | 16,628 | 27,414 | 15,365 | 23,750 | 36,190 | 50,344 | 24,077
+OCF YoY             |+140.4% | +44.6% | +78.7% |  +6.1% | +34.7% |+117.6% | +83.6% | +56.7%
+CapEx               |    813 |  1,077 |  1,227 |  1,894 |  1,637 |  1,284 |  1,757 |  2,677
+CapEx YoY           |+192.4% |+324.0% |+232.5% | +94.0% |+101.4% | +19.2% | +43.2% | +41.3%
+FCF (8-K 官方口径)  | 16,787 | 15,519 | 26,135 | 13,450 | 22,089 | 34,902 | 48,554 | 21,341
+FCF YoY             |+138.4% | +38.3% | +74.5% |  -0.3% | +31.6% |+124.9% | +85.8% | +58.7%
+OCF / CapEx         | 21.7x  | 15.4x  | 22.3x  |  8.1x  | 14.5x  | 28.2x  | 28.7x  |  9.0x
+CapEx / Revenue     |  2.32% |  2.74% |  2.78% |  4.05% |  2.87% |  1.88% |  2.15% |  2.78%
+SBC                 |  1,252 |  1,321 |  1,474 |  1,625 |  1,654 |  1,633 |  1,928 |  2,027
+Inventory           |  7,654 | 10,080 | 11,333 | 14,962 | 19,784 | 21,403 | 25,797 | 31,575
+DOI (90d)           |   77.2 |   85.5 |   58.6*|  104.5 |  117.5 |  113.1 |  113.5 |  118.0
+Accounts receivable | 17,693 | 23,065 | 22,132 | 27,808 | 33,391 | 38,466 | 40,710 | 63,059
+DSO (90d)           |   45.4 |   52.8 |   45.2 |   53.5 |   52.7 |   50.8 |   44.9 |   59.0
+Share repurchases   | 10,997 |  7,811 | 14,095 |  9,720 | 12,456 |  3,815 | 19,312 | 19,732
+Dividends paid      |    245 |    245 |    244 |    244 |    244 |    242 |    243 |  6,047
+Diluted shares      | 24,774 | 24,804 | 24,611 | 24,532 | 24,536 | 24,450 | 24,391 | 24,285
+* Core NI = GAAP NI - 股权投资净收益 × (1 - 当季 ETR)（详见下方「盈利质量」节）
+** Operating EBITDA = Operating Income + D&A（不含 Other income，见下方 FMP 差异说明）
+* Q1FY26 DOI 58.6d 被 $4.5B H20 计提抬高的 COGS 人为压低；剔除后约 79d [推算]
+
+================================================================================
+== TTM Aggregates ==  [推算]
+================================================================================
+Metric                    | TTM to Q2FY27 | TTM to Q1FY27 | TTM to Q4FY26 | TTM to Q2FY26
+Revenue                   |    302,969    |    253,491    |    215,938    |    165,218
+Revenue TTM YoY           |     +83.4%    |     +70.7%    |     +65.5%    |     +71.6%
+   趋势: Q2FY26 +71.6% → Q3FY26 +65.2% → Q4FY26 +65.5% → Q1FY27 +70.7% → Q2FY27 +83.4%（连续 3 季加速）
+GAAP Net income           |    192,879    |    159,613    |    120,067    |     91,377
+Core net income           |    167,276    |    138,594    |    112,494    |         —
+Operating EBITDA (OI+D&A) |    201,266    |    165,714    |    137,514    |         —
+OCF                       |    134,361    |    125,653    |    102,718    |     77,036
+CapEx                     |      7,355    |      6,572    |      6,042    |      5,012
+TTM CapEx YoY             |     +46.8%    |     +60.5%    |     +86.7%    |    +166.9%
+FCF (8-K 官方口径)        |    126,886    |    119,080    |     96,575    |     72,023
+SBC                       |      7,242    |      6,840    |      6,386    |      5,674
+SBC-adjusted FCF          |    119,644    |    112,240    |     90,189    |     66,349
+Share repurchases         |     55,315    |     45,678    |     40,086    |     42,678
+Dividends paid            |      6,776    |        973    |        974    |        978
+Diluted EPS (GAAP)        |       7.91    |       6.54    |       4.93    |         —
+Diluted EPS (Core)        |       6.86    |       5.67    |       4.45    |         —
+
+================================================================================
+== Key Ratios / Metrics ==  [推算]
+================================================================================
+Metric                                  | Q2 FY27  | Q1 FY27 | Q2 FY26 | 判定 / 说明
+CFO / GAAP Net Income                   |   0.40x  |  0.86x  |  0.58x  | ⚠️ <0.8x 警示 (规则 9)
+CFO / Core Net Income                   |   0.45x  |  1.12x  |  0.63x  | ⚠️ <0.8x 警示
+CFO / Non-GAAP Net Income               |   0.45x  |  1.11x  |  0.62x  | ⚠️
+DSO (AR / (Qtr Rev / 90))               |  59.0 d  |  44.9 d |  53.5 d | +5.5d YoY, +14.1d QoQ（CFO 电话会口径「60 天」✅）
+AR YoY vs Revenue YoY                   |+126.8% vs +105.9% | — | — | ⚠️ 差 +20.9pp >> 5pp 阈值 (规则 9 触发)
+DIO / DOI (Inv / (Qtr COGS / 90))       | 118.0 d  | 113.5 d | 104.5 d | 连续 4 季 >104d；86th percentile
+Inventory YoY vs COGS YoY               |+111.0% vs +86.8%  | — | — | 差 +24.2pp（<30pp 阈值，未触发但接近）
+Inventory / Revenue                     |  32.8%   |  31.6%  |  32.0%  | 近 4 季低点 31.4%(Q4FY26)，+4.5% 相对涨幅
+AR / Revenue                            |  65.5%   |  49.9%  |  59.5%  | ⚠️ 自近 4 季低点 49.9% 上升 +31%（规则 18 #16 触发）
+CapEx / Revenue                         |   2.78%  |  2.15%  |  4.05%  | 轻资产，远低于半导体 IDM
+CapEx / D&A                             |   2.38x  |  1.76x  |  2.83x  | <3x，无折旧政策激进风险 (规则 12)
+OCF / CapEx                             |   9.0x   | 28.7x   |  8.1x   | >>1.5x 安全，但 QoQ 骤降 (规则 17)
+SBC / Revenue                           |   2.1%   |  2.4%   |  3.5%   | ✅ 远低于 5-15% 行业基准 (规则 11)
+SBC / FCF                               |   9.5%   |  4.0%   | 12.1%   | ✅ <50%
+Net dilution (diluted shares YoY)       |  -1.0%   | -0.9%   | -0.3%   | ✅ 回购超过 SBC 稀释（增厚）
+Operating leverage (OI YoY / Rev YoY)   |   1.17x  |  1.73x  |  1.01x  | >1.0x 但 <2.0x
+D&A / Revenue                           |   1.17%  |  1.22%  |  1.43%  | 固定成本刚性极低
+Interest expense / Operating income     |   0.36%  |  0.19%  |  0.22%  | 可忽略
+ROIC (年化 NOPAT / IC)                  |  88.7%   |    —    | 99.4%   | IC = Equity + Total Debt - Cash
+ROIC (剔除股权投资后的 IC)              | 145.8%   |    —    |    —    | IC ex-equity-inv = 145,967
+Incremental ROIC (YoY)                  |  81.5%   |    —    |    —    | ΔNOPAT 116,517 / ΔIC 142,953，>>WACC ~10%
+Debt / TTM Operating EBITDA             |   0.17x  |  0.08x  |    —    | <1.0x 极低杠杆 (规则 18 #18)
+Debt(incl. lease) / TTM Op. EBITDA      |   0.19x  |    —    |    —    | —
+Operating EBITDA / Interest expense     |   286x   |   535x  |   435x  | 覆盖极强但 YoY/QoQ 明显下降 (规则 18 #19)
+Goodwill+Intangibles / Total Equity     |   10.5%  |    —    |    —    | ✅ <<50%，无商誉减值集中风险 (规则 13)
+COGS YoY vs Revenue YoY 剪刀差          |+86.8% vs +105.9%  | — | — | ✅ 负剪刀差 -19.1pp（成本增速慢于收入，利好）
+OpEx YoY vs Revenue YoY                 |+55.3% vs +105.9%  | — | — | ✅ 费用增速远慢于收入
+R&D YoY                                 |  +64.4%  | +58.5%  |    —    | 10-Q: 算力基础设施 +127%、薪酬 +30%
+
+================================================================================
+== Core (non-operating adjusted) Earnings Quality ==  [推算, 规则 2]
+================================================================================
+口径: Core NI = GAAP NI − 股权投资净收益(pre-tax) × (1 − 当季 ETR)
+     股权投资净收益 (Gains from equity securities, net) 位于 Operating Income **线下**，
+     故 **不影响 OPM**，仅影响 Pre-tax margin / Net margin / EPS。
+
+Metric                           | Q2FY27 | Q1FY27 | Q4FY26 | Q3FY26 | Q2FY26 | Q1FY26
+GAAP net income                  | 59,688 | 58,321 | 42,960 | 31,910 | 26,422 | 18,775
+Gains from equity sec. (pre-tax) |  7,771 | 15,936 |  5,491 |  1,354 |  2,247 |   (175)
+Effective tax rate               |  16.5% |  16.6% |  14.8% |  15.9% |  15.3% |  14.3%
+After-tax non-core gain          |  6,487 | 13,296 |  4,681 |  1,139 |  1,903 |   (150)
+Core net income                  | 53,201 | 45,025 | 38,279 | 30,771 | 24,519 | 18,925
+Non-core share of GAAP NI        |  10.9% |  22.8% |  10.9% |   3.6% |   7.2% |  -0.8%
+GAAP diluted EPS                 |   2.46 |   2.39 |   1.76 |   1.30 |   1.08 |   0.76
+Core diluted EPS                 |   2.19 |   1.85 |   1.57 |   1.25 |   1.00 |   0.77
+EPS 膨胀幅度 (GAAP/Core - 1)     | +12.3% | +29.5% | +12.4% |  +3.7% |  +8.1% |  -1.2%
+GAAP net margin                  |  62.0% |  71.5% |  63.1% |  56.0% |  56.5% |  42.6%
+Core net margin                  |  55.3% |  55.2% |  56.2% |  54.0% |  52.5% |  43.0%
+GAAP operating margin (不受影响) |  66.2% |  65.6% |  65.0% |  63.2% |  60.8% |  49.1%
+
+Core EPS YoY (Q2FY27 $2.19 vs Q2FY26 $1.00)  = +119.2%
+Core EPS QoQ (Q2FY27 $2.19 vs Q1FY27 $1.85)  = +18.7%
+Core NI  YoY = +117.0%（对比 GAAP NI YoY +125.9%）
+参考: Core EPS 与公司自报 Non-GAAP EPS ($2.22) 差 $0.03，口径差异为收购相关成本 $222M 及
+     Other(B) $298M 的税后影响 — 两套口径高度一致，互为交叉验证 ✅
+
+结论（规则 2 判定）:
+- Q2 FY27 非核心损益占 GAAP NI 10.9%，**低于 20% 阈值**；EPS 膨胀 12.3%，**低于 30% 阈值** → 本季不触发盈利质量警示
+- 但 **Q1 FY2027 占比 22.8%、EPS 膨胀 29.5%，已超/逼近阈值**，且 H1 FY27 合计 $23,707M 税后 $19,783M
+  占 H1 GAAP NI 118,010 的 16.8%。该项为**未实现（unrealized）市值重估**，高波动、方向可逆，
+  属「非经营性(non-operating)」而非「非经常性(non-recurring)」— 每季都发生，只是金额波动巨大。
+- 支撑资产: 上市股权 $42,783M（另 $4,957M 在 Other assets）+ 非上市股权 $51,157M = ~$99B，
+  其中 $36.9B 受短期锁定限制、$5.0B 锁定至 2027 年 12 月 → **无法自由变现，且下行时将同样计入损益**。
+- 非上市股权累计未实现收益 $9.1B（去年同期仅 $661M），估值属 Level 3 类判断，可验证性低。
+
+================================================================================
+== Semiconductor Cycle Metrics (规则 16 专项) ==  [推算 + 确认]
+================================================================================
+数据源: Industry Analyze Report/semiconductor/20260728/extracted_metrics.json（14 家公司，NVDA 22 条季度记录，10 年覆盖）
+
+--- 16.1 GM percentile 定位 ---
+NVDA 10 年 GM 区间 (min/25th/median/75th/max): 43.5 / 63.0 / 65.5 / 74.2 / 76.0  [确认, json 复算]
+Q2 FY2027 GAAP GM = 75.0%  →  **86th percentile**（介于 75 分位 74.2% 与历史峰值 76.0% 之间）
+对比: Q1 FY27 74.9% = 82nd | Q2 FY26 72.4% = 59th | Q1 FY26 60.5% = ~14th（H20 计提季）
+⚠️ 规则 16 Step 3 触发: GM 处于历史高位（>75 分位）→ **必须标注「周期性盈利高点风险」**
+⚠️ 且管理层已在电话会明确指引 GM 见顶回落: Q3 74.0% → Q4 71-72%（底部）→ FY2028 72-73%
+   若 Q4 FY27 GM 落在 71.5%，对应 percentile 将回落至约 **55th**（中位数附近）
+
+--- 16.5 DOI（存货周转天数）趋势，90 日口径 ---
+季度      | Q1FY26 | Q2FY26 | Q3FY26 | Q4FY26 | Q1FY27 | Q2FY27
+DOI (d)   |  58.6* |  104.5 |  117.5 |  113.1 |  113.5 |  118.0
+QoQ 变化  |   —    |  +45.9 |  +13.0 |   -4.4 |   +0.4 |   +4.5
+DOI percentile (NVDA 10yr, min59/25th81/med90/75th113/max209): Q2FY27 118d = **86th percentile**
+Skill 规则 16.3 提到「NVDA DOI 从 59d 升到 113d 需监控」— **核实结论: 最新值已达 118d，较该基准再升 5d**
+判定: DOI 连续 4 个季度维持在 104–118d 高位区间，但**近 4 季未出现「连续 3 季上升」**（Q4FY26 曾回落）
+      → 不构成规则 16 Step 3 的「库存堆积风险」硬触发，但处于 86 分位仍属高位
+关键辨析（为何本轮 DOI 上升与 2022 年性质不同）:
+  ① 存货结构: 原材料 +198% YTD / WIP +52% / **成品 -22%** → 是为 Vera Rubin 备产，非成品滞销
+  ② 收入在加速（+105.9% YoY，连续 4 季加速），2022 年 DOI 飙升时收入在下滑
+  ③ GM 在高位且上行（75.0%），2022 年 DOI 飙升时 GM 从 65% 崩至 43.5%
+  ④ 管理层明确表述供不应求（"supply constrained"），需求 ~100% vs 供给 70%
+  ⑤ 存货计提本季 $784M（占存货 2.5%），低于去年同期 $886M
+  ⚠️ 但 16.2 先行指标表载明「NVDA DOI 飙升 → NVDA GM 下行，领先 0–1 个季度（2022 验证）」
+     本季 DOI +4.5d 与管理层指引 Q3 GM -100bp / Q4 GM -300~400bp **在时序上完全吻合**，
+     虽然本轮 GM 下行主因是内存涨价（成本端）而非需求崩塌，但该先行关系**实证成立**。
+
+--- 16.5 其他半导体专项指标 ---
+指标                      | Q2 FY27 | Q2 FY26 | 说明
+CapEx / Revenue           |   2.78% |   4.05% | 无晶圆厂（fabless），资本强度远低于 IDM/代工
+Data Center Revenue %     |   92.5% |   87.9% | AI 受益度的直接代理指标，持续上升
+Hyperscale % of DC        |   54.7% |   58.8% | 依赖度下降 — ACIE（非超大规模）占比升至 45.3%
+Customer Concentration    | 单一直接客户 16% | 两家 23%+16% | **集中度同比下降**（详见下节）
+China Revenue %（客户总部）|   8.2%  |   8.5%  | 数据中心算力实际对华出货 <1% of DC rev
+ASP / 单位经济            | Hopper $18B/GW → Grace Blackwell $25B/GW → Vera Rubin $40B/GW [确认, 管理层]
+Utilization / 供需        | 供给受限；管理层称需求约 +100%、供给仅支持 +70%（FY2028）
+Backlog / Book-to-Bill    | NVDA 不披露；替代指标见下方「供应与表外承诺」
+
+--- 16.2 历史拐点类比定位 ---
+七大拐点中，当前最接近 **#6「AI 结构性爆发」（CY2023Q2-Q3）的延续段 + #7「全面 AI 扩散复苏」的中后段**。
+但本季出现一个**前七个拐点都没有的新特征**: 收入仍在加速（+105.9%，连续 4 季加速），
+而 GM 被**上游成本（内存涨价）**而非需求压制。这在结构上更像 **2017Q4–2018Q2 的存储器超级周期中段**
+（当时 NVDA/设备商受 DRAM/NAND 成本与供给挤压），但 NVDA 处在需求曲线的**买方议价弱势端**。
+与 #2（2018Q4 贸易战+存储器过剩）和 #5（2022Q3 后疫情衰退）的关键区别: 那两次是**需求崩塌 + 库存积压**，
+本次是**需求超额 + 供给瓶颈**。性质相反。
+
+--- 16.2 先行指标关系检查 ---
+关系                         | 历史领先期 | 当前状态
+MU GM 拐点 → 设备商 Rev 拐点 | 2-4 季度   | MU GM 84.6%（97th percentile，历史极值）→ 按「存储器 GM >60% 持续 3+ 季后
+                             |            | 2-4 季内见顶回落」规律，MU 见顶风险高。但 **MU 的超额利润正是 NVDA 的成本**，
+                             |            | MU 回落对 NVDA GM 反而是利好（错位受益）
+NVDA Rev 加速 → 设备商 Rev 复苏| 3-4 季度  | NVDA Rev 连续 4 季加速 → 预示 AMAT/LRCX/KLAC 收入在 FY2027-28 继续上行
+NVDA DOI 飙升 → NVDA GM 下行 | 0-1 季度   | ✅ **已验证**: DOI 升至 118d，管理层同步指引 Q3-Q4 GM 下行
+TSM Rev 拐点 → 存储器 GM 拐点| 1-2 季度   | TSM GM 67.7%（96th，历史新高）→ 产业链上游仍在扩张
+TXN DOI 上升 → 模拟需求见顶  | 1-2 季度   | TXN DOI 196.5d、GM percentile 仅 26th → 模拟/工业仍在周期底部，
+                             |            | 说明本轮景气**高度集中于 AI**，未扩散至全产业（与 2017-18 全面景气不同）
+
+--- 同业横向对比（extracted_metrics.json 最新季度快照）---
+公司  | 子赛道   | GM%   | GM percentile | DOI (d) | 判定
+NVDA  | 逻辑/GPU | 75.0  |  86th         |  118.0  | 结构性增长，GM 高位但已见指引拐点
+MU    | 存储器   | 84.6  |  97th         |  120.8  | 🔴 超级繁荣/过热 — **NVDA 成本端压力的直接来源**
+SKHY  | 存储器   | 79.3  |  95th         |  131.9  | 🔴 同上（SK hynix）— NVDA 已签多年技术合作
+WDC   | 存储器   | 50.2  |  96th         |   73.5  | 🟠 DOI 历史低位 = 供不应求
+TSM   | 代工     | 67.7  |  96th         |    —    | 🟠 扩张中后期，先进制程定价权
+AVGO  | 网络     | 69.5  |  92nd         |   57.6  | 🟠 稳定高位，AI ASIC 竞争对手
+AMD   | 逻辑/GPU | 53.0  |  93rd         |  150.3  | 🟡 扩张早期，库存仍高
+MRVL  | 网络     | 52.1  |  94th         |  108.9  | 🟡 复苏中期
+LRCX  | 设备     | 49.8  |  95th         |  122.8  | 🟡 稳定扩张
+AMAT  | 设备     | 49.9  |  97th         |  144.1  | 🟡 稳定扩张
+KLAC  | 设备     | 61.1  |  58th         |  232.8  | 🟡 DOI 极高
+ASML  | 设备     | 54.0  |  79th         |    —    | 🟡 EUV 订单饱满
+LITE  | 光通信   | 44.2  |  84th         |  126.3  | 🟠 AI 光互联加速复苏
+TXN   | 模拟     | 61.4  |  26th         |  196.5  | 🟡 复苏初期 — **全产业唯一低分位，景气未扩散**
+INTC  | 逻辑/CPU | 40.4  |  46th         |    9.8  | 🔵 结构性衰退
+产业结论: 14 家中 11 家 GM 处于 79th percentile 以上 — 产业整体处于**周期高位区**。
+         唯一例外是模拟（TXN 26th）和 INTC（结构性问题）。
+         这一分布形态与 2018Q3 高度相似，历史上此后 2-4 季度出现全面回调。
+
+================================================================================
+== 供应与表外承诺（规则 13 + 规则 12 Backlog 替代口径）==  [确认, 10-Q Note 10]
+================================================================================
+--- 合同承诺表（按财年，单位十亿美元）---
+类别                          | 27剩余 | FY28 | FY29 | FY30 | FY31 | FY32+ | 合计
+Supply and capacity           |   92   |  87  |  88  |   6  |   5  |   1   |  279
+Cloud service agreements      |    3   |   8  |   7  |   6  |   4  |   1   |   29
+Data center leases 未开始     |   —    |   1  |   1  |   2  |   1  |  20   |   25
+Equity investments            |   18   |   3  |   2  |   2  |  —   |  —    |   25
+Capital expenditures          |    7   |   1  |  —   |  —   |  —   |  —    |    8
+合计                          |  120   | 100  |  98  |  16  |  10  |  22   |  366
+
+--- 附加承诺（Additional Commitments）---
+类别                              | 27剩余 | FY28 | FY29 | FY30 | FY31 | FY32+ | 合计
+AI cloud agreements               |   —    |   6  |   8  |   7  |   6  |   9   |   36
+Data center leases 未开始(转租第三方)|  —   |  —   |   1  |   1  |   1  |  17   |   20
+合计                              |   —    |   6  |   9  |   8  |   7  |  26   |   56
+
+--- 担保（Guarantees）---
+Land, power, and shell guarantees for AI clouds            |   $3.5B （合作方已托管 $712M 保证金对冲）
+SB Energy Corp. guarantees（2026 年 8 月签署）             | $105.0B
+合计最大总敞口                                             | $108.5B
+
+--- 经营租赁（已生效，Note 14）---
+未来最低租赁支付合计 $7,207M，扣除推算利息 $1,713M → 现值 $5,494M
+加权平均剩余租期 10.9 年（上年末 8.8 年），加权平均折现率 4.69%（上年末 4.38%）
+H1 FY27 新增使用权资产 $2,792M（去年同期 $458M，+509%）
+
+--- 关键比率（规则 13 判定）---
+供应与产能承诺 $279B  / TTM Revenue $302,969M = **0.92x**
+  └ QoQ 变化: 上季 $119B → 本季 $279B，**单季 +$160B (+134%)**  ⚠️ 极端跳升
+合同承诺合计 $366B    / TTM Revenue = **1.21x**  ⚠️ **>1x 年营收 → 规则 13 触发「刚性支出超年收入」**
+合同+附加承诺 $422B   / TTM Revenue = **1.39x**
+合同+附加+担保 $530.5B/ TTM Revenue = **1.75x**；/ 股东权益 $228,984M = **2.32x**
+对 FY2027E 收入（H1 实际 177.8 + Q3 指引 108.0 + Q4 推算 ~121.0 = ~$406.8B）:
+  承诺合计 366/406.8 = 0.90x | 含附加 422/406.8 = 1.04x
+对 FY2028E 收入（管理层指引 +70% ≈ $691.6B）: 承诺合计 0.53x
+缓释因素 [确认, 10-Q 原文]:
+  ① 供应协议「in certain instances, these agreements may be cancelable, rescheduled, or adjustable
+     for our business needs prior to placing firm orders」— 部分可取消/调整
+  ② AI cloud 承诺「decrease as capacity is used by third-party customers or by us for R&D」— 随第三方使用递减
+  ③ SB Energy 担保逐期生效（9 期，首期预计 FY2029），且 OpenAI 已同意就特定损失补偿/赔付
+  ④ 担保仅覆盖「defined portions of lease and power payments」，非全额场地成本
+  ⑤ OpenAI 取得满意信用评级后担保终止
+风险因素:
+  ① SB Energy $105B 担保规模 = 股东权益的 46%、TTM 收入的 35% — 单一交易对手（OpenAI）风险高度集中
+  ② NVDA 另持「option, exercisable in our sole discretion」可为额外约 3.8GW 提供信用支持 — 敞口可能继续放大
+  ③ 10-Q 新增风险因子明确承认: 若 OpenAI 违约或破产，NVDA「may assume the applicable lease」
+  ④ AI cloud 协议约定「if AI clouds do not successfully sell committed capacity to third-party customers,
+     we have agreed to purchase that capacity」— 形成兜底采购义务
+
+--- RPO / Deferred Revenue（规则 12）---
+NVDA 不按 SaaS 口径披露 RPO。10-Q Note 7 披露:
+  期限 >1 年合同的剩余履约义务 = **$3.2B**（其中递延收入 $3.0B + 未开票 $244M），约 39% 将在未来 12 个月确认
+  RPO / TTM Revenue = **0.01x** — 对 NVDA 而言无可见性意义（硬件交付模式，非订阅）
+递延收入总额: $6,412M（流动 $4,616M + 非流动 $1,796M），期初 $2,572M，**+149% YTD**
+  └ 其中**客户预付款 $2,800M**（期初仅 $160M，+1,650%）— 这是真正有前瞻意义的领先指标
+  H1 递延收入新增 $17,709M（含客户预付 $15,600M），确认 $13,869M
+  递延收入增速 (+149% YTD) **远高于** 收入增速 (+95.8% H1 YoY) → 支持需求加速论点
+替代可见性指标 [确认, 管理层电话会]:
+  - FY2028 收入指引 +70%（首次提前一年给出年度指引）
+  - OpenAI 已承诺至 2030 年约 12GW 的 NVIDIA 算力部署
+  - AWS 自本季起至 FY2029 Q2 追加部署 200 万颗 GPU
+  - NeoCloud 合作方年底装机 8GW（2025 年底约 3GW）
+  - Vera Rubin 已收到所有主要超大规模、AI 云和系统 OEM 的采购订单
+
+================================================================================
+== 客户集中度（规则 12 + 规则 16.5）==  [确认, 10-Q Note 7 / Note 13 / MD&A]
+================================================================================
+--- 收入集中度（直接客户）---
+期间       | 集中度披露
+Q2 FY2027  | **1 家直接客户 = 16%** of total revenue（Compute & Networking）
+6M FY2027  | 3 家直接客户 = 16% / 15% / 13%（合计 44%）
+Q2 FY2026  | 2 家直接客户 = 23% / 16%（合计 39%）
+6M FY2026  | 2 家直接客户 = 20% / 15%（合计 35%）
+判定: 单季最大客户占比 **从 23% 降至 16%** — 集中度实际在**改善**，客户基础在拓宽。
+     但 H1 口径三家合计 44% vs 去年同期两家 35% — 头部依赖仍然极高。
+间接客户: 10-Q 明确「We estimate that one AI research and deployment company contributed a
+         meaningful amount of our revenue by purchasing cloud services from our customers」
+         → 指向 OpenAI 的**间接需求穿透**，规模未量化 ⚠️ 这是最大的未披露集中度风险
+管理层电话会补充: 「我们预期需要动用资产负债表支持的 AI labs 需求，将贡献明年约**四分之一**的业务」
+
+--- 应收账款集中度 ---
+Jul 26 2026: **5 家直接客户 = 22% / 14% / 13% / 11% / 10% = 合计 70% of AR**
+Jan 25 2026: 3 家直接客户 = 25% / 18% / 13% = 合计 56% of AR
+⚠️ AR 集中度上升（56% → 70%），叠加 AR 绝对额 +126.8% YoY 与 DSO 升至 59 天
+10-Q 原文: 「for investment-grade customer purchases, we have and may in the future provide longer
+          payment terms ranging from **90 days up to one year** to assist customers with large
+          data center builds depending on size」
+→ NVDA 正在**向客户提供最长一年的信用**，这是收入→现金转化恶化的直接成因，也是隐性信用敞口
+
+================================================================================
+== Rule 17 Signal Cascade (见顶预警信号链) ==  [推算]
+================================================================================
+适用性: NVDA 满足多项触发条件 — 半导体（规则 16 覆盖）、AI 基础设施、EV/Revenue 18.2x (>10x)
+# | Indicator              | Reading                                                        | Status
+1 | OCF YoY 拐点           | Q3FY26 +34.7% → Q4FY26 +117.6% → Q1FY27 +83.6% → Q2FY27 +56.7% | 🟡 **触发**
+  |                        | **连续 2 季放缓**（-34.0pp, -26.9pp，均 >5pp 阈值）             |
+2 | OCF / CapEx            | 28.2x → 28.7x → **9.0x**，单季骤降 68%，但绝对值仍 >>1.5x       | 🟢 未触发（监测）
+3 | Revenue YoY 二阶导     | +62.5% → +73.2% → +85.2% → **+105.9%**，连续 4 季加速           | 🟢 无预警
+  |                        | （CFO 原话: "growth accelerated for the fourth consecutive quarter"）|
+4 | FCF                    | $21,341M 为正，YoY +58.7%；但 QoQ 从 $48,554M 降 -56.1%         | 🟢 未触发
+5 | Operating EBITDA YoY   | +122.8%，绝对值 $64,861M 创历史新高                             | 🟢 未触发
+
+**信号级联判定: 🟡「早期预警」档**
+  对照 17.2 判定表 —— OCF YoY 放缓↓ / OCF-CapEx >1.5x 但下降 / Rev YoY 仍加速 / FCF 正
+  完全对应「早期预警」行。要求在第一章标注「OCF 动能放缓」。
+  尚未进入「过渡风险」（需 OCF/CapEx <1.5x）或「验证阶段」（需 Rev YoY 放缓）。
+规则 17 交叉检查:
+  - 与规则 9 联合触发: CFO/NI 0.40x < 0.8x ✅ **双重触发** — OCF 预警 + 现金转化质量恶化同时出现
+  - 与规则 10 交叉: 增量 ROIC 81.5% >> WACC ~10% → **不构成「资本扩张不创造价值」**
+  - 与规则 12 交叉: CapEx/D&A 2.38x < 3x → 无远期折旧压力
+  - 与规则 16 交叉: DOI 118d（86th）+ OCF YoY 放缓 = 半导体周期高位的交叉信号 ⚠️
+
+OCF 放缓归因（必须理解为何放缓）: Q2 OCF $24,077M vs 净利润 $59,688M，差额 -$35.6B，其中
+  应收账款 -$22,346M（投资级客户延长账期）
+  存货     -$5,784M（Vera Rubin 备产）
+  预付及其他 -$5,497M
+  股权投资收益（非现金）-$7,771M
+→ **本质是营运资本占用 + 非现金收益，而非经营恶化**。但延长账期本身是一个「需求需要被融资才能实现」的信号。
+
+================================================================================
+== Rule 18 Convergence (19-Indicator Framework) ==  [推算]
+================================================================================
+--- 逐指标读数 ---
+#  | 指标                 | 本期读数                                   | 趋势判定
+1  | 月均股价             | 2026-07 $202.65 → 08 $218.18 → 09 $221.44 | 创新高，未回落
+2  | 单季营收 YoY         | +105.9%（连续 4 季加速）                   | 上升
+3  | TTM 营收 YoY         | +83.4%（+65.5%→+70.7%→+83.4%，连续加速）   | 上升
+4  | 单季净利润绝对值     | $59,688M 历史新高                          | 新高
+5  | 单季净利润 YoY       | +125.9%（Q1FY27 +210.6% 见顶后 -84.7pp）   | ⚠️ 高点后回落 >10pp
+   |   └ 核心口径 NI YoY  | +117.0%（Q1FY27 +137.9% 后 -20.9pp）       | ⚠️ 同样回落 >10pp
+6  | 单季 EBITDA 绝对值   | $64,861M（营业口径）历史新高               | 新高
+7  | 单季 OCF             | $24,077M（Q1FY27 $50,344M 为峰值）         | ⚠️ 高点后回落 -52.2%
+8  | 单季 OCF YoY         | +56.7%（+117.6%→+83.6%→+56.7%，连续 2 季降）| ⚠️ 高点后回落
+9  | 单季 FCF             | $21,341M（Q1FY27 $48,554M 为峰值）         | ⚠️ 高点后回落 -56.1%
+10 | 单季 FCF YoY         | +58.7%（+124.9%→+85.8%→+58.7%，连续 2 季降）| ⚠️ 高点后回落
+11 | 单季资本开支         | $2,677M 历史新高                           | 新高
+12 | 单季资本开支 YoY     | +41.3%（Q1FY27 +43.2%，-1.9pp）            | 基本持平，未达 -15pp
+13 | TTM 资本开支 YoY     | +46.8%（Q1FY27 +60.5%，-13.7pp）           | 回落但 <15pp，且绝对额创新高
+14 | CapEx / 营收         | 2.78%（Q2FY26 4.05%，10 年均值区间内）     | 低位，未见强度攀升
+15 | OCF / CapEx          | 9.0x（Q1FY27 28.7x，骤降 68%）             | ⚠️ 回落，但绝对值 >>1.5x
+16 | 应收 / 营收          | 65.5%（近 4 季低点 49.9%，**+31%**）       | ⚠️ **低点后上升，触发**
+17 | 存货 / 营收          | 32.8%（近 4 季低点 31.4%，+4.5%）          | 小幅上升，<20% 阈值
+18 | 债务 / TTM EBITDA    | 0.17x（Q1FY27 0.08x，+0.09x）              | 上升但 <0.5x 阈值；绝对水平 <1x 极低
+19 | EBITDA 利息覆盖倍数  | 286x（Q1FY27 535x，Q2FY26 435x）           | ⚠️ 高点后大幅下降（-46% QoQ）
+
+--- 五大类别收敛判定（②-⑥）---
+类别                    | 包含指标        | 判定 | 依据
+② 成长/需求            | #2, #3          | ❌   | 单季 +105.9% 与 TTM +83.4% **双双加速**，无回落迹象
+③ 盈利能力            | #4, #5, #6      | ✅   | NI 绝对值/EBITDA 绝对值均创新高，但 **NI YoY 从高点回落 84.7pp
+                        |                 |      | （核心口径 -20.9pp），超 10pp 阈值** → 按规则「同比见顶回落」触发
+④ 现金流质量（最高权重）| #7,#8,#9,#10   | ✅   | OCF/FCF **绝对值与同比四项全部从高点回落**
+⑤ 资本开支强度        | #11-#15         | ❌   | CapEx 绝对值创新高、CapEx/Rev 低位、OCF/CapEx 9.0x 远高于阈值；
+                        |                 |      | TTM CapEx YoY 回落 13.7pp 未达 15pp 阈值
+⑥ 营运资本+债务       | #16-#19         | ✅   | AR/Rev 自低点 +31% ✅ + 利息覆盖自高点 -46% ✅（债务从 $8.5B→$33.4B）
+① 市场定价（参考）    | #1              | ❌   | 月均股价 2026-09 $221.44 创历史新高，未出现「持续新高后首次回落」
+
+**财务类别收敛计数: 3 / 5 （③④⑥）**
+按规则 18.3: **3/5 类别触发 → 第一章风险论点必须标注「多维度财务拐点收敛——周期见顶风险显著」**
+①市场定价未触发 → 不升档，维持 3/5 判定。
+
+⚠️ **判定的诚实限定（必须与上述机械计数一并阅读）**:
+  1) ③④ 两类的触发**全部来自增速回落，而非绝对值下降**。NI、EBITDA、CapEx 绝对值均创历史新高，
+     收入增速在加速。这是「增长率从超常水平正常化」，不是「盈利崩塌」。
+  2) #5 的 84.7pp 回落存在**基数污染**: Q1 FY2026 含 $4.5B H20 计提，使 Q1 FY2027 的 +210.6% 严重虚高；
+     且 Q1 FY2027 净利润本身被 $15.9B 股权投资收益抬高。剔除两者后核心口径回落 20.9pp，仍超阈值但温和得多。
+  3) ④ 的触发主因是**营运资本占用**（AR +$22.3B）而非现金创造能力下降 —— 与 ⑥ 的 AR/Rev 触发是**同一件事被计了两次**。
+     若将二者视为单一因素，实际独立触发类别为 2–3 类。
+  4) 该框架针对「见顶」设计，对**供给受限型超高速增长**公司存在系统性误报倾向:
+     供不应求 → 备货 + 给客户垫资 → 营运资本恶化 → 现金流类别触发，但这恰恰是需求过剩的表现。
+  5) 真正应当据此监控的，是**下一季 (Q3 FY27) 的验证**: 若 Rev YoY 开始放缓（②触发）
+     或 OCF/CapEx 跌破 1.5x，则升级为规则 17 的「验证阶段 🔴」，届时结论性质将根本改变。
+
+================================================================================
+== Notes / Footnotes Scan (10-Q, P0–P3 全覆盖) ==  [确认]
+================================================================================
+--- P0: 或有负债与法律诉讼（Note 10 Litigation）---
+1. **In Re NVIDIA Corporation Securities Litigation**（4:18-cv-07669-HSG, N.D. Cal.）
+   指控 2017-05 至 2018-11 期间就渠道库存及加密挖矿对 GPU 需求的影响作出虚假陈述（10b-5 / 20(a)）。
+   进展: 2021-03 一审驳回 → 2023-08 第九巡回法院部分推翻 → 2024-06 最高院受理 →
+        2024-12 最高院以「improvidently granted」驳回调卷令 → 2025-02 发回地区法院 →
+        **2026-03-25 地区法院批准原告集体诉讼认证**，认证 2017-08-10 至 2018-11-15 期间的投资者集体。
+   ⚠️ **集体诉讼认证通过是本季实质性负面进展** — 显著提高潜在赔付规模和和解压力。
+2. 衍生诉讼（4 宗）: In re NVIDIA Consolidated Derivative（N.D.Cal，行政关闭待重开）、
+   Lipchitz v. Huang / Nelson v. Huang（D.Del，中止）、Horanic v. Huang（Del. Chancery，中止）
+   均以同一渠道库存/加密事实为基础，诉请包括追缴高管股票出售所得（disgorgement）。
+3. **计提状态**: 「As of July 26, 2026, there are **no accrued contingent liabilities**...
+   liabilities, while **reasonably possible, are not probable**. Further, any possible loss or
+   range of loss in these matters **cannot be reasonably estimated** at this time.」
+   → 已计提 $0；「reasonably possible」但**未给出损失区间** → 无法量化，属未定价尾部风险。
+4. 监管调查: 欧盟、美国、英国、韩国、中国竞争监管机构就 GPU 销售、供应分配、对基础模型公司的投资与合作
+   持续发出信息索取（broad requests for information），公司预期未来还会收到更多。
+   法国竞争管理局（FCA）正在质询游戏 GPU 与数据中心 GPU 是否属于不同产品类别。
+   **中国**: 2025-09-15 中国反垄断监管机构公布初步认定——NVDA 为遵守美国出口管制而向中国市场提供降级产品，
+   构成对中国客户的不公平歧视，违反当年批准 Mellanox 收购的条件。若最终认定违规，可能面临
+   罚款、业务限制或针对网络业务的处置令。
+
+--- P0: 后续事项（Subsequent Events）---
+1. **【重大】Hugging Face 收购**（8-K filed 2026-09-03, event date 2026-09-02, Item 8.01）
+   - 对价: 约 **$11.9B** 现金付予 Hugging Face 股东（subject to certain adjustments）
+   - 另加对加入 NVIDIA 的 Hugging Face 员工的**股权留任计划最高约 $1.0B**
+   - 预计 **2027 年上半年**完成，需通过常规交割条件及监管批准
+   - 承诺: 保持 Hugging Face 平台开放，继续允许上传/下载任意模型与数据集，并**支持其他芯片厂商**
+   - 8-K 新增风险因子: 政府对开源模型的限制可能损害平台；并特别指出「全球许多最流行的开源模型源自中国」，
+     任何限制支持源自中国的模型的监管都可能对 Hugging Face 平台及 NVDA 业务产生重大影响
+   ⚠️ 规模判断: $11.9B ≈ TTM 收入的 3.9%、TTM FCF 的 9.4%、账面现金及债券的 21.0% — 可轻松以现金完成
+   ⚠️ 反垄断风险: NVDA 收购全球最大开源模型托管平台，在已有多国竞争监管调查的背景下，审批不确定性偏高
+2. **SB Energy Corp. 担保**（2026 年 8 月签署，10-Q Note 10 已披露为后续事项）
+   - 上限 **$1,050 亿美元**，为 OpenAI 关联方在 SB Energy 俄亥俄州 Pike County PORTS 科技园区
+     约 **4.25 GW** IT 负载的租赁义务提供信用支持
+   - 分 9 期，随各期数据中心建成逐期生效，**首期预计 FY2029**；每期 20 年租期内担保额递减
+   - 对价: 该园区将**排他性承载 NVIDIA AI 基础设施**
+   - NVDA 另持单方面选择权，可为额外约 3.8 GW 追加信用支持
+3. **$500B 第三方资本融资平台 MOU**（2026 年 8 月）
+   与 Apollo、BlackRock、Blackstone、Brookfield、Goldman Sachs、KKR 签署谅解备忘录，
+   拟设立独立融资平台，动员超过 **$5,000 亿**第三方资本支持 AI 基础设施建设。
+   10-Q 明确: 「These and other preliminary arrangements **may not lead to definitive agreements**」
+   NVDA 可选择性地为特定项目部分提供**有限的残值支持（residual-value support）**
+   （10-Q Exhibit 10.1 为「Form of Residual Value Guaranty」，部分条款已按 S-K 601(b)(10) 隐去）
+
+--- P1: 债务明细与到期表（Note 9）---
+2026 年 6 月发行 **$250 亿**高级无担保票据（7 个批次），用于一般公司用途。
+债务总额从 $8,468M 增至 **$33,366M（+294%）**，本金总额 $33.5B。
+到期结构: 1 年内 $1,000M(3.0%) | 1-5 年 $15,000M(44.9%) | 5-10 年 $7,500M(22.5%) | >10 年 $10,000M(29.9%)
+  → 未来 1-2 年到期占比 **3.0%**，**远低于 30% 再融资压力阈值** ✅
+新发批次（票息/有效利率）: 2028 4.25%/4.39% $3.5B | 2029 4.35%/4.45% $3.5B | 2031 4.50%/4.60% $4.0B |
+  2033 4.75%/4.82% $3.5B | 2036 4.95%/5.01% $4.0B | 2046 5.55%/5.61% $3.0B | 2056 5.625%/5.66% $3.5B
+存量老债票息 1.55%-3.70%（低息时代发行）→ **加权成本明显上升**，利息费用 Q2 $227M vs 去年同期 $62M (+266%)
+Covenant: 「As of July 26, 2026, we complied with the required covenants」✅ 无违约/豁免
+债务公允价值 $31.4B < 账面 $33.4B（利率上行导致折价）
+商业票据计划: 额度 $25.0B，**期末零余额** ✅ 充足备用流动性
+
+--- P1: 收入确认与合同余额（Note 7）---
+递延收入 期初 $2,572M → 期末 **$6,412M（+149%）**；H1 新增 $17,709M（含客户预付 $15,600M），确认 $13,869M
+客户预付款余额 $160M → **$2,800M**
+期限 >1 年合同的剩余履约义务 $3.2B，约 39% 于未来 12 个月确认
+无重大收入确认政策变更（Note 1: 「no material changes to our significant accounting policies」）✅
+
+--- P1: 公允价值与减值（Note 5, Note 6, Note 8）---
+Level 1: 货币市场基金 $8,633M + 上市股权 $31,977M(流动) + $4,957M(Other assets)
+Level 2: 美国国债 $45,321M + 政府机构债 $1,539M + 上市股权（未注册权证及可转优先股）$10,806M
+**Level 3**: 公开公司权证（股权衍生品）**$824M** — 本季新增，名义价值 $4,800M
+非上市股权（成本法减减值，按可观察价格调整）: 期初 $22,251M → 期末 **$47,898M**
+  H1 变动: 净增加 +$31,005M | 未实现收益 +$7,504M | 重分类 -$12,712M（转为上市）| 减值及未实现损失 -$150M
+  累计毛未实现收益 **$9.1B**（去年同期仅 $661M）；累计毛未实现损失及减值 $250M
+权益法投资: 基础设施融资方 **$3.3B**；其中被判定为 VIE 的最大损失敞口（含账面价值与未来承诺）**$4.7B**
+  NVDA 判定自身非主要受益人，故**不并表** ⚠️ 表外敞口
+无商誉或无形资产减值触发事件披露；商誉 H1 仅增 $293M（分配至 Compute & Networking）
+⚠️ **估值可验证性风险**: $47.9B 非上市股权 + $824M Level 3 权证 + $36.9B 受锁定限制的上市股权，
+   合计约 $85.6B（占总资产 26.7%、占股东权益 37.4%）估值依赖管理层判断或无法自由变现。
+
+--- P2: 所得税（Note 11）---
+Q2 FY27 ETR 16.5%（去年同期 15.3%）；H1 16.5%（去年同期 14.9%）
+ETR 上升原因: 股份支付税收优惠、境外来源扣除合格收入（FDDEI）及美国联邦研发税收抵免
+             占税前利润的**相对比例下降**（分母增长快于税收优惠）
+低于 21% 法定税率的原因: FDDEI、低税率辖区收入、SBC、联邦研发税收抵免
+不确定税务立场（UTP）: **$5.0B**（含利息罚金 $503M），列于非流动所得税应付
+**正在接受美国国税局（IRS）对 FY2023 与 FY2024 的审计** ⚠️
+递延所得税资产 $12,159M（期初 $13,258M），**无估值备抵（valuation allowance）增加的披露** ✅
+FY2027 全年 GAAP/Non-GAAP 税率指引 16.0%–18.0%
+
+--- P2: 关联方交易 ---
+10-Q 未设独立关联方附注，无重大关联方交易披露。
+⚠️ 但需注意治理性质的「准关联」结构: NVDA 同时是 OpenAI 等前沿 AI 实验室的**股东、供应商、
+   信用担保人与（通过 AI cloud 协议的）算力采购方**。虽非会计意义的关联方，
+   但这一多重身份是市场质疑「循环融资（circular financing）」的核心，管理层在电话会主动回应（见 log 第八章）。
+
+--- P2: 股权激励详情（Note 2）---
+Q2 FY27 SBC $2,027M（COGS $71M / R&D $1,551M / SG&A $405M）；H1 $3,954M
+RSU/PSU/市场型 PSU 未归属余额: 期初 189M 股（加权授予日公允价 $81.51）→ 期末 **168M 股（$120.41）**
+  H1: 授予 49M 股 @ $183.74 | 归属 (63)M @ $54.60 | 注销/失效 (7)M @ $102.16
+**未确认 SBC 费用 $19.4B**，RSU/PSU 加权摊销期 2.6 年，ESPP 0.9 年
+未归属股权池 168M 股 = 已发行股本 24,147M 的 **0.70%** — 未来稀释压力极小 ✅
+H1 净股份结算代扣 23M 股（$4,531M）
+2026-05-15 因收购一家公司向核心员工发行 926,447 股普通股（约 $209M，Section 4(a)(2) 豁免）
+
+--- P3: 采购承诺与租赁 ---
+见上方「供应与表外承诺」专节
+
+--- P3: 分部信息补充（Note 13）---
+CODM 为 CEO；仅按分部审阅收入与经营利润，**不审阅分部总资产**
+未分配项目: SBC $2,027M、未分配经营费用 $612M、收购相关及其他 $222M
+分部 D&A: Compute & Networking $642M / Graphics $204M（收购相关无形摊销不分配）
+
+--- P3: 可变利益实体（VIE）---
+权益法投资中被判定为 VIE 的最大损失敞口 **$4.7B**（含账面价值及未来承诺金额），不并表。
+另有 land/power/shell 担保 $3.5B 被分类为信用衍生品（Note 8），公允价值不重大，
+合作方已托管 $712M 保证金部分对冲。
+
+--- 内控与其他 ---
+披露控制与程序: **有效** ✅；本季内控无重大变化
+ERP 系统分阶段升级进行中（持续每季评估其对财务报告内控的影响）
+**无 material weakness、无 going concern、无 restatement、无 covenant violation** ✅
+Rule 10b5-1 交易计划新增（Item 5）:
+  Aarti Shah（董事）2026-05-22 采纳，6,500 股，至 2027-05-29
+  Timothy S. Teter（EVP & GC）2026-05-22 采纳，547,942 股 + 未来授予，至 2027-12-13
+  Colette M. Kress（EVP & CFO）2026-06-16 采纳，375,439 股，至 2027-12-14
+
+================================================================================
+== Guidance: New vs Prior ==  [确认]
+================================================================================
+Q3 FY2027 指引（2026-08-26 给出）| 数值
+Revenue                          | **$108.0B ± 2%**（$105.84B – $110.16B）
+  └ 前提                         | **不包含任何来自中国的数据中心算力收入**
+GAAP / Non-GAAP gross margin     | **74.0% ± 50bp**（较 Q2 实际 75.0% 下降 100bp）
+GAAP operating expenses          | ~$9.2B（QoQ +9.4%）
+Non-GAAP operating expenses      | ~$9.0B（QoQ +9.3%）
+FY2027 GAAP/Non-GAAP tax rate    | 16.0% – 18.0%（维持不变）
+
+新增的前瞻表述（电话会，首次给出）| 内容
+FY2028 收入增长                   | **约 +70% YoY**（供给受限口径；无约束需求约 +100%）
+FY2027 全年 OpEx 增长             | 「low 50s」%（低 50% 区间）
+毛利率路径（**重大下修**）       | Q3 74.0% → **Q4 71%–72%（底部）** → **FY2028 72%–73%**
+  └ 原因                         | 内存价格「extreme pricing conditions」，涨幅超出先前预期且明年继续上行
+  └ 缓解                         | FY2028 Q1 起执行**产品提价**
+Vera Rubin 占比                  | Q3 约占数据中心收入 **20%**
+Q3 增长结构                      | 主要由 ACIE 驱动；Hyperscale 增长预计 **Q4 及 FY2028 重新加速**
+资本回报政策                     | 承诺返还 ≥50% FCF；**YTD 已返还 60%**；「intend to increase and return
+                                 | excess free cash flow net of strategic uses」
+CPU 业务                         | 服务器 CPU 总需求约 $20B；FY2028 CPU 收入预期**翻倍以上**
+                                 | Grace CPU TTM 收入已超 $5B
+
+Q2 FY2027 实际 vs 上季（2026-05-20）给出的 Q2 指引  | 实际 | 指引 | 差异
+Revenue                                             | $96,221M | $91,000M ±2% | **+$5,221M (+5.7%) 大幅超指引**
+GAAP gross margin                                   |   75.0%  |    74.9%     | +10bp
+Non-GAAP gross margin                               |   75.0%  |    75.0%     | 持平
+GAAP operating expenses                             |  $8,408M |   ~$8,500M   | -$92M（优于指引）
+Non-GAAP operating expenses                         |  $8,232M |   ~$8,300M   | -$68M（优于指引）
+
+⚠️ **毛利率指引下修的量化影响** [推算]:
+  按 Q3 指引收入 $108B 计: GM 从 75.0% 降至 74.0% → 毛利少 ~$1.08B
+  按 Q4 推算收入 ~$121B、GM 71.5% 计: 相对 75.0% 口径毛利少 ~$4.2B
+  FY2028 按收入 ~$691.6B、GM 72.5% 计: 相对 75.0% 少 ~$17.3B 毛利（约相当于 6.0% 的 OI 影响）
+  → 这是本季**最重要的负面增量信息**，且是管理层主动「reset expectations」而非被动披露
+
+================================================================================
+== Actual vs Consensus ==  [确认, source: FMP /stable/earnings]
+================================================================================
+Metric                                | Actual      | Consensus     | Surprise
+Q2 FY2027 Revenue                     | $96,221M    | $92,270.9M    | **+$3,950M (+4.3%)**
+Q2 FY2027 Non-GAAP EPS                | $2.22       | $2.09         | **+$0.13 (+6.2%)**
+Q3 FY2027 Revenue（指引中值）         | $108,000M   | $108,704.8M   | **-$705M (-0.6%) 略低于共识**
+Q3 FY2027 EPS（共识）                 | —           | $2.47         | —
+历史 beat 记录（Non-GAAP EPS vs 共识）:
+  Q1FY27 $1.87 vs $1.76 (+6.3%) | Q4FY26 $1.62 vs $1.54 (+5.2%) | Q3FY26 $1.30 vs $1.26 (+3.2%)
+  Q2FY26 $1.05 vs $1.01 (+4.0%) | Q1FY26 $0.81 vs $0.737 (+9.9%)
+→ 连续 8 个季度超共识，本季 beat 幅度（收入 +4.3%）为近 5 季最大
+
+================================================================================
+== Market Reaction (close-to-close) ==  [确认, source: FMP daily prices]
+================================================================================
+8-K 发布时点: 2026-08-26 盘后（电话会 2:00pm PT）
+Date       | Close   | Chg%    | Note
+2026-08-21 | $214.72 |  -1.0%  | 财报前一周
+2026-08-24 | $208.48 |  -2.9%  | 财报前回调
+2026-08-25 | $213.05 |  +2.2%  | —
+2026-08-26 | $209.66 |  -1.6%  | **财报当日（盘后发布）**，成交 180M 股
+2026-08-27 | $227.98 | **+8.7%** | **财报后首个交易日，成交 299M 股（近月最高）**
+2026-08-28 | $217.55 |  -4.6%  | 大幅回吐（成交 195M）
+2026-08-31 | $220.78 |  +1.5%  | —
+2026-09-02 | $224.41 |  +3.2%  | Hugging Face 收购公告日
+2026-09-04 | $230.36 |  +0.8%  | 阶段高点
+2026-09-08 | $225.73 |  -2.0%  | —
+2026-09-14 | $210.96 |  -3.3%  | 阶段低点（自 9/4 高点 -8.4%）
+2026-09-18 | $222.27 |  +1.3%  | 成交 190M 放量回升
+2026-09-22 | $228.87 |  +0.7%  | **当前价**
+财报两日净反应: 209.66 → 217.55 = **+3.8%**
+财报至今（8/26 → 9/22）: 209.66 → 228.87 = **+9.2%**
+
+Price context（截至 2026-09-22 收盘 $228.87）:
+52 周高点            | $236.54  | 距高点 **-3.2%**
+52 周低点            | $164.27  | 高于低点 **+39.3%**
+YTD（vs 2025-12-31 $186.50）| **+22.7%**
+市值（24,147M 股 × $228.87）| **$5.527 万亿**（FMP quote 报 $5.543T，用 24,221M 股）
+月均收盘价（规则 18 #1）: 2026-04 $195.20 → 05 $215.46 → 06 $206.63 → 07 $202.65 →
+                          08 $218.18 → **09 $221.44（创月均新高）**
+
+================================================================================
+== Valuation ==  [推算, price $228.87 @ 2026-09-22]
+================================================================================
+Metric                                  | Value        | Note
+Shares outstanding (10-Q, Jul 26 2026)  | 24,147M      | 2026-08-21 为 24.1B
+Market cap                              | $5,526,524M  | = $5.527T
+Total debt (10-Q Note 9)                | $33,366M     | 不含经营租赁
+Cash + marketable debt securities       | $56,586M     | —
+Enterprise value (EV)                   | **$5,503,304M** | = 市值 + 债务 - 现金 - 可交易债券
+EV（再扣除全部股权投资 $93,940M）       | $5,409,364M  | 更保守口径
+TTM GAAP diluted EPS                    | $7.91        | 2.46+2.39+1.76+1.30
+TTM Core diluted EPS                    | $6.86        | 剔除股权投资收益后
+TTM Revenue                             | $302,969M    | —
+TTM Operating EBITDA (OI+D&A)           | $201,266M    | **不含 Other income**
+TTM FCF（8-K 官方口径）                 | $126,886M    | —
+TTM SBC-adjusted FCF                    | $119,644M    | —
+**P/E (TTM GAAP)**                      | **28.9x**    | —
+**P/E (TTM Core)**                      | **33.4x**    | 更保守，剔除股权投资收益
+P/E (FY2027E GAAP ~$11.00)              | ~20.8x       | 前瞻 [推算]
+**EV / TTM Operating EBITDA**           | **27.3x**    | —
+EV / TTM Revenue                        | 18.2x        | >10x，触发规则 17 适用条件
+EV / FY2027E Revenue (~$406.8B)         | 13.5x        | [推算]
+EV / FY2028E Revenue (~$691.6B)         | 8.0x         | 按管理层 +70% 指引 [推算]
+**P / TTM FCF**                         | **43.6x**    | —
+P / TTM SBC-adjusted FCF                | 46.2x        | 更保守口径（规则 11）
+EV / TTM FCF                            | 43.4x        | —
+Shareholder yield                       | **1.11%**    | (回购 55,315 + 股息 6,776 - 发行 515) / 市值
+  └ 回购收益率                          | 1.00%        | TTM $55,315M
+  └ 股息收益率（年化 $1.00/股）         | 0.44%        | Q2 起季度股息从 $0.01 升至 $0.25（+2,400%）
+剩余回购授权                            | $99.3B       | 2026-05-18 董事会新增授权 $80.0B（无到期日）
+  └ 占市值                              | 1.80%        | —
+Q2 FY27 回购均价                        | $207.76      | 94.4M 股 / $19,732M（10-Q 分档: $214.32/$211.29/$202.40）
+  └ 对比当前价 $228.87                  | **公司回购价低于现价 9.2%** — 公司在 6-7 月更低位置加大回购
+ROIC                                    | 88.7%        | —
+增量 ROIC                               | 81.5%        | >>WACC ~10% ✅
+
+--- 周期性均值回归检验（规则 16 Step 4）---
+NVDA 不是存储器公司，不存在典型的「PE 低 = 周期顶」价值陷阱（那适用于 MU/WDC）。
+但必须用 **Normalized Earnings** 交叉检验:
+  情景 A（当前口径）: TTM Core EPS $6.86 → P/E 33.4x
+  情景 B（GM 均值回归至 10 年中位 65.5%）: 按 TTM 收入 $302,969M，GM 从 75.0% 降至 65.5%
+    → 毛利少 $28.8B，税后（16.5%）少 ~$24.0B → 调整后 TTM Core NI ~$143.2B，EPS ~$5.89 → **P/E 38.9x**
+  情景 C（GM 落在管理层 FY2028 指引 72.5%）: 毛利少 $7.6B，税后少 $6.3B
+    → 调整后 TTM Core EPS ~$6.60 → **P/E 34.7x**
+  情景 D（FY2028 管理层指引兑现: 收入 +70% 至 ~$691.6B、GM 72.5%、OPM 约 63%）
+    → OI ~$435.7B，税后 ~$363.8B，EPS ~$15.3 → **前瞻 P/E 15.0x**
+判定: 当前 33.4x（核心口径）对一家 TTM 收入 +83%、明年指引 +70%、ROIC 89% 的公司**并不昂贵**；
+     PEG 显著 <1。估值的真实风险不在倍数，而在于 **+70% 增长指引的兑现概率**与
+     **AI 资本开支周期的持续性** —— 若 FY2028 增速降至 +30%，情景 D 的前瞻 P/E 将升至约 22-25x。
+DCF 隐含增长反推（规则 14）: 以 EV $5.503T、TTM FCF $126.9B、WACC 10%、永续增长 3% 反推，
+  需要未来 10 年 FCF CAGR 约 **21-23%** 才能支撑当前 EV。
+  对比: TTM FCF YoY +76%、管理层 FY2028 收入指引 +70%。
+  → 当前估值**并未 priced for perfection**；市场隐含增长显著低于管理层指引与近期实绩。
+     这与一般「AI 泡沫」叙事相反，是本次估值分析最反直觉的发现。
+
+================================================================================
+== Insider Trading (Form 4 / Form 144) ==  [确认, source: sec_insider_trades.py NVDA 50 --analyze]
+================================================================================
+⚠️ 脚本参数说明: SKILL 文档中的 `--market` 参数实际不存在（会报错）。正确用法为 `--analyze`
+   （输出结构化信号）；不加参数则输出明细表格。本次两种模式均已执行。
+扫描范围: 50 条 Form 4 记录，2026-06-17 ~ 2026-09-18；另 30 份 Form 144，2025-09-18 ~ 2025-10-29
+
+🟢 主动买入 (Transaction Code P): **无记录**
+
+🔴 主动卖出 (Transaction Code S): 24 笔，5,186,658 股，**$1,146,812,719**
+Date       | Insider           | Role                      | Shares    | Price   | Value         | 持仓After
+2026-09-18 | STEVENS MARK A    | Director                  | 1,356,000 | $219.72 | $297,942,896  |   980,531
+2026-09-18 | STEVENS MARK A    | Director                  |    10,000 | $220.42 |   $2,204,199  |   970,531
+2026-09-17 | Kress Colette     | EVP & CFO                 |     4,681 | $218.01 |   $1,020,525  |   795,340
+2026-09-17 | Kress Colette     | EVP & CFO                 |    20,369 | $219.02 |   $4,461,161  |   774,971
+2026-09-17 | Kress Colette     | EVP & CFO                 |     9,868 | $219.59 |   $2,166,946  |   765,103
+2026-09-04 | STEVENS MARK A    | Director                  |   197,180 | $230.40 |  $45,431,041  | 2,761,590
+2026-09-04 | STEVENS MARK A    | Director                  |   237,820 | $231.17 |  $54,976,302  | 2,523,770
+2026-09-04 | STEVENS MARK A    | Director                  |   182,628 | $233.46 |  $42,636,607  | 2,341,142
+2026-09-04 | STEVENS MARK A    | Director                  |     4,611 | $234.00 |   $1,078,994  | 2,336,531
+2026-09-03 | STEVENS MARK A    | Director                  |   198,707 | $227.70 |  $45,244,670  | 3,160,063
+2026-09-03 | STEVENS MARK A    | Director                  |     1,293 | $228.27 |     $295,153  | 3,158,770
+2026-09-03 | STEVENS MARK A    | Director                  |   200,000 | $229.87 |  $45,974,100  | 2,958,770
+2026-09-02 | STEVENS MARK A    | Director                  |   300,000 | $220.08 |  $66,022,830  | 4,258,770
+2026-09-02 | STEVENS MARK A    | Director                  |   300,000 | $222.92 |  $66,876,120  | 3,958,770
+2026-09-02 | STEVENS MARK A    | Director                  |   300,000 | $224.07 |  $67,221,450  | 3,658,770
+2026-09-02 | STEVENS MARK A    | Director                  |   300,000 | $226.27 |  $67,881,120  | 3,358,770
+2026-09-01 | STEVENS MARK A    | Director                  |    63,501 | $220.06 |  $13,973,960  | 4,558,770
+2026-08-31 | STEVENS MARK A    | Director                  |   447,400 | $220.10 |  $98,470,906  | 4,759,871
+2026-08-31 | STEVENS MARK A    | Director                  |   137,600 | $220.91 |  $30,397,285  | 4,622,271
+2026-08-31 | Teter Timothy S.  | EVP, General Counsel      |     6,692 | $216.84 |   $1,451,101  | 2,710,968
+2026-08-31 | Teter Timothy S.  | EVP, General Counsel      |    13,913 | $217.95 |   $3,032,358  | 2,697,055
+2026-08-31 | Teter Timothy S.  | EVP, General Counsel      |     9,395 | $218.53 |   $2,053,056  | 2,687,660
+2026-06-18 | STEVENS MARK A    | Director                  |   319,385 | $209.70 |  $66,973,501  | 5,772,886
+2026-06-18 | STEVENS MARK A    | Director                  |   565,615 | $210.44 | $119,026,437  | 5,207,271
+
+按人汇总:
+  Mark A. Stevens（董事，红杉资本前合伙人、NVDA 董事会成员）: 18 笔，5,121,740 股，**$1,132,678,571**
+    持仓从 5,772,886 股降至 **980,531 股 — 减持 83.0%**
+  Colette Kress（EVP & CFO）: 3 笔，34,918 股，$7,648,632；持仓降至 765,103 股（-4.4%）
+    → 对应 10-Q Item 5 披露的 2026-06-16 采纳的 Rule 10b5-1 计划（375,439 股，至 2027-12-14）
+  Timothy S. Teter（EVP & GC）: 3 笔，30,000 股，$6,536,515；持仓降至 2,687,660 股（-1.1%）
+    → 对应 10-Q Item 5 披露的 2026-05-22 采纳的 Rule 10b5-1 计划（547,942 股，至 2027-12-13）
+
+📋 Form 144 计划卖出（历史，2025-09 ~ 2025-10）: 30 笔，2,100,000 股，~$385,765,230
+  全部为 Jensen Huang（CEO），均标注为 **Rule 10b5-1 预设计划（采纳日 2025-03-20）**，
+  日均 75,000 股，价格区间 $175.69–$207.91。
+  ⚠️ 本次扫描窗口内（2026-06 ~ 2026-09）**未见 Jensen Huang 的 Form 4 卖出记录**。
+
+脚本信号: **Score 1/5 —「看空」**
+  Reasons: 仅有卖出；大额集中卖出（$1,146,812,719）
+  30d: buy 0 笔 / sell 22 笔 $960,812,781 → sell
+  90d: buy 0 笔 / sell 22 笔 $960,812,781 → sell
+  180d: buy 0 笔 / sell 24 笔 $1,146,812,719 → sell
+  Cluster: 集群 sell（2 人 / 17 笔 / 14 天内）；集群 sell（2 人 / 5 笔 / 14 天内）
+净额: **-5,186,658 股，-$1,146,812,719**
+
+解读要点:
+1. **信号高度集中于单人**: Stevens 一人占卖出金额的 **98.8%**。剔除后，本季高管（CFO+GC）卖出
+   合计仅 $14.2M，占市值的 0.00026% — 属常规 10b5-1 计划执行，信号价值极低。
+2. **Stevens 的性质**: 非管理层，为长期董事/早期投资人。83% 的减持幅度在绝对比例上惊人，
+   但这类持有数十年的早期股东在股价创新高时集中分散风险属常见行为，与经营判断的关联度弱于 CEO/CFO 主动卖出。
+   ⚠️ 但时点值得注意: 卖出集中在 **2026-08-31 至 2026-09-18**，即毛利率下修指引公布之后。
+3. **窗口期**: 8-K 于 2026-08-26 发布，主要卖出发生在 08-31 之后，在财报后交易窗口内，合规。
+4. **10b5-1 区分**: Kress 与 Teter 的卖出对应 10-Q Item 5 明确披露的预设计划，非择时卖出。
+   Stevens 的 Form 4 未标注预设计划标记 → 可能为主动卖出，信号价值相对更高。
+5. **与估值交叉验证**: 内部人卖出均价区间 $209.70–$234.00，当前股价 $228.87 处于该区间**上半部**。
+   同期**公司自身**以均价 $207.76 回购了 94.4M 股（$19.7B）—
+   → 出现「**公司在 $208 买、内部人在 $220-234 卖**」的分歧。公司回购规模（$19.7B 单季）
+     是内部人卖出金额（$1.15B 跨 4 个月）的 **17 倍**，从资金体量看，买盘方向压倒性。
+6. **CEO 缺席**: Jensen Huang 在本轮扫描窗口内无卖出记录（上一轮 10b5-1 计划于 2025 年执行完毕）。
+   CEO 未在高位减持，是相对正面的对冲信息。
+
+================================================================================
+== Extraction Verification Log ==
+================================================================================
+Step 1 Headline 锚定: ✅ 全部一致
+  Revenue $96,221M / GAAP EPS $2.46 / Non-GAAP EPS $2.22 / GAAP NI $59,688M /
+  GAAP OI $63,734M / Non-GAAP OI $63,956M / GM 75.0% / OCF $24,077M / FCF $21,341M
+  — 8-K Highlights 摘要表、8-K Condensed Consolidated 报表、10-Q Item 1 报表**三处完全一致**
+
+Step 2 列对齐: ✅
+  IS 取「Three Months Ended July 26, 2026」列（非 Six Months 列）
+  8-K Non-GAAP Reconciliation 表为 5 列: Q2FY27 / Q1FY27 / Q2FY26 / 6M FY27 / 6M FY26 — 已确认顺序
+  BS 为 Jul 26 2026 vs Jan 25 2026（财年初）两列
+  ⚠️ 陷阱规避: 8-K 的 CF 表为 Three Months 与 Six Months 并列；10-Q 的 CF 表**仅有 Six Months**。
+     本底稿单季 CF 取自 8-K 的 Three Months 列，H1 CF 取自 10-Q ✅
+
+Step 3 数学自洽: ✅ 5/5 通过
+  □ 96,221 - 24,079 = 72,142 (Gross profit) ✅ 精确
+  □ 72,142 - 8,408 = 63,734 (Operating income) ✅ 精确
+  □ 63,734 + 7,773 = 71,507 (Pre-tax) ✅ 精确；71,507 - 11,819 = 59,688 (NI) ✅ 精确
+  □ 2.46 × 24,285 = 59,741 vs NI 59,688（差 0.09% < 3% 容差）✅
+  □ 24,077 - 2,677 - 59 = 21,341 (8-K 官方 FCF) ✅ 精确
+  □ 本季 Revenue × 4 = 384,884 vs TTM 302,969 — 高增长公司的正常背离（TTM 含低基数季度）✅
+  □ 分部核对: 88,299 + 7,922 = 96,221 ✅ | 62,696 + 3,899 = 66,595 ✅
+  □ 分部 OI → 税前桥: 66,595 - 2,027 - 612 - 222 + 7,773 = 71,507 ✅ 精确
+  □ 地区核对: 60,074 + 26,985 + 7,880 + 1,282 = 96,221 ✅ 精确
+  □ 平台核对: 48,710 + 40,313 + 7,198 = 96,221 ✅ 精确
+  □ 存货核对: 11,341 + 13,377 + 6,857 = 31,575 ✅ 精确
+  □ 债务核对: 1,000+3,500+1,250+3,500+1,500+4,000+1,250+3,500+4,000+1,000+3,000+2,000+3,500+500
+              = 33,500 - 134（折价及发行费）= 33,366 ✅ 精确
+  □ 权益变动核对: 195,474 + 59,688 - 162 - 2,402 - 19,674 - 6,047 + 80 + 2,027 = 228,984 ✅ 精确
+  □ H1 CF 核对: 24,077 (Q2) + 50,344 (Q1) = 74,421 (H1 OCF) ✅ 精确
+
+Step 4 FMP 交叉验证: ✅ 4/4 数学检验通过（fiscal_data_verify.py NVDA --quarter 2027-Q2）
+  **逐季「FMP 值 vs 原文值」比对结果**:
+  | 项目                | 季度   | FMP       | 8-K/10-Q 原文 | 差异      | 采用       |
+  |---------------------|--------|-----------|---------------|-----------|------------|
+  | Revenue             | Q2FY27 | 96,221    | 96,221        | 0         | 一致       |
+  | COGS / GP / OI / NI | Q2FY27 | 全部一致  | —             | 0         | 一致       |
+  | OCF                 | Q2FY27 | 24,077    | 24,077        | 0         | 一致       |
+  | OCF                 | Q1FY27 | 50,344    | 50,344        | 0         | 一致       |
+  | OCF                 | Q4FY26 | 36,188    | 36,190        | -2 (0.0%) | **原文**   |
+  | OCF                 | Q3FY26 | 23,751    | 23,750        | +1 (0.0%) | **原文**   |
+  | CapEx               | 各季   | 全部一致  | —             | 0         | 一致       |
+  | **FCF**             | Q2FY27 | **21,400**| **21,341**    | **+59**   | **原文**   |
+  |   └ 原因: FMP 的 FCF = OCF - CapEx，未扣除 NVDA 官方口径中的「Principal payments on PP&E and intangible assets」$59M |
+  | **回购金额**        | Q1FY27 | **21,441**| **19,312**    | **+2,129**| **原文**   |
+  |   └ 原因: FMP 将「Payments related to employee stock plan taxes」$2,129M 并入回购。
+  |      **但 Q2FY27 的 FMP 值 19,732 又是纯回购** —— FMP 该字段口径在相邻季度间不一致，不可用于趋势分析。|
+  | **EBITDA**          | Q2FY27 | **72,634**| OI+D&A=64,861 | **+7,773**| **自算**   |
+  |   └ 原因: FMP 的 EBITDA 由税前利润倒推，**包含 Other income net（内含 $7,771M 股权投资收益）**。
+  |      直接使用将使 EV/EBITDA 虚低 3.7x（23.6x vs 真实 27.3x），并污染规则 18 #6 的判定。
+  |      本底稿全部改用「Operating EBITDA = Operating Income + D&A」。|
+  | **Total Debt**      | Q2FY27 | **38,860**| **33,366**    | **+5,494**| **原文**   |
+  |   └ 原因: FMP 含经营租赁负债 $5,494M。两者均已在底稿列示，比率计算默认用 10-Q 口径。|
+  | **Short-term Inv.** | Q2FY27 | **76,926**| 34,143 + 42,783| —        | **拆分**   |
+  |   └ 原因: FMP 将「Marketable debt securities $34,143M」与「Marketable equity securities $42,783M」合并。
+  |      后者是权益资产、波动大且部分受锁定限制，**不应等同于类现金**。净现金计算仅用债券口径。|
+  **结论: 所有写入产出的 OCF / CapEx / FCF / 回购 / EBITDA / 债务 均以 8-K 或 10-Q 原文为准。**
+
+Step 5 置信度: 本底稿数据除标注 [推算] 外均为 [确认]。
+  **[存疑] 项: 无。** 所有关键数据点均获两处及以上独立来源交叉确认
+  （8-K Highlights / 8-K Condensed Statements / 10-Q Item 1 / 10-Q Notes / 10-Q MD&A）。
+  唯一需要说明的口径选择项已在 Step 4 的「FMP vs 原文」比对表中逐条列明并注明采用来源。

@@ -1,0 +1,418 @@
+================================================================================
+WELLS FARGO & COMPANY (WFC) — Q3 FY2026 8-K Earnings Press Release & Supplement
+Data Source: 8-K EX-99.2 3Q26 Quarterly Supplement (Filed 2026-10-13), Q2 FY2026 10-Q (Filed 2026-07-28), Q1 FY2026 10-Q (Filed 2026-04-29), Q3 FY2025 10-Q (Filed 2025-10-31), and FY2025 10-K (Filed 2026-02-24)
+Currency: USD (In millions, except per share data, ratios, and headcount)
+Fiscal Year End: December 31 (Standard Calendar Quarter, 92 days in Q3-2026 vs 91 days in Q2-2026)
+Confidence Level: [确认] 核心银行指标与 8-K Summary Financial Data 及 Consolidated 报表一致，数学自洽性检验通过；FMP 的 NI/EPS/部分 BS 字段可交叉验证，但 Revenue/Gross Profit/OI/EBITDA/Net Cash 为非银行标准化误映射，不采用
+================================================================================
+
+================================================================================
+1. CONSOLIDATED STATEMENT OF INCOME (GAAP) — 5-QUARTER & 9M COMPARISON
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%    9M-2025    9M-2026    9M YoY%
+INTEREST INCOME & EXPENSE
+  Interest income                          22,419     22,602     22,445     23,284     23,908      +6.6%      +2.7%     64,712     69,637      +7.6%
+  Interest expense                         10,469     10,271     10,349     10,967     11,391      +8.8%      +3.9%     29,559     32,707     +10.7%
+  Net interest income (NII)                11,950     12,331     12,096     12,317     12,517      +4.7%      +1.6%     35,153     36,930      +5.1%
+
+NONINTEREST INCOME
+  Deposit-related fees                      1,290      1,291      1,319      1,357      1,415      +9.7%      +4.3%      3,808      4,091      +7.4%
+  Lending-related fees                        384        393        393        405        420      +9.4%      +3.7%      1,121      1,218      +8.7%
+  Investment advisory & other asset fees    2,660      2,803      2,824      2,821      3,046     +14.5%      +8.0%      7,695      8,691     +12.9%
+  Commissions and brokerage services fees     651        657        667        687        670      +2.9%      -2.5%      1,899      2,024      +6.6%
+  Investment banking fees                     840        716        796        939        894      +6.4%      -4.8%      2,311      2,629     +13.8%
+  Card fees                                 1,223      1,149      1,138      1,222      1,274      +4.2%      +4.3%      3,440      3,634      +5.6%
+  Mortgage banking                            268        322        201        256        164     -38.8%     -35.9%        830        621     -25.2%
+  Net gains from trading activities         1,408        979      1,351      1,393      1,109     -21.2%     -20.4%      4,168      3,853      -7.6%
+  Net gains (losses) from debt securities       —          3          —          1        (29)       N/M        N/M       (147)       (28)     -81.0%
+  Net gains (losses) from equity securities   149        319        172        847          4     -97.3%     -99.5%        (75)     1,023        N/M
+  Other                                       613        329        489        377        386     -37.0%      +2.4%      2,204      1,252     -43.2%
+  Total noninterest income                  9,486      8,961      9,350     10,305      9,353      -1.4%      -9.2%     27,254     29,008      +6.4%
+
+TOTAL REVENUE (NII + Noninterest Income)   21,436     21,292     21,446     22,622     21,870      +2.0%      -3.3%     62,407     65,938      +5.7%
+
+NONINTEREST EXPENSE
+  Personnel                                 9,021      9,077      9,593      8,851      8,745      -3.1%      -1.2%     27,204     27,189      -0.1%
+  Technology, telecom and equipment         1,319      1,374      1,397      1,457      1,492     +13.1%      +2.4%      3,829      4,346     +13.5%
+  Occupancy                                   784        840        778        803        804      +2.6%      +0.1%      2,311      2,385      +3.2%
+  Professional and outside services         1,177      1,236      1,066      1,109      1,168      -0.8%      +5.3%      3,304      3,343      +1.2%
+  Advertising and promotion                   295        352        369        361        337     +14.2%      -6.6%        742      1,067     +43.8%
+  Other                                     1,250        847      1,127      1,080      1,197      -4.2%     +10.8%      3,726      3,404      -8.6%
+  Total noninterest expense                13,846     13,726     14,330     13,661     13,743      -0.7%      +0.6%     41,116     41,734      +1.5%
+
+PRE-TAX PRE-PROVISION PROFIT (PTPP / PPNR)  7,590      7,566      7,116      8,961      8,127      +7.1%      -9.3%     21,291     24,204     +13.7%
+  Provision for credit losses (PCL) (1)       681      1,040      1,135        914      1,029     +51.1%     +12.6%      2,618      3,078     +17.6%
+
+INCOME BEFORE INCOME TAX EXPENSE            6,909      6,526      5,981      8,047      7,098      +2.7%     -11.8%     18,673     21,126     +13.1%
+  Income tax expense                        1,300      1,103        691      1,402      1,161     -10.7%     -17.2%      2,738      3,254     +18.8%
+  Effective Tax Rate (ETR)                  18.8%      16.9%      11.6%      17.4%      16.4%    -246bp     -107bp       14.7%      15.4%     +74bp
+
+NET INCOME BEFORE NCI                       5,609      5,423      5,290      6,645      5,937      +5.8%     -10.7%     15,935     17,872     +12.2%
+  Less: Net income (loss) from NCI             20         62         37        238        (14)       N/M        N/M        (42)       261        N/M
+WELLS FARGO NET INCOME (GAAP)               5,589      5,361      5,253      6,407      5,951      +6.5%      -7.1%     15,977     17,611     +10.2%
+  Less: Preferred stock dividends & other     248        247        253        247        248       0.0%      +0.4%        806        748      -7.2%
+NET INCOME APPLICABLE TO COMMON STOCK       5,341      5,114      5,000      6,160      5,703      +6.8%      -7.4%     15,171     16,863     +11.2%
+
+PER COMMON SHARE & SHARE COUNT DATA
+  Basic EPS                                 $1.68      $1.64      $1.62      $2.02      $1.89     +12.5%      -6.4%      $4.69      $5.54     +18.1%
+  Diluted EPS                               $1.66      $1.62      $1.60      $2.00      $1.87     +12.7%      -6.5%      $4.64      $5.47     +17.9%
+  Dividends declared per common share       $0.45      $0.45      $0.45      $0.45      $0.50     +11.1%     +11.1%      $1.25      $1.40     +12.0%
+  Efficiency ratio                            65%        64%        67%        60%        63%    -200bp     +300bp         66%        63%    -300bp
+  Period-end common shares outstanding (M) 3,148.9    3,092.6    3,064.3    3,028.5    3,001.6      -4.7%      -0.9%    3,148.9    3,001.6      -4.7%
+  Average common shares outstanding (M)    3,182.2    3,113.8    3,080.0    3,044.0    3,015.8      -5.2%      -0.9%    3,231.4    3,046.4      -5.7%
+  Diluted average common shares (M)        3,223.5    3,159.0    3,117.7    3,074.6    3,051.5      -5.3%      -0.8%    3,270.3    3,081.0      -5.8%
+
+(1) Includes provision for credit losses for loans ($1,033M in Q3-26, $911M in Q2-26, $1,139M in Q1-26, $1,071M in Q4-25, $687M in Q3-25),
+    debt securities, and other financial assets.
+
+================================================================================
+2. NON-GAAP RECONCILIATIONS (TCE, TBVPS, ROTCE, NII EXCLUDING MARKETS)
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+A. TANGIBLE BOOK VALUE PER COMMON SHARE (Period-End)
+  Total equity (GAAP)                     183,012    183,038    180,313    182,323    177,877      -2.8%      -2.4%
+    Less: Preferred stock                 (16,608)   (16,608)   (15,348)   (15,348)   (17,098)     +3.0%     +11.4%
+    Add: APIC on preferred stock              141        141        139        139        142      +0.7%      +2.2%
+    Less: Noncontrolling interests         (1,858)    (1,920)    (1,916)    (2,133)    (2,117)    +13.9%      -0.8%
+  Total common stockholders' equity (A)   164,687    164,651    163,188    164,981    158,804      -3.6%      -3.7%
+    Less: Goodwill                        (25,069)   (24,967)   (24,965)   (24,963)   (24,963)     -0.4%       0.0%
+    Less: Certain identifiable intangibles   (863)      (823)      (765)      (732)      (701)    -18.8%      -4.2%
+    Less: Goodwill/intangibles on VC inv.    (698)      (705)      (705)      (648)      (759)     +8.7%     +17.1%
+    Add: Applicable deferred taxes          1,062      1,063      1,064      1,065      1,066      +0.4%      +0.1%
+  Tangible common equity (TCE) (Non-GAAP) 139,119    139,219    137,817    139,703    133,447      -4.1%      -4.5%
+  Common shares outstanding (M) (C)       3,148.9    3,092.6    3,064.3    3,028.5    3,001.6      -4.7%      -0.9%
+  Book value per common share (BVPS)       $52.30     $53.24     $53.25     $54.48     $52.91      +1.2%      -2.9%
+  Tangible book value per share (TBVPS)    $44.18     $45.02     $44.98     $46.13     $44.46      +0.6%      -3.6%
+
+B. RETURN ON AVERAGE TANGIBLE COMMON EQUITY (ROTCE)
+  Net income applicable to common (A)       5,341      5,114      5,000      6,160      5,703      +6.8%      -7.4%
+  Average total equity (GAAP)             183,428    183,844    183,693    181,910    182,469      -0.5%      +0.3%
+    Less: Average preferred stock         (16,608)   (16,608)   (16,333)   (15,348)   (16,165)     -2.7%      +5.3%
+    Add: Average APIC on preferred stock      141        141        140        139        141       0.0%      +1.4%
+    Less: Average NCI                      (1,850)    (1,879)    (1,915)    (1,972)    (2,128)    +15.0%      +7.9%
+  Average common stockholders' equity (B) 165,111    165,498    165,585    164,729    164,317      -0.5%      -0.3%
+    Less: Average goodwill                (25,070)   (25,055)   (24,967)   (24,966)   (24,965)     -0.4%       0.0%
+    Less: Average identifiable intangibles   (889)      (847)      (788)      (748)      (716)    -19.5%      -4.3%
+    Less: Average VC goodwill/intangibles    (674)      (698)      (705)      (704)      (649)     -3.7%      -7.8%
+    Add: Average applicable deferred tax    1,061      1,063      1,063      1,065      1,065      +0.4%       0.0%
+  Average TCE (Non-GAAP) (C)              139,539    139,961    140,188    139,376    139,052      -0.3%      -0.2%
+  Return on Average Common Equity (ROE)     12.8%      12.3%      12.2%      15.0%      13.8%    +100bp     -120bp
+  Return on Average TCE (ROTCE)             15.2%      14.5%      14.5%      17.7%      16.3%    +110bp     -140bp
+
+C. NET INTEREST INCOME EXCLUDING MARKETS (Non-GAAP)
+  Total Net Interest Income (GAAP)         11,950     12,331     12,096     12,317     12,517      +4.7%      +1.6%
+  Less: Markets Net Interest Income           144        358        481        501        428    +197.2%     -14.6%
+  NII Excluding Markets (Non-GAAP)         11,806     11,973     11,615     11,816     12,089      +2.4%      +2.3%
+
+================================================================================
+3. REPORTABLE OPERATING SEGMENT RESULTS — 5-QUARTER COMPARISON
+================================================================================
+(Note: In Q1-2026, WFC updated segment allocations. Q3-2025, Q4-2025, Q1-2026, Q2-2026, Q3-2026 below are all on the revised Q3-2026 Supplement basis)
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%    9M-2025    9M-2026    9M YoY%
+A. CONSUMER BANKING AND LENDING (CB&L)
+  Net interest income                       7,628      7,661      7,551      7,742      8,016      +5.1%      +3.5%     21,972     23,309      +6.1%
+  Noninterest income                        2,544      2,449      2,447      2,546      2,640      +3.8%      +3.7%      7,271      7,633      +5.0%
+  Total revenue                            10,172     10,110      9,998     10,288     10,656      +4.8%      +3.6%     29,243     30,942      +5.8%
+    — Consumer, Small & Business Banking    7,089      7,130      7,019      7,308      7,579      +6.9%      +3.7%     20,288     21,906      +8.0%
+    — Credit Card                           1,663      1,600      1,595      1,614      1,710      +2.8%      +5.9%      4,775      4,919      +3.0%
+    — Home Lending                            870        807        787        762        743     -14.6%      -2.5%      2,557      2,292     -10.4%
+    — Auto                                    256        282        295        320        341     +33.2%      +6.6%        734        956     +30.2%
+    — Personal Lending                        294        291        302        284        283      -3.7%      -0.4%        889        869      -2.2%
+  Provision for credit losses                 767        911        818        945        791      +3.1%     -16.3%      2,451      2,554      +4.2%
+  Noninterest expense                       6,376      6,238      6,589      6,286      6,188      -2.9%      -1.6%     18,897     19,063      +0.9%
+  Segment Net Income                        2,270      2,219      1,941      2,290      2,755     +21.4%     +20.3%      5,925      6,986     +17.9%
+  Return on allocated capital               19.2%      18.8%      23.1%      27.1%      32.4%  +1,320bp     +530bp       16.8%      27.6%  +1,080bp
+  Efficiency ratio                            63%        62%        66%        61%        58%    -500bp     -300bp         65%        62%    -300bp
+
+B. COMMERCIAL BANKING (CB)
+  Net interest income                       1,949      1,993      1,988      2,047      2,134      +9.5%      +4.3%      5,909      6,169      +4.4%
+  Noninterest income                        1,092      1,086      1,132      1,071      1,102      +0.9%      +2.9%      2,990      3,305     +10.5%
+  Total revenue                             3,041      3,079      3,120      3,118      3,236      +6.4%      +3.8%      8,899      9,474      +6.5%
+    — Lending and leasing                   1,251      1,254      1,250      1,278      1,316      +5.2%      +3.0%      3,780      3,844      +1.7%
+    — Treasury management and payments      1,206      1,284      1,304      1,307      1,352     +12.1%      +3.4%      3,716      3,963      +6.6%
+    — Other                                   584        541        566        533        568      -2.7%      +6.6%      1,403      1,667     +18.8%
+  Provision for credit losses                  39        105        150        131        240    +515.4%     +83.2%        183        521    +184.7%
+  Noninterest expense                       1,445      1,443      1,608      1,412      1,400      -3.1%      -0.8%      4,634      4,420      -4.6%
+  Segment Net Income                        1,162      1,142      1,017      1,176      1,195      +2.8%      +1.6%      3,042      3,388     +11.4%
+  Return on allocated capital               16.8%      16.5%      15.0%      17.2%      17.3%     +50bp      +10bp       14.7%      16.5%    +180bp
+  Efficiency ratio                            48%        47%        52%        45%        43%    -500bp     -200bp         52%        47%    -500bp
+
+C. CORPORATE AND INVESTMENT BANKING (CIB)
+  Net interest income                       1,870      2,082      2,184      2,273      2,216     +18.5%      -2.5%      5,475      6,673     +21.9%
+  Noninterest income                        3,009      2,534      3,094      3,152      2,792      -7.2%     -11.4%      9,141      9,038      -1.1%
+  Total revenue                             4,879      4,616      5,278      5,425      5,008      +2.6%      -7.7%     14,616     15,711      +7.5%
+    — Banking: Lending                        647        656        700        724        692      +7.0%      -4.4%      1,866      2,116     +13.4%
+    — Banking: Treasury Mgmt & Payments       630        648        655        661        683      +8.4%      +3.3%      1,859      1,999      +7.5%
+    — Banking: Investment Banking             554        457        602        628        611     +10.3%      -2.7%      1,551      1,841     +18.7%
+    — Total Banking                         1,831      1,761      1,957      2,013      1,986      +8.5%      -1.3%      5,276      5,956     +12.9%
+    — Commercial Real Estate (CRE)          1,186      1,236      1,146      1,197      1,171      -1.3%      -2.2%      3,847      3,514      -8.7%
+    — Markets: FICC                         1,355      1,164      1,583      1,536      1,262      -6.9%     -17.8%      4,128      4,381      +6.1%
+    — Markets: Equities                       450        453        543        635        543     +20.7%     -14.5%      1,285      1,721     +33.9%
+    — Markets: CVA/DVA/FVA and Other           48        (15)        47         35         30     -37.5%     -14.3%         46        112    +143.5%
+    — Total Markets                         1,853      1,602      2,173      2,206      1,835      -1.0%     -16.8%      5,459      6,214     +13.8%
+    — Other                                     9         17          2          9         16     +77.8%     +77.8%         34         27     -20.6%
+  Provision for credit losses                (107)        78        175       (181)       (18)    -83.2%     -90.1%         (4)       (24)   +500.0%
+  Noninterest expense                       2,362      2,347      2,692      2,497      2,454      +3.9%      -1.7%      7,089      7,643      +7.8%
+  Segment Net Income                        1,966      1,639      1,809      2,329      1,924      -2.1%     -17.4%      5,644      6,062      +7.4%
+  Return on allocated capital               16.8%      13.8%      14.9%      19.2%      15.5%    -130bp     -370bp       16.2%      16.5%     +30bp
+  Efficiency ratio                            48%        51%        51%        46%        49%    +100bp     +300bp         49%        49%       0bp
+
+D. WEALTH AND INVESTMENT MANAGEMENT (WIM)
+  Net interest income                         851        868        905        919        950     +11.6%      +3.4%      2,366      2,774     +17.2%
+  Noninterest income                        2,823      2,953      2,970      2,973      3,154     +11.7%      +6.1%      8,150      9,097     +11.6%
+  Total revenue                             3,674      3,821      3,875      3,892      4,104     +11.7%      +5.4%     10,516     11,871     +12.9%
+  Provision for credit losses                 (14)        (9)       (10)        17         16        N/M      -5.9%          9         23    +155.6%
+  Noninterest expense                       3,013      3,074      3,262      3,160      3,286      +9.1%      +4.0%      8,824      9,708     +10.0%
+  Segment Net Income                          506        565        468        537        603     +19.2%     +12.3%      1,275      1,608     +26.1%
+  Return on allocated capital               29.9%      33.6%      28.4%      32.4%      36.0%    +610bp     +360bp       25.3%      32.3%    +700bp
+  Efficiency ratio                            82%        80%        84%        81%        80%    -200bp     -100bp         84%        82%    -200bp
+  Total WIM client assets ($B, period-end)  2,211      2,244      2,222      2,409      2,450     +10.8%      +1.7%      2,211      2,450     +10.8%
+
+E. CORPORATE & RECONCILING ITEMS
+  Corporate Net Interest Income              (273)      (199)      (460)      (589)      (725)   +165.6%     +23.1%       (340)    (1,774)   +421.8%
+  Corporate Noninterest Income                449        388        228      1,002        115     -74.4%     -88.5%        898      1,345     +49.8%
+  Corporate Total Revenue                     176        189       (232)       413       (610)       N/M        N/M        558       (429)       N/M
+  Corporate Noninterest Expense               650        624        179        306        415     -36.2%     +35.6%      1,672        900     -46.2%
+  Corporate Net Income (Loss)                (315)      (204)        18         75       (526)    +67.0%        N/M         91       (433)       N/M
+  Reconciling Items (Tax-equiv. elim.)       (506)      (523)      (593)      (514)      (524)     +3.6%      +1.9%     (1,425)    (1,631)    +14.5%
+
+================================================================================
+4. CONSOLIDATED BALANCE SHEET (PERIOD-END) — 5-QUARTER COMPARISON
+================================================================================
+                                        30-Sep-25  31-Dec-25  31-Mar-26  30-Jun-26  30-Sep-26       YoY%       QoQ%
+ASSETS
+  Cash and due from banks                  34,801     39,182     33,543     42,161     40,556     +16.5%      -3.8%
+  Interest-earning deposits with banks    139,524    135,028    141,241    161,214    140,503      +0.7%     -12.8%
+  Fed funds sold & reverse repos          154,576    193,929    215,599    205,345    193,106     +24.9%      -6.0%
+  Trading assets                          225,624    227,935    221,711    243,168    227,000      +0.6%      -6.6%
+  Available-for-sale (AFS) debt sec.      206,682    213,573    222,873    250,326    255,772     +23.8%      +2.2%
+  Held-to-maturity (HTM) debt sec.        214,232    208,023    204,080    198,573    192,584     -10.1%      -3.0%
+  Total Loans (HFI)                       943,102    986,167  1,016,787  1,031,115  1,048,113     +11.1%      +1.6%
+  Allowance for loan losses (ALL)         (13,744)   (13,797)   (13,864)   (13,905)   (13,819)     +0.5%      -0.6%
+  Net loans                               929,358    972,370  1,002,923  1,017,210  1,034,294     +11.3%      +1.7%
+  Premises and equipment, net              11,040     11,395     11,499     11,631     11,685      +5.8%      +0.5%
+  Goodwill                                 25,069     24,967     24,965     24,963     24,963      -0.4%       0.0%
+  Equity securities                        39,267     40,932     41,126     42,378     42,245      +7.6%      -0.3%
+  Other assets                             82,753     81,297     86,192     85,232     90,583      +9.5%      +6.3%
+  TOTAL ASSETS                          2,062,926  2,148,631  2,205,752  2,282,201  2,253,291      +9.2%      -1.3%
+
+LIABILITIES
+  Noninterest-bearing deposits            366,814    365,368    365,712    370,116    365,666      -0.3%      -1.2%
+  Interest-bearing deposits             1,000,547  1,060,839  1,089,227  1,131,289  1,136,986     +13.6%      +0.5%
+  Total deposits                        1,367,361  1,426,207  1,454,939  1,501,405  1,502,652      +9.9%      +0.1%
+  Fed funds purchased & repurchase agr.   202,274    232,687    234,371    251,804    220,519      +9.0%     -12.4%
+  Short-term borrowings                    16,449     18,323     32,282     25,168     38,192    +132.2%     +51.7%
+  Trading liabilities                      45,258     45,468     53,647     56,631     56,133     +24.0%      -0.9%
+  Accrued expenses & other liabilities     70,799     68,196     66,259     82,731     75,067      +6.0%      -9.3%
+  Long-term debt                          177,773    174,712    183,941    182,139    182,851      +2.9%      +0.4%
+  TOTAL LIABILITIES                     1,879,914  1,965,593  2,025,439  2,099,878  2,075,414     +10.4%      -1.2%
+
+EQUITY
+  Preferred stock                          16,608     16,608     15,348     15,348     17,098      +3.0%     +11.4%
+  Common stock ($1-2/3 par, 5,481.8M sh)    9,136      9,136      9,136      9,136      9,136       0.0%       0.0%
+  Additional paid-in capital (APIC)        61,016     61,288     60,852     61,192     61,515      +0.8%      +0.5%
+  Retained earnings                       225,189    228,873    232,459    237,230    241,397      +7.2%      +1.8%
+  Accumulated other comp. loss (AOCI)      (7,647)    (6,673)    (7,922)    (8,277)   (16,512)   +115.9%     +99.5%
+  Treasury stock                         (123,148)  (128,115)  (131,477)  (134,439)  (136,874)    +11.1%      +1.8%
+  Total Wells Fargo stockholders' equity  181,154    181,117    178,396    180,190    175,760      -3.0%      -2.5%
+  Noncontrolling interests (NCI)            1,858      1,921      1,917      2,133      2,117     +13.9%      -0.8%
+  TOTAL EQUITY                            183,012    183,038    180,313    182,323    177,877      -2.8%      -2.4%
+  TOTAL LIABILITIES AND EQUITY          2,062,926  2,148,631  2,205,752  2,282,201  2,253,291      +9.2%      -1.3%
+
+================================================================================
+5. AVERAGE BALANCE SHEET, INTEREST RATES & NIM (TAXABLE-EQUIVALENT BASIS)
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+AVERAGE BALANCES ($M)
+  Interest-earning deposits with banks    158,704    144,428    152,119    161,991    160,498      +1.1%      -0.9%
+  Fed funds sold & reverse repos          120,900    159,759    192,250    191,176    190,609     +57.7%      -0.3%
+  Trading assets                          172,409    183,706    192,209    193,690    189,364      +9.8%      -2.2%
+  Available-for-sale debt securities      200,309    212,487    217,181    235,644    257,991     +28.8%      +9.5%
+  Held-to-maturity debt securities        221,447    213,545    209,089    204,500    197,779     -10.7%      -3.3%
+  Loans                                   928,677    955,849    996,025  1,026,479  1,033,390     +11.3%      +0.7%
+  Equity securities                        12,450     11,712     13,123     13,014     13,840     +11.2%      +6.3%
+  Other interest-earning assets            17,614     17,809     15,321     18,119     16,556      -6.0%      -8.6%
+  Total interest-earning assets         1,832,510  1,899,295  1,987,317  2,044,613  2,060,027     +12.4%      +0.8%
+  Total noninterest-earning assets        177,690    180,482    180,907    183,310    183,497      +3.3%      +0.1%
+  Total average assets                  2,010,200  2,079,777  2,168,224  2,227,923  2,243,524     +11.6%      +0.7%
+
+  Interest-bearing deposits               984,197  1,020,494  1,064,033  1,111,204  1,131,748     +15.0%      +1.8%
+  Fed funds purchased & repos             182,636    215,871    242,429    242,917    233,288     +27.7%      -4.0%
+  Short-term borrowings                    17,936     10,869     29,397     33,104     37,444    +108.8%     +13.1%
+  Trading liabilities                      33,086     35,702     35,831     38,368     43,109     +30.3%     +12.4%
+  Long-term debt                          175,944    177,130    181,875    182,830    179,806      +2.2%      -1.7%
+  Other interest-bearing liabilities       20,382     19,619     20,498     21,787     22,226      +9.0%      +2.0%
+  Total interest-bearing liabilities    1,414,181  1,479,685  1,574,063  1,630,210  1,647,621     +16.5%      +1.1%
+  Noninterest-bearing deposits            355,742    357,224    351,001    354,396    351,180      -1.3%      -0.9%
+  Total average deposits                1,339,939  1,377,718  1,415,034  1,465,600  1,482,928     +10.7%      +1.2%
+
+AVERAGE INTEREST RATES / YIELDS (%)
+  Interest-earning deposits with banks      4.01%      3.65%      3.38%      3.35%      3.46%     -55bp      +11bp
+  Fed funds sold & reverse repos            4.22%      3.95%      3.67%      3.64%      3.66%     -56bp       +2bp
+  Trading assets                            3.97%      4.11%      3.89%      3.94%      3.97%       0bp       +3bp
+  Available-for-sale debt securities        4.66%      4.60%      4.44%      4.43%      4.45%     -21bp       +2bp
+  Held-to-maturity debt securities          2.32%      2.27%      2.27%      2.24%      2.22%     -10bp       -2bp
+  Total Loans yield                         5.97%      5.78%      5.62%      5.60%      5.65%     -32bp       +5bp
+  Total interest-earning assets yield       4.88%      4.75%      4.58%      4.58%      4.63%     -25bp       +5bp
+  Interest-bearing deposits rate            2.09%      1.94%      1.90%      1.99%      2.05%      -4bp       +6bp
+  Average total deposit cost (incl. NIB)    1.54%      1.44%      1.43%      1.51%      1.56%      +2bp       +5bp
+  Long-term debt rate                       5.89%      5.61%      5.25%      5.22%      5.40%     -49bp      +18bp
+  Total interest-bearing liabilities rate   2.94%      2.76%      2.66%      2.70%      2.75%     -19bp       +5bp
+  Interest rate spread (TE basis)           1.94%      1.99%      1.92%      1.88%      1.88%      -6bp        0bp
+  Net Interest Margin (NIM, TE basis)       2.61%      2.60%      2.47%      2.43%      2.43%     -18bp        0bp
+
+================================================================================
+6. RULE 15 SPECIALIZED BANKING TABLES: LOANS, CREDIT QUALITY, ACL, NPA & EXPOSURES
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+A. PERIOD-END LOANS BY PRODUCT ($M)
+  Commercial and industrial (C&I)         417,904    452,068    481,915    487,630    499,337     +19.5%      +2.4%
+  Commercial real estate (CRE)            130,250    132,284    132,213    132,986    132,020      +1.4%      -0.7%
+  Lease financing                          15,311     15,543     15,512     15,683     15,788      +3.1%      +0.7%
+  Total commercial loans                  563,465    599,895    629,640    636,299    647,145     +14.9%      +1.7%
+  Residential mortgage                    243,910    242,190    240,839    240,774    240,437      -1.4%      -0.1%
+  Credit card                              56,996     59,540     57,277     58,394     59,488      +4.4%      +1.9%
+  Auto                                     46,041     50,487     53,794     56,924     60,177     +30.7%      +5.7%
+  Other consumer (incl. WIM SBL)           32,690     34,055     35,237     38,724     40,866     +25.0%      +5.5%
+  Total consumer loans                    379,637    386,272    387,147    394,816    400,968      +5.6%      +1.6%
+  TOTAL PERIOD-END LOANS                  943,102    986,167  1,016,787  1,031,115  1,048,113     +11.1%      +1.6%
+
+B. AVERAGE LOANS BY PRODUCT ($M)
+  Commercial and industrial (C&I)         405,753    427,616    463,064    487,527    488,336     +20.4%      +0.2%
+  Commercial real estate (CRE)            131,623    130,507    132,134    133,701    132,696      +0.8%      -0.8%
+  Lease financing                          14,986     15,243     15,462     15,408     15,693      +4.7%      +1.8%
+  Total commercial loans                  552,362    573,366    610,660    636,636    636,725     +15.3%      +0.0%
+  Residential mortgage                    244,562    242,848    241,078    240,656    240,369      -1.7%      -0.1%
+  Credit card                              56,420     58,245     58,215     57,580     58,911      +4.4%      +2.3%
+  Auto                                     44,292     48,231     52,099     55,226     58,348     +31.7%      +5.7%
+  Other consumer                           31,041     33,159     33,973     36,381     39,037     +25.8%      +7.3%
+  Total consumer loans                    376,315    382,483    385,365    389,843    396,665      +5.4%      +1.7%
+  TOTAL AVERAGE LOANS                     928,677    955,849    996,025  1,026,479  1,033,390     +11.3%      +0.7%
+
+C. NET LOAN CHARGE-OFFS (NCO) & ANNUALIZED NCO RATES
+  Commercial and industrial ($M / %)   131 (0.13%) 157 (0.15%) 331 (0.29%) 131 (0.11%) 162 (0.13%) +23.7%     +23.7%
+  Commercial real estate ($M / %)      107 (0.32%) 158 (0.48%)  19 (0.06%)  16 (0.05%) 107 (0.32%)   0.0%    +568.8%
+  Lease financing ($M / %)              12 (0.32%)  10 (0.26%)  10 (0.26%)   9 (0.23%)  12 (0.30%)   0.0%     +33.3%
+  Total commercial NCO ($M / %)        250 (0.18%) 325 (0.22%) 360 (0.24%) 156 (0.10%) 281 (0.18%) +12.4%     +80.1%
+  Residential mortgage ($M / %)        (22)(-0.04%)(13)(-0.02%)(14)(-0.02%)(14)(-0.02%)(15)(-0.02%) -31.8%      +7.1%
+  Credit card ($M / %)                 571 (4.02%) 583 (3.97%) 605 (4.21%) 600 (4.18%) 554 (3.73%)  -3.0%      -7.7%
+  Auto ($M / %)                         50 (0.45%)  60 (0.49%)  63 (0.49%)  54 (0.39%)  84 (0.57%) +68.0%     +55.6%
+  Other consumer ($M / %)               93 (1.19%)  91 (1.09%)  86 (1.03%)  80 (0.88%)  79 (0.80%) -15.1%      -1.3%
+  Total consumer NCO ($M / %)          692 (0.73%) 721 (0.75%) 740 (0.78%) 720 (0.74%) 702 (0.70%)  +1.4%      -2.5%
+  TOTAL NET LOAN CHARGE-OFFS ($M)             942      1,046      1,100        876        983      +4.4%     +12.2%
+  TOTAL NCO RATE (% of Avg Loans, Ann.)     0.40%      0.43%      0.45%      0.34%      0.38%      -2bp       +4bp
+
+D. ALLOWANCE FOR CREDIT LOSSES (ACL) FOR LOANS & RESERVE BUILD / RELEASE (Rule 15.1b)
+  Beginning ACL for loans ($M)             14,568     14,311     14,337     14,374     14,407      -1.1%      +0.2%
+  Provision for credit losses for loans       687      1,071      1,139        911      1,033     +50.4%     +13.4%
+  Total net loan charge-offs (NCO)           (942)    (1,046)    (1,100)      (876)      (983)     +4.4%     +12.2%
+  Other                                        (2)         1         (2)        (2)         1        N/M        N/M
+  Ending ACL for loans ($M)                14,311     14,337     14,374     14,407     14,458      +1.0%      +0.4%
+    — Allowance for loan losses (ALL)      13,744     13,797     13,864     13,905     13,819      +0.5%      -0.6%
+    — Allowance for unfunded commitments      567        540        510        502        639     +12.7%     +27.3%
+  Reserve Build / (Release) = PCL(IS)-NCO    (261)        (6)        35         38         46        N/M     +21.1%
+  Reserve Build / (Release) = PCL(Loans)-NCO (255)        25         39         35         50        N/M     +42.9%
+  ACL for loans / Total Loans (%)           1.52%      1.45%      1.41%      1.40%      1.38%     -14bp       -2bp
+  ALL / Total Loans (%)                     1.46%      1.40%      1.36%      1.35%      1.32%     -14bp       -3bp
+  ACL for loans / Nonaccrual Loans (%)       188%       175%       170%       188%       205%  +1,700bp   +1,700bp
+  ALL / Nonaccrual Loans (%)                 181%       168%       164%       182%       196%  +1,500bp   +1,400bp
+  ALL / Annualized NCO (Years)              3.68x      3.32x      3.11x      3.96x      3.54x    -0.14x     -0.42x
+  ACL / Annualized NCO (Years, exact)       3.80x      3.43x      3.27x      4.11x      3.68x    -0.12x     -0.43x
+
+E. ALLOCATION OF ACL FOR LOANS BY PRODUCT ($M and % of Loan Class)
+  Commercial and industrial ($M / %) 4,376 (1.05%) 4,510 (1.00%) 4,840 (1.00%) 4,834 (0.99%) 5,081 (1.02%) +16.1%     +5.1%
+  Commercial real estate ($M / %)    2,965 (2.28%) 2,737 (2.07%) 2,478 (1.87%) 2,349 (1.77%) 2,128 (1.61%) -28.2%     -9.4%
+  Lease financing ($M / %)             211 (1.38%)   210 (1.35%)   211 (1.36%)   212 (1.35%)   219 (1.39%)  +3.8%     +3.3%
+  Total commercial ACL ($M / %)      7,552 (1.34%) 7,457 (1.24%) 7,529 (1.20%) 7,395 (1.16%) 7,428 (1.15%)  -1.6%     +0.4%
+  Residential mortgage ($M / %)        569 (0.23%)   555 (0.23%)   525 (0.22%)   543 (0.23%)   527 (0.22%)  -7.4%     -2.9%
+  Credit card ($M / %)               4,907 (8.61%) 4,956 (8.32%) 4,902 (8.56%) 4,974 (8.52%) 4,962 (8.34%)  +1.1%     -0.2%
+  Auto ($M / %)                        717 (1.56%)   817 (1.62%)   878 (1.63%)   948 (1.67%) 1,033 (1.72%) +44.1%     +9.0%
+  Other consumer ($M / %)              566 (1.73%)   552 (1.62%)   540 (1.53%)   547 (1.41%)   508 (1.24%) -10.2%     -7.1%
+  Total consumer ACL ($M / %)        6,759 (1.78%) 6,880 (1.78%) 6,845 (1.77%) 7,012 (1.78%) 7,030 (1.75%)  +4.0%     +0.3%
+  TOTAL ACL FOR LOANS ($M / %)      14,311 (1.52%)14,337 (1.45%)14,374 (1.41%)14,407 (1.40%)14,458 (1.38%)  +1.0%     +0.4%
+
+F. NONPERFORMING ASSETS (NONACCRUAL LOANS & FORECLOSED ASSETS) ($M and % of Loans)
+  Commercial and industrial ($M / %) 1,050 (0.25%) 1,312 (0.29%) 1,646 (0.34%) 1,248 (0.26%) 1,372 (0.27%) +30.7%     +9.9%
+  Commercial real estate ($M / %)    3,334 (2.56%) 3,879 (2.93%) 3,779 (2.86%) 3,402 (2.56%) 2,716 (2.06%) -18.5%    -20.2%
+  Lease financing ($M / %)              75 (0.49%)    75 (0.48%)    88 (0.57%)    85 (0.54%)    81 (0.51%)  +8.0%     -4.7%
+  Total commercial nonaccrual        4,459 (0.79%) 5,266 (0.88%) 5,513 (0.88%) 4,735 (0.74%) 4,169 (0.64%)  -6.5%    -12.0%
+  Residential mortgage               3,057 (1.25%) 2,838 (1.17%) 2,860 (1.19%) 2,811 (1.17%) 2,787 (1.16%)  -8.8%     -0.9%
+  Auto                                  71 (0.15%)    70 (0.14%)    70 (0.13%)    72 (0.13%)    78 (0.13%)  +9.9%     +8.3%
+  Other consumer                        27 (0.08%)    27 (0.08%)    26 (0.07%)    25 (0.06%)    26 (0.06%)  -3.7%     +4.0%
+  Total consumer nonaccrual          3,155 (0.83%) 2,935 (0.76%) 2,956 (0.76%) 2,908 (0.74%) 2,891 (0.72%)  -8.4%     -0.6%
+  Total nonaccrual loans (NPL)       7,614 (0.81%) 8,201 (0.83%) 8,469 (0.83%) 7,643 (0.74%) 7,060 (0.67%)  -7.3%     -7.6%
+  Foreclosed assets                    218           302           299           301           299         +37.2%     -0.7%
+  TOTAL NONPERFORMING ASSETS (NPA)   7,832 (0.83%) 8,503 (0.86%) 8,768 (0.86%) 7,944 (0.77%) 7,359 (0.70%)  -6.0%     -7.4%
+
+G. CONSUMER DELINQUENCY RATES (Period-End)
+  Credit card 30+ days delinquency rate     2.68%      2.78%      2.77%      2.58%      2.69%      +1bp      +11bp
+  Credit card 90+ days delinquency rate     1.34%      1.42%      1.45%      1.34%      1.34%       0bp        0bp
+  Auto loans 30+ days delinquency rate      1.54%      1.52%      1.26%      1.31%      1.39%     -15bp       +8bp
+  Home lending 30+ days delinquency rate    0.32%      0.31%      0.30%      0.32%      0.33%      +1bp       +1bp
+
+H. NBFI ("FINANCIALS EXCEPT BANKS") & CRE PROPERTY TYPE EXPOSURES (Q3-2026 Supplement Table 23)
+  (Note: Prior period balances revised in Q3-2026 for trade receivables SPE and securities-based loan reclassifications)
+                                              Sep 30, 2025                  Jun 30, 2026                  Sep 30, 2026
+                                      Nonaccrual   Loans Out.  Commitments  Nonaccrual   Loans Out.  Commitments  Nonaccrual   Loans Out.  Commitments
+  NBFI — Financials Except Banks:
+    Asset managers and funds                   1       56,518      109,078           2       73,530      127,199           —       72,844      125,656
+    Commercial finance                        20       46,648       80,827          90       51,768       86,293          81       54,441       86,004
+    Consumer finance                         133       24,280       41,054         117       31,945       47,353         111       33,351       48,753
+    Real estate finance                       11       31,101       34,498          19       40,986       44,598          21       40,248       44,045
+    Total Financials Except Banks            165      158,547      265,457         228      198,229      305,443         213      200,884      304,458
+    Securities-based (CIB Prime & WIM)         —       23,001       23,001           —       28,193       28,193           —       27,998       32,498
+
+  CRE by Property Type:
+    Apartments                               287       37,677       41,732         337       36,456       42,146         385       36,192       42,121
+    Industrial/warehouse                      46       23,854       30,020          22       29,130       36,127          22       29,651       34,193
+    Office                                 2,450       23,670       24,613       2,225       20,002       21,084       1,876       18,643       19,669
+    Hotel/motel                              289       11,882       12,262         608       11,791       12,357         169       11,943       12,375
+    Shopping center                           55        8,092        8,514           2        9,755       10,600           1       10,052       11,055
+    Retail (excl. shopping center)            96       10,714       11,687          45       10,037       10,833         106        9,984       11,017
+    Institutional                             12        5,891        6,151           9        5,648        6,033           8        5,033        5,440
+    Other                                     99        8,470       10,375         154       10,167       11,823         149       10,522       12,748
+    Total Commercial Real Estate           3,334      130,250      145,354       3,402      132,986      151,003       2,716      132,020      148,618
+
+================================================================================
+7. BASEL III CAPITAL, LEVERAGE, LIQUIDITY & CASH FLOW SUMMARY
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+A. BASEL III CAPITAL & LEVERAGE RATIOS (Period-End, $B for CET1/RWAs)
+  CET1 Capital ($B)                        136.6      137.3      135.4      137.7      134.6      -1.5%      -2.3%
+  Standardized RWAs ($B)                 1,242.4    1,294.6    1,316.0    1,342.3    1,339.8      +7.8%      -0.2%
+  Standardized CET1 Ratio (%)              11.0%      10.6%      10.3%      10.3%      10.0%    -100bp      -30bp
+  Standardized Tier 1 Capital Ratio (%)    12.3%      11.9%      11.4%      11.4%      11.3%    -100bp      -10bp
+  Standardized Total Capital Ratio (%)     14.8%      14.3%      13.8%      13.7%      13.6%    -120bp      -10bp
+  Advanced RWAs ($B)                     1,072.2    1,112.5    1,121.0    1,140.2    1,140.8      +6.4%      +0.1%
+  Advanced CET1 Ratio (%)                  12.7%      12.4%      12.1%      12.1%      11.8%     -90bp      -30bp
+  Tier 1 Leverage Ratio (%)                 7.7%       7.5%       7.0%       6.9%       6.8%     -90bp      -10bp
+  Supplementary Leverage Ratio (SLR) (%)    6.4%       6.2%       5.9%       5.8%       5.7%     -70bp      -10bp
+  Total Loss Absorbing Capacity (TLAC)     24.6%      23.2%      23.0%      22.8%      23.0%    -160bp      +20bp
+  Liquidity Coverage Ratio (LCR) (%)        121%       119%       120%       119%       122%    +100bp     +300bp
+  Headcount (#, period-end)              210,821    205,198    200,999    197,466    194,369      -7.8%      -1.6%
+
+B. CASH FLOW & CAPITAL RETURN METRICS ($M, from 10-Q/10-K/8-K/Call)
+  Operating Cash Flow (OCF) (1)             (869)     4,121      9,143      6,775  [待10-Q]        N/A        N/A
+  Depreciation, amort. & accretion (1)     1,839      2,123      1,836      1,877  [待10-Q]        N/A        N/A
+  Common stock repurchased ($M) (2)        6,000      5,000      4,000      3,015     ~2,500     -58.3%     -17.1%
+  Common stock dividends paid ($M) (1)     1,431      1,399      1,387      1,366     ~1,508      +5.4%     +10.4%
+  Preferred stock dividends ($M)             248        247        253        247        248       0.0%      +0.4%
+
+  (1) Q3-25 to Q2-26 OCF and D&A from respective 10-Q/10-K Cash Flow Statements; Q3-26 8-K does not include a Cash Flow Statement (pending Q3 10-Q).
+  (2) Q3-26 common stock repurchased of $2.5B per CFO Mike Santomassimo on Q3-26 Earnings Call (Slide 11) and confirmed by Treasury Stock increase of $2,435M ($134,439M -> $136,874M) and net share count reduction of 26.9M shares.
+
+C. 10-Q SUPPLEMENTAL RISK DISCLOSURES (Q2-2026 10-Q / Q1-2026 10-Q / Q3-2025 10-Q)
+  - NII Sensitivity (Instantaneous Parallel Shift over Next 12 Months, Excl. Markets):
+      * As of Jun 30, 2026: +100 bps = +$1.3B; -100 bps = -$1.9B; -200 bps = -$4.4B (Steeper +100 bps LT = +$0.4B; Flatter +100 bps ST = +$0.9B)
+      * As of Mar 31, 2026: +100 bps = +$1.7B; -100 bps = -$2.3B; -200 bps = -$5.4B
+      * As of Dec 31, 2025: +100 bps = +$1.9B; -100 bps = -$2.3B; -200 bps = -$5.3B
+      * As of Sep 30, 2025: +100 bps = +$1.4B; -100 bps = -$1.8B; -200 bps = -$4.3B
+  - Criticized Commercial Loans (10-Q MD&A Table 12/13):
+      * C&I and Lease Financing Criticized: $15.8B (Sep 30, 2025) -> $15.9B (Dec 31, 2025) -> $16.9B (Mar 31, 2026) -> $16.9B (Jun 30, 2026)
+      * CRE Criticized Total: $15.9B ($14.3B mtg + $1.6B constr, Sep 30, 2025) -> $15.1B ($13.4B mtg + $1.7B constr, Dec 31, 2025) -> $14.6B ($12.9B mtg + $1.7B constr, Mar 31, 2026) -> $13.0B ($11.8B mtg + $1.2B constr, Jun 30, 2026)
+  - CECL Forecasted Key Economic Variables (Weighted Blend of Scenarios in Q2-2026 10-Q Table 21):
+      * As of Jun 30, 2026: U.S. Unemployment Rate = 4.4% (4Q26), 4.8% (2Q27), 5.3% (4Q27); Real GDP = +1.7% (4Q26), -0.8% (2Q27), 0.0% (4Q27); Home Price Index YoY = +1.3% (4Q26), -1.5% (2Q27), -4.6% (4Q27); CRE Asset Prices YoY = +2.7% (4Q26), -1.2% (2Q27), -7.7% (4Q27)
+      * As of Mar 31, 2026: U.S. Unemployment Rate = 4.6% (2Q26), 5.0% (4Q26), 5.6% (2Q27); Real GDP = 0.0% (2Q26), -0.3% (4Q26), +0.8% (2Q27); CRE Asset Prices YoY = -3.8% (2Q26), -7.2% (4Q26), -7.3% (2Q27)
+  - Legal Contingencies (Note 9 "Legal Actions"):
+      * High end of the range of reasonably possible losses in excess of accrual: ~$1.8B (Sep 30, 2025) -> ~$1.6B (Mar 31, 2026) -> ~$1.5B (Jun 30, 2026).
+================================================================================

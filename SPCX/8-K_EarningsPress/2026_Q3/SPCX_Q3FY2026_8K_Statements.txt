@@ -1,0 +1,280 @@
+================================================================================
+SPACE EXPLORATION TECHNOLOGIES CORP. (SPCX) — Q3 FY2026 8-K Earnings Press Release
+Data Source: Q3-2026 8-K EX-99.1 (Filed 2026-10-20), Q2-2026 10-Q/8-K (Filed 2026-08-04), S-1/A (Filed 2026-06-03)
+Currency: USD (In millions, except per share data and operational metrics)
+Fiscal Year End: December 31 (Standard Calendar Quarter)
+Confidence Level: [确认] 核心指标与 8-K Highlights 及 FMP 标准化数据 (SPCX_FMP_Verify_2026Q3.json) 100% 一致（4/4 数学自洽性检验通过）
+Note on Q4-2025 & Single-Quarter CF: Q4-2025 [推算] = S-1/A Audited FY2025 minus Q3-2026 8-K 9M-2025; Q3-2026 单季 CF [推算] = 9M-2026 CF minus 6M-2026 CF (与 FMP 单季 CF 100% 一致)
+================================================================================
+
+================================================================================
+CONDENSED CONSOLIDATED STATEMENT OF OPERATIONS (GAAP)
+================================================================================
+                                          Q3-2025    Q4-2025*   Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%    9M-2025    9M-2026    9M YoY%
+REVENUES
+  Space                                     1,666      1,696        619        962      1,767      +6.1%     +83.7%      3,277      3,348      +2.2%
+    — Launch services                       1,000        N/A        330        648      1,130     +13.0%     +74.4%      2,056      2,108      +2.5%
+    — Launch & development                    666        N/A        289        314        637      -4.4%    +102.9%      1,221      1,240      +1.6%
+  Connectivity                              3,097      3,213      3,257      4,291      5,248     +69.5%     +22.3%      8,159     12,796     +56.8%
+    — Consumer                              1,986        N/A      2,148      2,485      3,121     +57.1%     +25.6%      5,198      7,754     +49.2%
+    — Enterprise & government               1,111        N/A      1,109      1,806      2,127     +91.4%     +17.8%      2,961      5,042     +70.3%
+  Super Intelligence (SI / formerly AI)       813      1,051        818      2,561      7,560    +829.9%    +195.2%      2,278     10,939    +380.2%
+    — Advertising                             454        N/A        343        367        538     +18.5%     +46.6%      1,323      1,248      -5.7%
+    — SI solutions & infrastructure           359        N/A        475      2,194      7,022 +1,856.0%    +220.1%        955      9,691    +914.8%
+  Total revenues                            5,576      4,960      4,694      7,814     14,575    +161.4%     +86.5%     13,714     27,083     +97.5%
+
+COSTS AND EXPENSES
+  Cost of revenue                           2,705      2,502      2,388      3,495      5,478    +102.5%     +56.7%      6,949     11,361     +63.5%
+  Gross profit (derived = Rev - COR)        2,871      2,458      2,306      4,319      9,097    +216.9%    +110.6%      6,765     15,722    +132.4%
+  Research and development                  2,291      2,837      3,514      3,548      4,596    +100.6%     +29.5%      5,806     11,658    +100.8%
+  Selling, general, and administrative        575        970        746        912      1,707    +196.9%     +87.2%      1,674      3,365    +101.0%
+  Restructuring charges (credits)             278         15        (11)         2          3     -98.9%     +50.0%        472         (6)       N/M
+  Impairment                                    —          9          —          —          —        N/A        N/A         29          —    -100.0%
+  Total costs and expenses                  5,849      6,333      6,637      7,957     11,784    +101.5%     +48.1%     14,930     26,378     +76.7%
+
+INCOME (LOSS) FROM OPERATIONS                (273)    (1,373)    (1,943)      (143)     2,791        N/M        N/M     (1,216)       705        N/M
+
+  Interest expense                           (514)      (573)      (664)      (629)      (675)    +31.3%      +7.3%     (1,372)    (1,968)    +43.4%
+    (of which related party — Valor)            —        (66)      (186)      (327)      (351)       N/A      +7.3%          —       (864)       N/A
+  Interest income                             155        122        213        340        873    +463.2%    +156.8%        370      1,426    +285.4%
+  Other income (expense), net                 140       (519)    (1,876)       (86)     1,025    +632.1%        N/M        342       (937)       N/M
+    (of which related party)                    —          —          —          —        561        N/A        N/A          —        561        N/A
+
+INCOME (LOSS) BEFORE INCOME TAXES            (492)    (2,343)    (4,270)      (518)     4,014        N/M        N/M     (1,876)      (774)    -58.7%
+  Provision for (benefit from) income taxes   562          4          6         23       (390)       N/M        N/M        714       (361)       N/M
+
+NET INCOME (LOSS)                          (1,054)    (2,347)    (4,276)      (541)     4,404        N/M        N/M     (2,590)      (413)    -84.1%
+  Less: Deemed dividend on preferred buyback    —          —        671          —          —        N/A        N/A          —        671        N/A
+NET INCOME (LOSS) ATTRIB TO SHAREHOLDERS   (1,054)    (2,347)    (4,947)      (541)     4,404        N/M        N/M     (2,590)    (1,084)    -58.1%
+
+EPS — Basic                                $(0.36)       N/A     $(1.27)    $(0.09)     $0.37        N/M        N/M     $(0.89)    $(0.15)    -83.1%
+EPS — Diluted                              $(0.36)       N/A     $(1.27)    $(0.09)     $0.35        N/M        N/M     $(0.89)    $(0.15)    -83.1%
+Shares — Basic (M)                          2,941        N/A      3,893      5,864     11,942    +306.1%    +103.6%      2,915      7,274    +149.5%
+Shares — Diluted (M)                        2,941        N/A      3,893      5,864     12,475    +324.2%    +112.7%      2,915      7,274    +149.5%
+
+================================================================================
+SEGMENT BREAKDOWN & ADJUSTED EBITDA RECONCILIATION
+================================================================================
+                                          Q3-2025    Q4-2025*   Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%    9M-2025    9M-2026    9M YoY%
+SPACE SEGMENT
+  Revenue                                   1,666      1,696        619        962      1,767      +6.1%     +83.7%      3,277      3,348      +2.2%
+  Cost of revenue                             477        N/A        281        329        435      -8.8%     +32.2%      1,104      1,045      -5.3%
+  Gross profit                              1,189        N/A        338        633      1,332     +12.0%    +110.4%      2,173      2,303      +6.0%
+  Gross margin                              71.4%        N/A      54.6%      65.8%      75.4%    +401bp     +958bp      66.3%      68.8%    +248bp
+  R&D                                         849        N/A        930      1,076      1,225     +44.3%     +13.8%      2,069      3,231     +56.2%
+  SG&A                                         81        N/A         70         99        114     +40.7%     +15.2%        256        283     +10.5%
+  Operating income (loss)                     259       (476)      (662)      (542)        (7)       N/M     -98.7%       (181)    (1,211)   +569.1%
+  D&A                                         264        N/A        166        158        185     -29.9%     +17.1%        572        509     -11.0%
+  SBC                                         151        N/A        145        179        179     +18.5%       0.0%        383        503     +31.3%
+  Adjusted EBITDA                             674        N/A       (351)      (205)       357     -47.0%        N/M        803       (199)       N/M
+  CapEx                                     1,113      1,014      1,052      1,174      1,606     +44.3%     +36.8%      2,818      3,832     +36.0%
+
+CONNECTIVITY SEGMENT
+  Revenue                                   3,097      3,213      3,257      4,291      5,248     +69.5%     +22.3%      8,159     12,796     +56.8%
+  Cost of revenue                           1,657        N/A      1,651      2,060      2,368     +42.9%     +15.0%      4,271      6,079     +42.3%
+  Gross profit                              1,440        N/A      1,606      2,231      2,880    +100.0%     +29.1%      3,888      6,717     +72.8%
+  Gross margin                              46.5%        N/A      49.3%      52.0%      54.9%    +838bp     +289bp      47.7%      52.5%    +484bp
+  R&D                                         141        N/A        205        294        188     +33.3%     -36.1%        406        687     +69.2%
+  SG&A                                        109        N/A        213        281        325    +198.2%     +15.7%        335        819    +144.5%
+  Operating income                          1,190      1,276      1,188      1,656      2,367     +98.9%     +42.9%      3,147      5,211     +65.6%
+  Operating margin                          38.4%      39.7%      36.5%      38.6%      45.1%    +668bp     +651bp      38.6%      40.7%    +215bp
+  D&A                                         628        N/A        783        805        986     +57.0%     +22.5%      1,706      2,574     +50.9%
+  SBC                                         105        N/A        116        136        146     +39.0%      +7.4%        270        398     +47.4%
+  Adjusted EBITDA                           1,923        N/A      2,087      2,597      3,499     +82.0%     +34.7%      5,123      8,183     +59.7%
+  Adjusted EBITDA margin                    62.1%        N/A      64.1%      60.5%      66.7%    +458bp     +615bp      62.8%      63.9%    +116bp
+  CapEx                                     1,007      1,227      1,332      1,367      1,543     +53.2%     +12.9%      2,951      4,242     +43.7%
+
+SUPER INTELLIGENCE (SI) SEGMENT
+  Revenue                                     813      1,051        818      2,561      7,560    +829.9%    +195.2%      2,278     10,939    +380.2%
+  Cost of revenue                             571        N/A        456      1,106      2,675    +368.5%    +141.9%      1,574      4,237    +169.2%
+  Gross profit                                242        N/A        362      1,455      4,885 +1,918.6%    +235.7%        704      6,702    +852.0%
+  Gross margin                              29.8%        N/A      44.3%      56.8%      64.6%  +3,485bp     +780bp      30.9%      61.3%  +3,036bp
+  R&D                                       1,301        N/A      2,379      2,178      3,183    +144.7%     +46.1%      3,331      7,740    +132.4%
+  SG&A                                        385        N/A        463        532      1,268    +229.4%    +138.3%      1,083      2,263    +109.0%
+  Restructuring charges (credits)             278        N/A        (11)         2          3     -98.9%     +50.0%        472         (6)       N/M
+  Operating income (loss)                  (1,722)    (2,173)    (2,469)    (1,257)       431        N/M        N/M     (4,182)    (3,295)    -21.2%
+  Operating margin                        -211.8%    -206.8%    -301.8%     -49.1%       5.7%        N/M  +5,478bp     -183.6%     -30.1%        N/M
+  D&A                                         922        N/A      1,493      1,885      2,473    +168.2%     +31.2%      2,506      5,851    +133.5%
+  SBC (ongoing)                                94        N/A        378        516        821    +773.4%     +59.1%        391      1,715    +338.6%
+  SBC related to acquisitions (Cursor)          —          —          —          —      1,217        N/A        N/A          —      1,217        N/A
+  Acquisition-related costs                     —          —          —          —          8        N/A        N/A          —          8        N/A
+  Adjusted EBITDA                            (428)       N/A       (609)     1,146      4,953        N/M    +332.2%       (813)     5,490        N/M
+  Adjusted EBITDA margin                   -52.6%        N/A     -74.4%      44.7%      65.5%        N/M  +2,077bp      -35.7%      50.2%        N/M
+  CapEx                                     4,760      4,650      7,723     15,828     16,444    +245.5%      +3.9%      8,077     39,995    +395.2%
+
+CONSOLIDATED ADJUSTED EBITDA BRIDGE
+  Net income (loss) (GAAP)                 (1,054)    (2,347)    (4,276)      (541)     4,404        N/M        N/M     (2,590)      (413)    -84.1%
+  + Depreciation and amortization           1,814      1,917      2,442      2,848      3,644    +100.9%     +27.9%      4,784      8,934     +86.7%
+  + Share-based compensation (ongoing)        350        903        639        831      1,146    +227.4%     +37.9%      1,044      2,616    +150.6%
+  + SBC related to acquisitions (Cursor)        —          —          —          —      1,217        N/A        N/A          —      1,217        N/A
+  + Acquisition-related costs                   —          —          —          —          8        N/A        N/A          —          8        N/A
+  + Restructuring charges (credits)           278         15        (11)         2          3     -98.9%     +50.0%        472         (6)       N/M
+  + Impairments                                 —          9          —          —          —        N/A        N/A         29          —    -100.0%
+  + Interest expense                          514        573        664        629        675     +31.3%      +7.3%      1,372      1,968     +43.4%
+  - Interest income                          (155)      (122)      (213)      (340)      (873)   +463.2%    +156.8%       (370)    (1,426)   +285.4%
+  + Other (income) expense, net              (140)       519      1,876         86     (1,025)   +632.1%        N/M       (342)       937        N/M
+  + Provision for (benefit from) taxes        562          4          6         23       (390)       N/M        N/M        714       (361)       N/M
+  Consolidated Adjusted EBITDA              2,169      1,471      1,127      3,538      8,809    +306.1%    +149.0%      5,113     13,474    +163.5%
+  Consolidated Adjusted EBITDA Margin       38.9%      29.7%      24.0%      45.3%      60.4%  +2,154bp  +1,516bp        37.3%      49.8%  +1,247bp
+
+================================================================================
+CONDENSED CONSOLIDATED BALANCE SHEET
+================================================================================
+                                        31-Dec-24  31-Dec-25  31-Mar-26  30-Jun-26  30-Sep-26       QoQ%   YTD Chg%
+ASSETS
+Current assets
+  Cash and cash equivalents                11,385     24,747     15,852     93,522     51,294     -45.2%    +107.3%
+  Marketable securities                       800          —      7,823      6,487     38,561    +494.4%        N/A
+  Total Cash & Marketable Securities       12,185     24,747     23,675    100,009     89,855     -10.2%    +263.1%
+  Accounts receivable, net (1)              1,052      1,579      1,833      3,596      4,772     +32.7%    +202.2%
+  Inventory                                 2,003      2,416      2,588      2,718      2,891      +6.4%     +19.7%
+  Prepaid expenses & other current            868      2,210      1,636      1,724      3,457    +100.5%     +56.4%
+  Total current assets                     16,108     30,952     29,732    108,047    100,975      -6.5%    +226.2%
+
+Property, plant, and equipment, net        21,147     42,602     53,879     65,736     89,483     +36.1%    +110.0%
+Finance lease right-of-use assets           1,686      1,260      1,189      1,118      1,040      -7.0%     -17.5%
+Intangible assets, net                      2,211      1,548      1,430      1,318      6,354    +382.1%    +310.5%
+Digital assets                              1,749      1,637      1,415      1,098      1,573     +43.3%      -3.9%
+Goodwill                                   11,129     11,809     11,809     11,645     48,423    +315.8%    +310.1%
+Deferred tax assets                           696        141        141        354        388      +9.6%    +175.2%
+Other assets (2)                            2,336      2,130      2,499      3,454      5,809     +68.2%    +172.7%
+  Total assets                             57,062     92,079    102,094    192,770    254,045     +31.8%    +175.9%
+
+LIABILITIES, REDEEMABLE PREFERRED & EQUITY
+Current liabilities
+  Accounts payable                          4,413     11,792     11,480      8,243     13,259     +60.9%     +12.4%
+  Deferred revenue, current                 5,498      6,111      6,805      7,977     10,784     +35.2%     +76.5%
+  Debt and finance leases, current (3)        372        928      1,538      2,525      2,698      +6.9%    +190.7%
+  Accrued expenses & other current          1,508      2,569      4,613      2,377      5,997    +152.3%    +133.4%
+  Total current liabilities                11,791     21,400     24,436     21,122     32,738     +55.0%     +53.0%
+
+Long-term liabilities
+  Deferred revenue, net of current          4,681      6,005      6,089      6,309      6,736      +6.8%     +12.2%
+  Debt and finance leases, net of current  13,421     21,968     28,727     36,839     36,146      -1.9%     +64.5%
+  Other liabilities                         1,365      1,381      1,260      1,276      1,657     +29.9%     +20.0%
+  Total liabilities                        31,258     50,754     60,512     65,546     77,277     +17.9%     +52.3%
+
+Redeemable convertible preferred stock     20,941     38,752      7,049          —          —        N/A    -100.0%
+Shareholders' equity
+  Common stock (Class A + B + C)                3          4          6         13         13       0.0%    +225.0%
+  Additional paid-in capital               35,865     37,706     74,230    167,344    212,539     +27.0%    +463.7%
+  Accumulated deficit                     (32,098)   (37,035)   (41,311)   (41,852)   (37,448)    -10.5%      +1.1%
+  Accumulated other comprehensive income    1,093      1,898      1,608      1,719      1,664      -3.2%     -12.3%
+  Total shareholders' equity                4,863      2,573     34,533    127,224    176,768     +38.9% +6,770.1%
+  Total liabilities, preferred & equity    57,062     92,079    102,094    192,770    254,045     +31.8%    +175.9%
+
+(1) Allowance for credit losses on AR: $119M (Dec-24), $39M (Dec-25), $50M (Jun-26), $67M (Sep-26).
+    Gross AR at Sep-26 = $4,772M + $67M = $4,839M; Allowance / Gross AR = 1.38% (vs 1.37% at Jun-26, 2.41% at Dec-25).
+(2) Other assets includes related party balances of $570M at Sep-26 and $10M at Dec-25, plus EchoStar Spectrum Trust advances ($856M at Jun-26).
+(3) Related party debt (Valor failed sale-leaseback):
+    Current: $455M (Dec-25), $2,039M (Jun-26), $2,181M (Sep-26).
+    Long-term: $4,052M (Dec-25), $11,290M (Jun-26), $10,716M (Sep-26).
+    Total related party debt at Sep-26 = $12,897M (33.2% of Total Debt $38,844M).
+    Total Debt (current + non-current) = $38,844M at Sep-26 vs $39,364M at Jun-26 and $22,896M at Dec-25.
+
+================================================================================
+CONDENSED CONSOLIDATED STATEMENT OF CASH FLOWS (9M Reported & Single-Quarter Derived)
+================================================================================
+                                          Q3-2025*   Q4-2025*   Q1-2026    Q2-2026*   Q3-2026*      YoY%       QoQ%    9M-2025    9M-2026    9M YoY%
+Operating Cash Flow (CFO)                   3,769      2,665      1,047      2,419      9,631    +155.5%    +298.1%      4,120     13,097    +217.9%
+Capital Expenditures (PP&E)                (6,880)    (6,891)   (10,107)   (18,369)   (19,593)   +184.8%      +6.7%    (13,846)   (48,069)   +247.2%
+Free Cash Flow (FCF = CFO - CapEx)         (3,111)    (4,226)    (9,060)   (15,950)    (9,962)   +220.2%     -37.5%     (9,726)   (34,972)   +259.6%
+SBC Total (Ongoing + Acquisition)             350        903        639        831      2,363    +575.1%    +184.4%      1,044      3,833    +267.1%
+SBC-Adjusted FCF (= FCF - SBC)             (3,461)    (5,129)    (9,699)   (16,781)   (12,325)   +256.1%     -26.6%    (10,770)   (38,805)   +260.3%
+
+NINE MONTHS ENDED SEP 30 CASH FLOW DETAIL (Reported in Q3-2026 8-K):
+                                                                                                                       9M-2025    9M-2026
+CASH FLOWS FROM OPERATING ACTIVITIES
+  Net loss                                                                                                              (2,590)      (413)
+  Depreciation and amortization                                                                                          4,784      8,934
+  Share-based compensation (including $1,217M Cursor acquisition SBC in Q3-26)                                           1,044      3,833
+  Deferred income taxes                                                                                                    623       (455)
+  Unrealized (gain) loss on digital assets                                                                                (389)        64
+  Unrealized gain on investments in unconsolidated affiliates, net                                                           —       (532)
+  Loss on debt extinguishment                                                                                                —      1,545
+  Other                                                                                                                    193       (254)
+  Changes in operating assets and liabilities:
+    Accounts receivable                                                                                                   (934)    (2,882)
+    Inventory                                                                                                             (378)    (1,381)
+    Prepaid expenses and other assets                                                                                     (427)    (1,305)
+    Accounts payable                                                                                                       668       (970)
+    Deferred revenue                                                                                                       404      4,922
+    Other liabilities, net                                                                                               1,122      1,991
+  Net cash provided by operating activities                                                                              4,120     13,097
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+  Purchases of PP&E (related party: $480M in 9M-26 vs $285M in 9M-25, Tesla Megapacks)                                 (13,846)   (48,069)
+  Capitalized interest                                                                                                     (96)       (20)
+  Proceeds from product rebates                                                                                              —      1,372
+  Purchases of marketable securities                                                                                      (601)   (46,834)
+  Maturities of marketable securities                                                                                      548      9,158
+  Proceeds from sales of marketable securities                                                                           1,173         77
+  Payments for intangible assets                                                                                             —       (866)
+  Cash received from acquisition of businesses (Cursor)                                                                      —        514
+  Other investing activities, net                                                                                         (175)        57
+  Net cash used in investing activities                                                                                (12,997)   (84,611)
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+  Principal repayments on finance leases                                                                                  (213)      (270)
+  Proceeds from debt and other financing obligations                                                                    10,947     51,834
+  Payment of debt issuance costs                                                                                           (66)      (124)
+  Repayments on debt and other financing obligations                                                                    (6,014)   (39,845)
+  Payment of debt extinguishment premium                                                                                     —     (1,153)
+  Proceeds from issuance of capital stock, net of issuance costs                                                         5,299      8,319
+  Proceeds from employee equity award plans                                                                                206        368
+  Payments for repurchase of common and redeemable convertible preferred stock                                            (525)    (4,426)
+  Taxes paid related to net share settlement of equity awards                                                             (194)      (559)
+  Proceeds from IPO, net of underwriting commissions and offering costs                                                      —     85,675
+  Net cash provided by financing activities                                                                              9,440     99,819
+
+Effect of FX on cash                                                                                                        69        (43)
+Net change in cash, cash equivalents and restricted cash                                                                   632     28,262
+Cash, cash equivalents and restricted cash, beginning of period                                                         11,501     25,124
+Cash, cash equivalents and restricted cash, end of period                                                               12,133     53,386
+
+================================================================================
+OPERATIONAL & CONTRACT METRICS
+================================================================================
+                                          Q3-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+Customer launches (#)                          15          7         10         12     -20.0%     +20.0%
+Internal launches (#)                          29         33         28         23     -20.7%     -17.9%
+Total launches (#)                             44         40         38         35     -20.5%      -7.9%
+Customer payloads (metric tons)               111         45         87        119      +7.2%     +36.8%
+Internal payloads (metric tons)               415        511        397        358     -13.7%      -9.8%
+Total mass to orbit (metric tons)             525        556        485        476      -9.3%      -1.9%
+
+Starlink consumer subscribers (M, EOP)        7.2       10.3       12.0       13.6     +88.9%     +13.3%
+Starlink consumer ARPU ($/month)              $83        $66        $66        $69     -16.9%      +4.5%
+Starlink Mobile monthly users (M, EOP)        N/A        7.4      ~16.1       22.0        N/A     +36.6%
+Aviation equipped aircraft (#, EOP)           N/A        N/A        N/A     3,800+        N/A        N/A
+Aviation contracted aircraft (#)              N/A        N/A        N/A    ~12,000        N/A        N/A
+Nameplate SI compute capacity (GW, EOP)       0.6        1.0        1.4        1.7    +183.3%     +21.4%
+
+Total Backlog ($M, EOP)                       N/A        N/A     47,461     63,000        N/A     +32.7%
+  of which recognized as Deferred Revenue     N/A     12,894     14,286     17,520        N/A     +22.6%
+  of which expected in next 12 months         N/A        N/A    ~26,578    ~42,000        N/A     +58.0%
+
+================================================================================
+KEY COMPUTED RATIOS (Q3-2026 & TTM)
+================================================================================
+Total Gross Margin (GAAP)                   62.4%  ($9,097M / $14,575M; vs Q2-26: 55.3%, Q3-25: 51.5%)
+Operating Margin (GAAP)                     19.1%  ($2,791M / $14,575M; vs Q2-26: -1.8%, Q3-25: -4.9%)
+Operating Margin (excl. Cursor Acq SBC)     27.5%  (($2,791M + $1,217M + $8M) / $14,575M = $4,016M / $14,575M)
+Net Margin (GAAP)                           30.2%  ($4,404M / $14,575M; boosted by $1,025M Other income, $198M net interest, $390M tax benefit)
+Adjusted EBITDA Margin                      60.4%  ($8,809M / $14,575M; vs Q2-26: 45.3%, Q3-25: 38.9%)
+R&D % of Revenue                            31.5%  ($4,596M / $14,575M; vs Q2-26: 45.4%, Q3-25: 41.1%)
+SG&A % of Revenue                           11.7%  ($1,707M / $14,575M; vs Q2-26: 11.7%, Q3-25: 10.3%)
+Total SBC % of Revenue                      16.2%  (($1,146M + $1,217M) / $14,575M; ongoing SBC = 7.9%)
+CFO / GAAP NI                               2.19x  ($9,631M / $4,404M)
+OCF / CapEx                                 0.49x  (Q3: $9,631M / $19,593M; 9M: $13,097M / $48,069M = 0.27x; TTM: $15,762M / $54,960M = 0.29x)
+CapEx / Revenue                            134.4%  (Q3: $19,593M / $14,575M; 9M: 177.5%; TTM: $54,960M / $32,043M = 171.5%)
+CapEx / D&A                                 5.38x  (Q3: $19,593M / $3,644M; 9M: $48,069M / $8,934M = 5.38x; TTM: $54,960M / $10,851M = 5.07x)
+Total Debt / Equity                         0.22x  ($38,844M / $176,768M)
+Total Debt / TTM Adj. EBITDA                2.60x  ($38,844M / $14,945M; vs Q3 Annualized Adj. EBITDA $35,236M = 1.10x)
+Net Cash (Cash+Mkt Sec - Total Debt)     $51,011M  ($89,855M - $38,844M)
+EBITDA Interest Coverage                   13.05x  (Q3 Adj. EBITDA $8,809M / Interest Expense $675M; TTM: $14,945M / $2,541M = 5.88x)
+Goodwill + Intangibles / Equity             31.0%  (($48,423M + $6,354M) / $176,768M)
+Backlog / TTM Revenue                       1.97x  ($63,000M / $32,043M; vs Q3 Annualized Revenue $58,300M = 1.08x)
+DSO (Ending AR / Q3 Rev * 90)           29.5 days  ($4,772M / $14,575M * 90; vs Q2-26: 41.4 days)
+DIO (Ending Inv / Q3 COR * 90)          47.5 days  ($2,891M / $5,478M * 90; vs Q2-26: 70.0 days)
+================================================================================

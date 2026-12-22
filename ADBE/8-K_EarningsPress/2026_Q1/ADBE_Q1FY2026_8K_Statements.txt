@@ -1,0 +1,220 @@
+######################################################################
+# Adobe Inc. (ADBE) — Q1 FY2026 8-K Earnings Press Release
+# Data Source: 8-K EX-99.1 (adbeex991q126.htm)
+# Release Date: 2026-03-12
+# Fiscal Period: Three Months Ended February 27, 2026
+# Currency: USD (In millions, except per share data)
+# Columns: Q1 FY2026 (Feb 27, 2026) | Q4 FY2025 (Nov 28, 2025) | Q1 FY2025 (Feb 28, 2025)
+######################################################################
+
+=============================================================
+CONDENSED CONSOLIDATED STATEMENTS OF INCOME (GAAP)
+=============================================================
+                                          Q1FY26    Q1FY25
+Revenue:
+  Subscription                             6,198     5,483
+  Product                                     90        95
+  Services and other                         110       136
+  Total revenue                            6,398     5,714
+
+Cost of revenue:
+  Subscription                               540       490
+  Product                                      6         6
+  Services and other                         118       126
+  Total cost of revenue                      664       622
+
+Gross profit                               5,734     5,092
+
+Operating expenses:
+  Research and development                 1,110     1,026
+  Sales and marketing                      1,708     1,495
+  General and administrative                 463       367
+  Amortization of intangibles                 35        41
+  Total operating expenses                 3,316     2,929
+
+Operating income                           2,418     2,163
+
+Non-operating income (expense):
+  Interest expense                           (63)      (62)
+  Investment gains (losses), net               5         6
+  Other income (expense), net                 62        75
+  Total non-operating income, net              4        19
+
+Income before income taxes                 2,422     2,182
+Provision for income taxes                   533       371
+
+Net income                                 1,889     1,811
+
+Basic net income per share               $ 4.60   $ 4.15
+Shares (basic)                               410       436
+Diluted net income per share             $ 4.60   $ 4.14
+Shares (diluted)                             411       438
+
+=============================================================
+GAAP → NON-GAAP RECONCILIATION (Income Statement)
+=============================================================
+                                      Q1FY26   Q1FY25   Q4FY25
+GAAP operating income                  2,418    2,163    2,218
+  Stock-based & deferred comp            516      467      498
+  Amortization of intangibles             40      82       65
+  Loss contingency (*)                    62       --       --
+Non-GAAP operating income              3,036    2,712    2,781
+
+GAAP net income                        1,889    1,811    1,859
+  Stock-based & deferred comp            516      467      498
+  Amortization of intangibles             40       82       65
+  Loss contingency (*)                    62       --       --
+  Investment (gains) losses, net          (5)      (6)     (12)
+  Income tax adjustments                 (13)    (113)    (113)
+Non-GAAP net income                    2,488    2,224    2,294  (**)
+
+GAAP diluted EPS                     $ 4.60   $ 4.14   $ 4.45
+  Stock-based & deferred comp           1.25     1.07     1.20
+  Amortization of intangibles           0.10     0.19     0.15
+  Loss contingency (*)                  0.15      --       --
+  Investment (gains) losses             (0.01)   (0.01)   (0.03)
+  Income tax adjustments               (0.03)   (0.31)   (0.27)
+Non-GAAP diluted EPS                 $ 6.06   $ 5.08   $ 5.50
+Shares (diluted)                         411      438      417
+
+(*) Q1 FY2026 includes a loss contingency charge
+(**) Non-GAAP NI reflects add-backs of SBC, intangibles amort, loss contingency, inv gains/losses, tax adj
+
+=============================================================
+GAAP & NON-GAAP MARGINS
+=============================================================
+                                      Q1FY26   Q1FY25   Q4FY25
+GAAP Gross Margin                     89.6%    89.1%     --
+GAAP Operating Margin                 37.8%    37.8%     --
+Non-GAAP Operating Margin             47.4%    47.5%     --
+
+GAAP Effective Tax Rate               22.0%    17.0%     --
+Non-GAAP Effective Tax Rate           18.0%     --       --
+
+=============================================================
+CONDENSED CONSOLIDATED BALANCE SHEETS
+=============================================================
+                                      Feb 27,2026   Nov 28,2025
+ASSETS
+Current assets:
+  Cash and cash equivalents              6,332         5,431
+  Short-term investments                   558         1,164
+  Trade receivables, net                 2,092         2,344
+  Prepaid expenses & other CA            1,404         1,224
+  Total current assets                  10,386        10,163
+
+Property and equipment, net              1,852         1,873
+Operating lease ROU assets                 305           312
+Goodwill                                12,869        12,857
+Other intangibles, net                     454           495
+Deferred income taxes                    2,138         2,186
+Other assets                             1,700         1,610
+Total assets                            29,704        29,496
+
+LIABILITIES AND STOCKHOLDERS' EQUITY
+Current liabilities:
+  Trade payables                           419           417
+  Accrued expenses & other CL            2,257         2,648
+  Debt (current)                           849            --
+  Deferred revenue                       7,275         6,905
+  Income taxes payable                     506           153
+  Operating lease liabilities (ST)          84            77
+  Total current liabilities             11,390        10,200
+
+Long-term liabilities:
+  Debt (long-term)                       5,379         6,210
+  Deferred revenue (LT)                    95           125
+  Income taxes payable (LT)                487           469
+  Operating lease liabilities (LT)         344           361
+  Other liabilities                        576           508
+  Total liabilities                     18,271        17,873
+
+Stockholders' equity:
+  Additional paid-in capital            15,870        15,361
+  Retained earnings                     47,170        45,354
+  AOCI                                    (295)         (245)
+  Treasury stock, at cost              (51,312)      (48,847)
+  Total stockholders' equity            11,433        11,623
+
+Total liabilities & equity              29,704        29,496
+
+=============================================================
+CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS
+=============================================================
+                                          Q1FY26    Q1FY25
+Cash flows from operating activities:
+  Net income                               1,889     1,811
+  Depreciation, amort & accretion            174       217
+  Stock-based compensation                   509       475
+  Other non-cash adjustments                 110      (152)
+  Changes in deferred revenue                340       231
+  Changes in other operating A&L             (64)     (100)
+  Net cash from operations                 2,958     2,482
+
+Cash flows from investing activities:
+  ST investments, net                        614      (401)
+  Purchases of PP&E                          (37)      (26)
+  LT investments & intangibles, net         (103)      (57)
+  Net cash from investing                    474      (484)
+
+Cash flows from financing activities:
+  Repurchases of common stock             (2,478)   (3,250)
+  Taxes on equity awards, net                (39)      (63)
+  Proceeds from debt issuance                 --     1,997
+  Repayment of debt                           --    (1,500)
+  Other financing, net                       (27)      (25)
+  Net cash from financing                (2,544)   (2,841)
+
+Effect of FX on cash                          13       (12)
+
+Net change in cash                           901      (855)
+Cash at beginning                          5,431     7,613
+Cash at end                                6,332     6,758
+
+=============================================================
+KEY METRICS (from 8-K Highlights & Earnings Call)
+=============================================================
+                                      Q1FY26    Q1FY25    YoY
+Total Adobe ARR (ending)              $26.06B   $23.49B  +10.9%
+RPO                                   $22.22B     --     +13% USD / +12% CC
+cRPO                                    --        --     +12% USD / +11% CC
+
+Subscription Revenue - BPC            $1.78B    $1.54B   +16% USD / +15% CC
+Subscription Revenue - CMP            $4.39B    $3.92B   +12% USD / +11% CC
+Total Subscription Revenue            $6.17B    $5.48B   +13% USD / +12% CC
+
+Operating Cash Flow (Q1 Record)       $2,958M   $2,482M  +19.2%
+CapEx (PP&E)                            $37M      $26M
+FCF (OCF - CapEx)                     $2,921M   $2,456M  +18.9%
+
+Shares Repurchased (Q1)               ~8.1M shares
+Buyback Authorization Remaining       $3.89B (of $25B from Mar 2024)
+Cash + ST Investments (ending)        $6,890M   --
+
+AI-first ARR                          >3x YoY
+Firefly ending ARR                    >$250M
+Firefly sub & credit pack ARR         +75% QoQ
+GenStudio ending ARR                  >30% YoY
+AEP & apps ending ARR                >30% YoY
+Creative freemium MAU                 80M+ (>50% YoY)
+Total MAU (Acrobat+CC+Express+Firefly) 850M+ (+17% YoY)
+Acrobat AI Assistant ARR              ~3x YoY
+Generative credit consumption         +45% QoQ
+
+Traditional stock business            ~$450M (declining faster than expected)
+ARR growth excl. stock                ~11.2% (vs 10.9% incl. stock)
+
+=============================================================
+Q2 FY2026 GUIDANCE
+=============================================================
+Total revenue                         $6.43B - $6.48B
+BPC subscription revenue              $1.80B - $1.82B
+CMP subscription revenue              $4.41B - $4.44B
+GAAP diluted EPS                      $4.35 - $4.40
+Non-GAAP diluted EPS                  $5.80 - $5.85
+Non-GAAP operating margin             ~44.5%
+Non-GAAP effective tax rate            ~18%
+Shares (diluted)                       ~402M
+
+FY2026: ARR growth 10.2% (reaffirmed)
+Semrush acquisition expected to close Q2 (subject to regulatory approval)

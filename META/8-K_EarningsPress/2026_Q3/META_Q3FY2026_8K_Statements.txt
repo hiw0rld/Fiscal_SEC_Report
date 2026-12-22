@@ -1,0 +1,296 @@
+========================================================================================
+META PLATFORMS, INC. (META) — Q3 FY2026 8-K Earnings Press Release Financial Statements
+========================================================================================
+Source: SEC Form 8-K (EX-99.1), Filed / Released: 2026-10-21
+Period: Three and Nine Months Ended September 30, 2026 (Calendar Year = Fiscal Year)
+Historical 5-Quarter Trend: Q3 2025 ~ Q3 2026 (from respective 8-K EX-99.1 filings)
+Currency & Unit: USD (In millions, except per share amounts, headcount, and percentages)
+========================================================================================
+
+=== 1. HEADLINE ANCHOR & MATHEMATICAL SELF-CONSISTENCY VERIFICATION (Q3 2026) ===
+[确认] Headline Revenue:                    $64,601M (+26% YoY USD / +26% YoY CC)
+[确认] Headline Total Costs & Expenses:     $51,613M (+68% YoY, incl. $9.89B legal charge)
+[确认] Headline Operating Income (GAAP):    $12,988M (-37% YoY; OPM 20.1%)
+[确认] Core Operating Income (excl. $9.89B):$22,878M (+11.4% YoY; Core OPM 35.4%)
+[确认] Headline Net Income (GAAP):          $9,860M  (+264% YoY; NM 15.3%)
+[确认] Headline Diluted EPS (GAAP):         $3.83    (+265% YoY on 2,573M diluted shares)
+[确认] Core Diluted EPS (excl. $9.89B):     $7.40    (+$3.57/sh adjustment; Core NI ~$19,040M)
+[确认] Headline Operating Cash Flow (CFO):  $32,786M (+9.3% YoY)
+[确认] Headline CapEx (incl. fin leases):   $34,906M ($33,942M PP&E + $964M finance leases)
+[确认] Headline Free Cash Flow (Co. def):   -$2,120M ($32,786M - $33,942M - $964M)
+
+Mathematical Self-Consistency Checks (Q3 2026):
+  1. Rev - Cost of Rev = Gross Profit:  $64,601M - $13,369M = $51,232M (100.00% match)
+  2. Gross Profit - OpEx = Operating Income: $51,232M - ($20,054M + $3,333M + $14,857M) = $12,988M (100.00% match)
+  3. Diluted EPS × Diluted Shares ≈ NI: $3.83 × 2,573M = $9,854.59M vs $9,860M (diff 0.05%)
+  4. CFO - PP&E - Fin Lease Principal = FCF: $32,786M - $33,942M - $964M = -$2,120M (100.00% match)
+  5. Segment Revenue Sum = Total Revenue: FoA $64,158M + RL $443M = $64,601M (100.00% match)
+  6. Segment OI Sum = Total OI: FoA $17,117M + RL (-$4,129M) = $12,988M (100.00% match)
+
+
+=== 2. CONDENSED CONSOLIDATED STATEMENTS OF INCOME (GAAP, 5-QUARTER & 9M TREND) ===
+                                    Q3 2025     Q4 2025     Q1 2026     Q2 2026     Q3 2026     YoY%      QoQ%     9M 2026     9M 2025    9M YoY%
+Revenue                             $51,242     $59,893     $56,311     $60,801     $64,601   +26.1%     +6.2%    $181,712    $141,073     +28.8%
+Cost of revenue                      $9,206     $10,905     $10,218     $11,330     $13,369   +45.2%    +18.0%     $34,917     $25,269     +38.2%
+Gross Profit (calc)                 $42,036     $48,988     $46,093     $49,471     $51,232   +21.9%     +3.6%    $146,795    $115,804     +26.8%
+  Gross Margin (GPM%)                 82.0%       81.8%       81.9%       81.4%       79.3%  -273bp    -206bp        80.8%       82.1%    -130bp
+Operating expenses:
+  Research and development          $15,144     $17,136     $17,699     $21,656     $20,054   +32.4%     -7.4%     $59,409     $40,237     +47.6%
+  Marketing and sales                $2,845      $3,410      $2,908      $3,431      $3,333   +17.2%     -2.9%      $9,672      $8,581     +12.7%
+  General and administrative (1)     $3,512      $3,697      $2,614      $5,609     $14,857  +323.0%   +164.9%     $23,079      $8,455    +173.0%
+Total Operating Expenses (ex-COR)   $21,501     $24,243     $23,221     $30,696     $38,244   +77.9%    +24.6%     $92,160     $57,273     +60.9%
+Total costs and expenses            $30,707     $35,148     $33,439     $42,026     $51,613   +68.1%    +22.8%    $127,077     $82,542     +54.0%
+Income from operations (GAAP OI)    $20,535     $24,745     $22,872     $18,775     $12,988   -36.8%    -30.8%     $54,635     $58,531      -6.7%
+  Operating Margin (GAAP OPM%)        40.1%       41.3%       40.6%       30.9%       20.1% -1997bp   -1077bp        30.1%       41.5%   -1142bp
+Interest & other income (exp), net   $1,128        $609     ($1,120)       ($19)        $13   -98.8%       NM      ($1,126)     $2,047        NM
+Income before income taxes (EBT)    $21,663     $25,354     $21,752     $18,756     $13,001   -40.0%    -30.7%     $53,509     $60,578     -11.7%
+Provision (benefit) for income tax  $18,954      $2,586     ($5,021)     $2,908      $3,141   -83.4%     +8.0%      $1,028     $22,888     -95.5%
+  Effective Tax Rate (GAAP ETR%)      87.5%       10.2%      -23.1%       15.5%       24.2%  -63.3pp    +8.7pp        1.9%       37.8%    -35.9pp
+Net income (GAAP NI)                 $2,709     $22,768     $26,773     $15,848      $9,860  +264.0%    -37.8%     $52,481     $37,690     +39.2%
+  Net Margin (GAAP NM%)                5.3%       38.0%       47.5%       26.1%       15.3%  +998bp   -1080bp        28.9%       26.7%    +216bp
+Earnings per share (GAAP):
+  Basic                               $1.08       $9.02      $10.57       $6.23       $3.86  +257.4%    -38.0%      $20.64      $14.96     +38.0%
+  Diluted                             $1.05       $8.88      $10.44       $6.18       $3.83  +264.8%    -38.0%      $20.44      $14.62     +39.8%
+Weighted-average shares:
+  Basic                               2,517       2,525       2,534       2,543       2,552    +1.4%     +0.4%       2,543       2,520      +0.9%
+  Diluted                             2,572       2,565       2,564       2,566       2,573    +0.0%     +0.3%       2,568       2,578      -0.4%
+
+Notes to Income Statement:
+(1) Legal & Restructuring Special Items across the 5 quarters:
+    - Q3 2026: G&A includes $9,890M ($9.89B) charge related to August 2026 agreement with 52 U.S. State Attorneys General (teen mental health litigation, up to ~$18.59B total payments).
+    - Q2 2026: G&A includes $2,400M ($2.40B) legal proceedings charges; total costs & expenses also include $1,180M ($1.18B) severance expenses (May 2026 ~8,000 headcount reduction).
+    - Q1 2026: Tax provision includes -$8,030M (-$8.03B) discrete income tax benefit from U.S. Treasury Notice 2026-7 (CAMT transitional relief on capitalized R&D).
+    - Q3 2025: Tax provision includes +$15,930M ($15.93B) one-time non-cash valuation allowance charge against U.S. federal DTAs upon enactment of the One Big Beautiful Bill Act.
+
+
+=== 3. CORE / ADJUSTED PROFITABILITY & EPS BRIDGE (RULE 2 NON-CORE ADJUSTMENTS) ===
+                                    Q3 2025     Q4 2025     Q1 2026     Q2 2026     Q3 2026     YoY%      QoQ%     9M 2026     9M 2025    9M YoY%
+GAAP Operating Income               $20,535     $24,745     $22,872     $18,775     $12,988   -36.8%    -30.8%     $54,635     $58,531      -6.7%
+  (+) Legal settlement charge            $0          $0          $0      $2,400      $9,890       NM   +312.1%     $12,290          $0         NM
+  (+) Severance charges (May 2026)       $0          $0          $0      $1,180          $0       NM        NM      $1,180          $0         NM
+Core Operating Income (Adjusted OI) $20,535     $24,745     $22,872     $22,355     $22,878   +11.4%     +2.3%     $68,105     $58,531     +16.4%
+  Core Operating Margin (Core OPM%)   40.1%       41.3%       40.6%       36.8%       35.4%  -466bp    -135bp        37.5%       41.5%    -401bp
+  Core OI (excl. legal only, 8-K)   $20,535     $24,745     $22,872     $21,175     $22,878   +11.4%     +8.0%     $66,925     $58,531     +14.3%
+  Core OPM% (excl. legal only)        40.1%       41.3%       40.6%       34.8%       35.4%  -466bp     +59bp        36.8%       41.5%    -466bp
+
+GAAP Net Income                      $2,709     $22,768     $26,773     $15,848      $9,860  +264.0%    -37.8%     $52,481     $37,690     +39.2%
+  (+) Tax/Legal discrete adjustments+$15,930         $0     ($8,030)     $3,025      $9,180       NM        NM      $4,175    +$15,930         NM
+Core Net Income (Excl. special)     $18,639     $22,768     $18,743     $18,873     $19,040    +2.2%     +0.9%     $56,656     $53,620      +5.7%
+  Core Net Margin (Core NM%)          36.4%       38.0%       33.3%       31.0%       29.5%  -690bp    -157bp        31.2%       38.0%    -683bp
+
+GAAP Diluted EPS                      $1.05       $8.88      $10.44       $6.18       $3.83  +264.8%    -38.0%      $20.44      $14.62     +39.8%
+Core Diluted EPS (8-K / Adjusted)     $7.25       $8.88       $7.31       $7.35       $7.40    +2.1%     +0.7%      $22.06      $20.80      +6.1%
+  Core Diluted EPS (excl. legal only) $7.25       $8.88       $7.31       $6.97       $7.40    +2.1%     +6.2%      $21.68      $20.80      +4.2%
+
+EBITDA Bridge:
+  GAAP OI                           $20,535     $24,745     $22,872     $18,775     $12,988   -36.8%    -30.8%     $54,635     $58,531      -6.7%
+  (+) D&A                            $4,963      $5,411      $5,999      $6,356      $7,154   +44.1%    +12.6%     $19,509     $13,205     +47.7%
+  GAAP Operating EBITDA             $25,498     $30,156     $28,871     $25,131     $20,142   -21.0%    -19.9%     $74,144     $71,736      +3.4%
+  (+) Special Legal + Severance          $0          $0          $0      $3,580      $9,890       NM   +176.3%     $13,470          $0         NM
+  Core Adjusted EBITDA (ex-SBC)     $25,498     $30,156     $28,871     $28,711     $30,032   +17.8%     +4.6%     $87,614     $71,736     +22.1%
+  (+) Share-Based Compensation       $5,555      $5,890      $6,032      $7,658      $7,363   +32.5%     -3.9%     $21,053     $14,537     +44.8%
+  Core Adjusted EBITDA (incl. SBC)  $31,053     $36,046     $34,903     $36,369     $37,395   +20.4%     +2.8%    $108,667     $86,273     +26.0%
+
+
+=== 4. SEGMENT INFORMATION (5-QUARTER & 9M TREND) ===
+                                    Q3 2025     Q4 2025     Q1 2026     Q2 2026     Q3 2026     YoY%      QoQ%     9M 2026     9M 2025    9M YoY%
+Segment Revenue:
+  Advertising                       $50,082     $58,137     $55,024     $59,363     $63,061   +25.9%     +6.2%    $177,449    $138,037     +28.6%
+  Other revenue                        $690        $801        $885      $1,007      $1,097   +59.0%     +8.9%      $2,987      $1,784     +67.4%
+  Family of Apps (FoA) Total        $50,772     $58,938     $55,909     $60,370     $64,158   +26.4%     +6.3%    $180,436    $139,821     +29.0%
+  Reality Labs (RL)                    $470        $955        $402        $431        $443    -5.7%     +2.8%      $1,276      $1,252      +1.9%
+  Total Revenue                     $51,242     $59,893     $56,311     $60,801     $64,601   +26.1%     +6.2%    $181,712    $141,073     +28.8%
+
+Segment Operating Income (Loss):
+  Family of Apps (FoA) — GAAP       $24,967     $30,766     $26,900     $23,394     $17,117   -31.4%    -26.8%     $67,410     $71,702      -6.0%
+  Family of Apps (FoA) — Excl Legal $24,967     $30,766     $26,900     $25,794     $27,007    +8.2%     +4.7%     $79,700     $71,702     +11.2%
+  Reality Labs (RL)                 ($4,432)    ($6,021)    ($4,028)    ($4,619)    ($4,129)   -6.8%    -10.6%    ($12,775)   ($13,171)     -3.0%
+  Total Operating Income (GAAP)     $20,535     $24,745     $22,872     $18,775     $12,988   -36.8%    -30.8%     $54,635     $58,531      -6.7%
+
+Segment Operating Margins:
+  FoA OPM% (GAAP)                     49.2%       52.2%       48.1%       38.8%       26.7% -2250bp   -1207bp        37.4%       51.3%   -1392bp
+  FoA OPM% (Excl. Legal Settlement)   49.2%       52.2%       48.1%       42.7%       42.1%  -708bp     -63bp        44.2%       51.3%    -711bp
+  RL OPM%                           -943.0%     -630.5%    -1002.0%    -1071.7%     -932.1% +1092bp  +13964bp      -1001.2%    -1052.0%   +5082bp
+
+
+=== 5. CONDENSED CONSOLIDATED BALANCE SHEETS (5-QUARTER TREND) ===
+                                  Sep 30, 2025  Dec 31, 2025  Mar 31, 2026  Jun 30, 2026  Sep 30, 2026     YoY%      QoQ%   vs Dec-25%
+ASSETS
+Current assets:
+  Cash and cash equivalents            $10,187       $35,873       $23,426       $15,462       $11,222   +10.2%    -27.4%       -68.7%
+  Marketable securities                $34,261       $45,719       $57,754       $74,798       $71,227  +107.9%     -4.8%       +55.8%
+  Total Cash & Marketable Sec          $44,448       $81,592       $81,180       $90,260       $82,449   +85.5%     -8.7%        +1.1%
+  Accounts receivable, net             $17,297       $19,769       $17,470       $21,752       $22,716   +31.3%     +4.4%       +14.9%
+  Prepaid expenses & other current     $11,373        $7,361       $11,115       $13,463       $14,735   +29.6%     +9.4%      +100.2%
+Total current assets                   $73,118      $108,722      $109,765      $125,475      $119,900   +64.0%     -4.4%       +10.3%
+Non-marketable equity investments      $25,074       $27,524       $28,410       $30,157       $32,624   +30.1%     +8.2%       +18.5%
+Property and equipment, net           $160,270      $176,400      $194,776      $225,724      $253,222   +58.0%    +12.2%       +43.5%
+Operating lease ROU assets             $17,372       $20,404       $23,268       $23,985       $26,576   +53.0%    +10.8%       +30.2%
+Goodwill                               $21,158       $24,534       $24,748       $23,406       $23,421   +10.7%     +0.1%        -4.5%
+Other assets (1)                        $6,852        $8,437       $14,283       $21,209       $23,093  +237.0%     +8.9%      +173.7%
+TOTAL ASSETS                          $303,844      $366,021      $395,250      $449,956      $478,836   +57.6%     +6.4%       +30.8%
+
+LIABILITIES & STOCKHOLDERS' EQUITY
+Current liabilities:
+  Accounts payable                      $7,798        $8,894       $13,326       $15,889       $19,097  +144.9%    +20.2%      +114.7%
+  Operating lease liabilities, cur      $2,113        $2,213        $2,414        $2,425        $2,522   +19.4%     +4.0%       +14.0%
+  Accrued expenses & other current (2) $27,047       $30,729       $31,013       $38,065       $41,392   +53.0%     +8.7%       +34.7%
+Total current liabilities              $36,958       $41,836       $46,753       $56,379       $63,011   +70.5%    +11.8%       +50.6%
+Operating lease liabilities, non-cur   $20,113       $22,940       $25,607       $26,229       $28,651   +42.5%     +9.2%       +24.9%
+Long-term debt (2)                     $28,834       $58,744       $58,748       $83,664       $80,922  +180.6%     -3.3%       +37.8%
+Long-term income taxes                 $11,738       $21,005       $16,849       $18,326       $20,521   +74.8%    +12.0%        -2.3%
+Other liabilities (3)                  $12,135        $4,253        $3,612        $4,137       $13,345   +10.0%   +222.6%      +213.8%
+TOTAL LIABILITIES                     $109,778      $148,778      $151,569      $188,735      $206,450   +88.1%     +9.4%       +38.8%
+
+Stockholders' equity:
+  Common stock and APIC                $92,330       $95,793       $99,337      $103,981      $108,244   +17.2%     +4.1%       +13.0%
+  Accumulated OCI                         $159          $271         ($303)        ($603)      ($1,200)      NM    +99.0%          NM
+  Retained earnings                   $101,577      $121,179      $144,647      $157,843      $165,342   +62.8%     +4.8%       +36.4%
+TOTAL STOCKHOLDERS' EQUITY            $194,066      $217,243      $243,681      $261,221      $272,386   +40.4%     +4.3%       +25.4%
+TOTAL LIABILITIES & EQUITY            $303,844      $366,021      $395,250      $449,956      $478,836   +57.6%     +6.4%       +30.8%
+
+Notes to Balance Sheet:
+(1) Other non-current assets at Sep 30, 2026 ($23,093M) include $12,535M of non-current restricted cash & equivalents (primarily $10.80B money market funds in escrow for multi-year infrastructure purchase agreements, to be released 2028-2030).
+(2) Long-term debt decreased by $2,742M QoQ ($83,664M -> $80,922M) because $2,750M of the August 2022 Senior Notes maturing in August 2027 entered the <12-month window and were reclassified to Accrued expenses and other current liabilities. Total Senior Notes carrying value remains ~$83,672M (face value $84,000M).
+(3) Other non-current liabilities jumped +$9,208M QoQ ($4,137M -> $13,345M), reflecting the non-current portion of the $9.89B multistate AG legal settlement liability.
+
+
+=== 6. CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (5-QUARTER & 9M TREND) ===
+                                    Q3 2025     Q4 2025     Q1 2026     Q2 2026     Q3 2026     YoY%      QoQ%     9M 2026     9M 2025    9M YoY%
+Operating Activities:
+  Net income                         $2,709     $22,768     $26,773     $15,848      $9,860  +264.0%    -37.8%     $52,481     $37,690     +39.2%
+  Depreciation and amortization      $4,963      $5,411      $5,999      $6,356      $7,154   +44.1%    +12.6%     $19,509     $13,205     +47.7%
+  Share-based compensation           $5,555      $5,890      $6,032      $7,658      $7,363   +32.5%     -3.9%     $21,053     $14,537     +44.8%
+  Deferred income taxes             $19,868     ($1,729)       $123      $1,445      $2,117   -89.3%    +46.5%      $3,685     $17,704     -79.2%
+  Unrealized (gain) loss on eq inv    ($962)       $224      $1,075        $111         $18       NM    -83.8%      $1,204       ($642)        NM
+  Other                                 $17        $103        ($17)       ($56)      ($329)      NM   +487.5%       ($402)      ($359)    +12.0%
+  Changes in assets and liabilities:
+    Accounts receivable               ($807)    ($2,656)     $2,128     ($4,401)      ($999)  +23.8%    -77.3%     ($3,272)       $660         NM
+    Prepaid & other current assets  ($1,033)     $1,521     ($2,424)      ($807)      ($936)   -9.4%    +16.0%     ($4,166)      ($348)  +1097.1%
+    Other assets                        $33       ($156)    ($1,082)    ($1,454)    ($2,437)      NM    +67.6%     ($4,973)      ($209)  +2279.4%
+    Accounts payable                   ($63)     $1,028       ($937)       $584      $1,596       NM   +173.3%      $1,242       ($637)        NM
+    Accrued exp & other current liab   $455      $3,465       ($271)     $5,933      $1,940  +326.4%    -67.3%      $7,602     ($2,883)        NM
+    Other liabilities                 ($736)       $345     ($5,173)       $645      $7,439       NM  +1053.3%      $2,910        $868    +235.3%
+Net cash provided by operating act  $29,999     $36,214     $32,226     $31,862     $32,786    +9.3%     +2.9%     $96,873     $79,586     +21.7%
+
+Investing Activities:
+  Purchases of PP&E                ($18,829)   ($21,383)   ($18,997)   ($30,116)   ($33,942)  +80.3%    +12.7%    ($83,055)   ($48,308)    +71.9%
+  Purchases of marketable sec       ($2,840)    ($6,951)   ($32,978)   ($42,615)   ($41,875) +1374.5%    -1.7%   ($117,467)   ($22,349)   +425.6%
+  Sales & maturities of mkt sec      $4,704      $7,462     $19,176     $24,860     $44,802  +852.4%    +80.2%     $88,837     $23,761    +273.9%
+  Payments for non-mkt equity inv   ($3,046)    ($2,135)      ($544)    ($1,126)      ($874)  -71.3%    -22.4%     ($2,544)   ($18,260)    -86.1%
+  Payments for held-for-sale assets ($1,022)      ($875)      ($118)      ($556)      ($938)   -8.2%    +68.7%     ($1,612)    ($1,797)    -10.3%
+  Proceeds from DC venture distrib       $0          $0          $0          $0      $1,037       NM        NM      $1,037          $0         NM
+  Acquisitions & intangibles          ($753)       ($86)      ($372)      ($101)      ($111)  -85.3%     +9.9%       ($584)      ($815)    -28.3%
+  Other investing activities           ($62)        $74        $155          $1        $923       NM        NM      $1,079        ($48)        NM
+Net cash used in investing act     ($21,848)   ($23,894)   ($33,678)   ($49,653)   ($30,978)  +41.8%    -37.6%   ($114,309)   ($67,816)    +68.6%
+
+Financing Activities:
+  Taxes paid on net share settle    ($5,135)    ($3,907)    ($4,423)    ($4,281)    ($4,064)  -20.9%     -5.1%    ($12,768)   ($14,128)     -9.6%
+  Repurchases of Class A stock      ($3,327)         $0          $0          $0          $0  -100.0%        NM          $0    ($26,248)   -100.0%
+  Dividends & equivalents           ($1,330)    ($1,337)    ($1,346)    ($1,353)    ($1,361)   +2.3%     +0.6%     ($4,060)    ($3,986)     +1.9%
+  Proceeds from LT debt, net             $0     $29,888          $0     $24,910          $0       NM   -100.0%     $24,910          $0         NM
+  Principal pymts on fin leases       ($545)      ($754)      ($843)      ($962)      ($964)  +76.9%     +0.2%     ($2,769)    ($1,770)    +56.4%
+  Other financing activities           $290     ($2,506)        $59     ($2,347)      ($344)      NM    -85.3%     ($2,631)       $613         NM
+Net cash (used in) prov by fin     ($10,047)    $21,384     ($6,553)    $15,967     ($6,733)  -33.0%        NM      $2,682    ($45,519)        NM
+
+FX effect on cash & restricted           $9       ($145)         $7         ($7)         $8   -11.1%        NM          $8        $252     -96.8%
+Net change in cash & restricted     ($1,887)    $33,559     ($7,998)    ($1,831)    ($4,917) +160.6%   +168.5%    ($14,746)   ($33,497)    -56.0%
+Beginning cash & restricted         $13,828      $5,541     $39,100     $31,102     $29,271  +111.7%     -5.9%     $39,100     $45,438     -13.9%
+Ending cash & restricted            $11,941     $39,100     $31,102     $29,271     $24,354  +104.0%    -16.8%     $24,354     $11,941    +104.0%
+
+Cash & Restricted Cash Reconciliation (Sep 30, 2026 vs Sep 30, 2025):
+  Cash and cash equivalents (BS)    $10,187     $35,873     $23,426     $15,462     $11,222   +10.2%    -27.4%
+  Restricted cash (prepaid & cur)      $142        $192        $340        $702        $597  +320.4%    -15.0%
+  Restricted cash (other non-cur)    $1,612      $3,035      $7,336     $13,107     $12,535  +677.6%     -4.4%
+  Total cash & restricted           $11,941     $39,100     $31,102     $29,271     $24,354  +104.0%    -16.8%
+
+Supplemental Cash Flow Data:
+  Cash paid for income taxes, net      $749      $1,800        $541      $1,458        $927   +23.8%    -36.4%      $2,926      $6,293     -53.5%
+
+
+=== 7. NON-GAAP RECONCILIATION & FREE CASH FLOW BRIDGE ===
+                                    Q3 2025     Q4 2025     Q1 2026     Q2 2026     Q3 2026     YoY%      QoQ%     9M 2026     9M 2025    9M YoY%
+Constant Currency Revenue Reconciliation:
+  GAAP Revenue                      $51,242     $59,893     $56,311     $60,801     $64,601    +26%      +6.2%    $181,712    $141,073      +29%
+  FX effect using prior year rates    ($412)      ($488)    ($1,749)      ($685)       $113                           ($2,320)
+  Revenue excluding FX (CC)         $50,830     $59,405     $54,562     $60,116     $64,714    +26%               $179,392                   +27%
+
+  GAAP Advertising Revenue          $50,082     $58,137     $55,024     $59,363     $63,061    +26%      +6.2%    $177,449    $138,037      +29%
+  FX effect on Ad Revenue             ($409)      ($473)    ($1,734)      ($693)        $96                           ($2,342)
+  Advertising Revenue ex-FX (CC)    $49,673     $57,664     $53,290     $58,670     $63,157    +26%               $175,107                   +27%
+
+Free Cash Flow Reconciliation:
+  Operating Cash Flow (CFO)         $29,999     $36,214     $32,226     $31,862     $32,786    +9.3%     +2.9%     $96,873     $79,586     +21.7%
+  (-) Purchases of PP&E            ($18,829)   ($21,383)   ($18,997)   ($30,116)   ($33,942)  +80.3%    +12.7%    ($83,055)   ($48,308)    +71.9%
+  Standard FCF (CFO - PP&E, FMP)    $11,170     $14,831     $13,229      $1,746     ($1,156) -110.3%        NM     $13,818     $31,278     -55.8%
+  (-) Principal pymts fin leases      ($545)      ($754)      ($843)      ($962)      ($964)  +76.9%     +0.2%     ($2,769)    ($1,770)    +56.4%
+  Free Cash Flow (Company Def.)     $10,625     $14,077     $12,386        $784     ($2,120) -120.0%        NM     $11,049     $29,508     -62.6%
+  (-) Share-based compensation      ($5,555)    ($5,890)    ($6,032)    ($7,658)    ($7,363)  +32.5%     -3.9%    ($21,053)   ($14,537)    +44.8%
+  SBC-Adjusted FCF (Co. Def - SBC)   $5,070      $8,187      $6,354     ($6,874)    ($9,483) -287.0%    +38.0%    ($10,004)    $14,971        NM
+
+
+=== 8. KEY OPERATIONAL METRICS & FINANCIAL RATIOS (5-QUARTER TREND) ===
+                                    Q3 2025     Q4 2025     Q1 2026     Q2 2026     Q3 2026     YoY / Change
+Operational Metrics:
+  Family DAP (Billions, period end)   3.54B       3.58B       3.56B       3.60B       3.64B    +3% YoY (+100M YoY, +40M QoQ)
+  Ad Impressions YoY%                  +14%        +18%        +19%        +14%        +10%    -4pp QoQ deceleration
+  Average Price per Ad YoY%            +10%         +6%        +12%        +12%        +14%    +2pp QoQ acceleration
+  Implied FoA ARPU ($ / DAP)         $14.34      $16.46      $15.70      $16.77      $17.63    +22.9% YoY / +5.1% QoQ
+  Headcount                          78,450      78,865      77,986      75,472      66,775    -14.9% YoY (-11,675) / -11.5% QoQ (-8,697)
+  CapEx incl. Finance Leases ($M)   $19,374     $22,137     $19,840     $31,078     $34,906    +80.2% YoY / +12.3% QoQ
+
+Key Financial Ratios & Cycle Indicators:
+  TTM Revenue ($M)                 $189,457    $200,965    $214,962    $228,247    $241,606    +27.5% YoY
+  TTM CapEx incl. Leases ($M)       $64,914     $72,215     $78,363     $92,429    $107,961    +66.3% YoY
+  TTM Operating Cash Flow ($M)     $107,574    $115,800    $124,000    $130,301    $133,088    +23.7% YoY
+  TTM Company FCF ($M)              $42,660     $43,585     $45,637     $37,872     $25,127    -41.1% YoY
+  TTM GAAP EBITDA (OI+D&A, $M)      $99,561    $101,892    $109,308    $109,656    $104,300    +4.8% YoY
+  CapEx (PP&E) / Revenue %            36.7%       35.7%       33.7%       49.5%       52.5%    +15.8pp YoY
+  CapEx (incl. Leases) / Revenue %    37.8%       37.0%       35.2%       51.1%       54.0%    +16.2pp YoY
+  OCF / CapEx (PP&E)                  1.59x       1.69x       1.70x       1.06x       0.97x    Dropped below 1.0x threshold
+  OCF / CapEx (incl. Leases)          1.55x       1.64x       1.62x       1.03x       0.94x    Dropped below 1.0x threshold
+  CapEx (PP&E) / D&A                  3.79x       3.95x       3.17x       4.74x       4.74x    >3.0x aggressive depreciation lag
+  D&A / Revenue %                      9.7%        9.0%       10.7%       10.5%       11.1%    +1.4pp YoY
+  SBC / Revenue %                     10.8%        9.8%       10.7%       12.6%       11.4%    +0.6pp YoY
+  CFO / GAAP NI                      11.07x       1.59x       1.20x       2.01x       3.33x    High conversion
+  CFO / Core NI                       1.61x       1.59x       1.72x       1.69x       1.72x    Healthy (>1.0x)
+  DSO (AR / (Rev/90))                 30.4d       29.7d       27.9d       32.2d       31.6d    Healthy (~30-32 days)
+  AR / Quarterly Revenue %            33.8%       33.0%       31.0%       35.8%       35.2%    +1.4pp YoY
+  Total Debt (incl. Leases+Cur, $M) $51,060     $83,897     $86,769    $112,318    $114,845    +124.9% YoY (FMP reports $112,095M ex-cur note)
+  Net Cash / (Net Debt) — Notes only+$15,614    +$22,848    +$22,432     +$6,596     ($1,223)   Turned to Net Debt vs Senior Notes ($83.67B)
+  Net Cash / (Net Debt) — Incl Lease ($6,612)    ($2,305)    ($5,589)   ($22,058)   ($32,396)   Net Debt widening
+  LT Debt / TTM GAAP EBITDA           0.29x       0.58x       0.54x       0.76x       0.78x    Low-to-moderate leverage
+  Total Debt / TTM GAAP EBITDA        0.51x       0.82x       0.79x       1.02x       1.10x    Crossed 1.0x threshold
+
+
+=== 9. FOOTNOTE & COMMITMENT DISCLOSURES (FROM Q2 2026 10-Q & FY2025 10-K) ===
+1. Off-Balance-Sheet Commitments (as of June 30, 2026, Note 9):
+   - Uncommenced operating & finance leases: $278.99B (commencing 2026-2036, 1-30 yr terms) + $68.0B additional data center leases signed in July 2026 (commencing 2027-2028, 18-20 yr terms) = ~$346.99B total uncommenced lease obligations.
+   - Non-cancelable contractual purchase commitments: $349.31B (mostly third-party cloud capacity, servers, network infrastructure, data centers, RL hardware), with $53.52B due in remainder of 2026 and $81.65B due in 2027.
+   - Contingent cloud purchase obligations: up to $14.72B over 5 years.
+   - Total Off-Balance-Sheet Lease + Purchase Commitments: ~$696.3B (~2.88x TTM Revenue).
+2. Unconsolidated Data Center VIEs & Residual Value Guarantees (Notes 5 & 13):
+   - Louisiana Data Center Campus Venture (20% interest, Oct 2025): ~$27B total development cost; initial lease commitment $12.31B (commencing 2029); Residual Value Guarantee (RVG) threshold ~$28.0B; maximum exposure to loss $46.03B as of June 30, 2026.
+   - El Paso, Texas Data Center Venture (20% interest, closed Q3 2026): contributed ~$2.3B held-for-sale assets, received $1,037M cash distribution in Q3 2026 CF Investing; RVG maximum exposure ~$13.0B.
+   - Other unconsolidated VIEs maximum exposure to loss: $6.41B.
+3. Long-Term Debt Maturity Schedule (Senior Notes Face Value $84,000M as of June 30, 2026, Note 8):
+   - Remainder of 2026: $0M | 2027: $2,750M (reclassified to current in Q3 2026) | 2028: $1,500M | 2029: $1,000M | 2030: $5,000M | Thereafter (2031-2066): $73,750M.
+   - Stated interest rates: 3.50% - 6.45%. No financial covenants.
+4. Server & Network Assets Useful Life Extension (FY2025 10-K Note 1):
+   - Effective January 1, 2025, useful lives of most servers and network assets extended to 5.5 years (range 5 to 5.5 years), reducing FY2025 depreciation expense by $2.92B and increasing FY2025 Net Income by $2.59B ($1.00/diluted share).
+   - As of June 30, 2026, Construction in Progress (CIP) was $80,345M (27.4% of gross PP&E $292,872M), up from $50,521M at Dec 31, 2025.
+5. Share-Based Compensation Unrecognized Pool (Q2 10-Q Note 10):
+   - Unrecognized RSU expense: $79.79B as of June 30, 2026 (weighted-average recognition period ~3 years; 146.46M unvested RSUs at $570.09 W.A. grant fair value).
+   - Nonstatutory stock options granted in H1 2026: 20M shares at $2,788 exercise price (~5-year term; $471M unrecognized expense).
+
+
+=== 10. FORWARD GUIDANCE & CORPORATE ACTIONS (Q3 2026 8-K & EARNINGS CALL) ===
+Q4 2026 Revenue Guidance:           $73.0B - $76.0B (Midpoint $74.5B, +21.9% to +26.9% YoY USD, Midpoint +24.4% YoY; FX ~1% headwind)
+FY 2026 Total Expenses Guidance:    $175.0B - $179.0B (Raised from $165B-$169B to incorporate $9.89B Q3 legal charge; 9M actual $127.08B -> Implied Q4 Expenses $47.9B-$51.9B)
+FY 2026 Operating Income Guidance:  Above FY 2025 Operating Income ($83,276M) excluding the Q3 $9.89B legal charge
+FY 2026 Reality Labs OI Guidance:   Operating losses of $18.0B - $19.0B (narrowed vs FY 2025 loss of -$19,193M; 9M actual -$12,775M -> Implied Q4 RL loss -$5.2B to -$6.2B)
+FY 2027 Reality Labs OI Outlook:    Operating losses expected to narrow to ~$15.0B in 2027, trending toward profitability thereafter
+FY 2026 CapEx Guidance:             $135.0B - $145.0B (Narrowed from $130B-$145B, incl. finance lease principal; 9M actual $85.82B -> Implied Q4 CapEx $49.2B-$59.2B)
+Q4 2026 Effective Tax Rate:         15% - 17% (unchanged from prior outlook for remaining quarters)
+New Class C Non-Voting Stock:       1-for-1 stock dividend of non-voting Class C shares for each Class A & B share (effective Jan 19, 2027; trading late Jan 2027; acts as 2-for-1 split)
+========================================================================================

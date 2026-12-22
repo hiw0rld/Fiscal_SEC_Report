@@ -1,0 +1,432 @@
+================================================================================
+INTUITIVE SURGICAL, INC. (ISRG) — Q3 FY2026 8-K & 10-Q Financial Statements
+Data Source: Q3-2026 8-K EX-99.1 (Filed 2026-10-20), Q3-2026 10-Q (Filed 2026-10-21),
+             and Historical 8-K / 10-Q / 10-K Filings (Q3-2025 through Q2-2026)
+Currency: USD (In millions, except per share data, percentages, and operational counts)
+Fiscal Year End: December 31 (Standard Calendar Quarter, 13 Weeks / 90 Days)
+Confidence Level: [确认] 全部核心指标与 8-K Headline、10-Q 合并报表及 FMP API 交叉验证 100% 一致（4/4 数学自洽性检验通过）
+================================================================================
+
+================================================================================
+1. CONDENSED CONSOLIDATED STATEMENTS OF INCOME (GAAP) — 5-QUARTER TREND
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+REVENUE (Three Pillars)
+  Instruments and accessories (I&A)       1,518.8    1,658.3    1,686.4    1,734.9    1,797.4     +18.3%      +3.6%
+  Systems (Sales & Operating Leases)        590.4      785.9      650.7      685.0      769.1     +30.3%     +12.3%
+    of which: Operating lease revenue       223.0      242.0      250.2      261.8      275.0     +23.3%      +5.0%
+      — Usage-based (variable) lease rev    138.3      150.9      157.2      168.8      177.8     +28.6%      +5.3%
+      — Fixed-payment lease rev              84.7       91.1       93.0       93.0       97.2     +14.8%      +4.5%
+    of which: Sales-type lease revenue       30.9        N/A       32.7       20.8       25.3     -18.1%     +21.6%
+    of which: Lease buyout revenue           22.0       39.0       51.0       56.0       45.0    +104.5%     -19.6%
+  Total Product Revenue (I&A + Systems)   2,109.2    2,444.2    2,337.1    2,419.9    2,566.5     +21.7%      +6.1%
+  Services                                  395.9      422.0      433.7      472.4      482.2     +21.8%      +2.1%
+  Total Revenue                           2,505.1    2,866.2    2,770.8    2,892.3    3,048.7     +21.7%      +5.4%
+
+  Total Recurring Revenue (I&A+Svc+Lease) 2,137.7    2,322.3    2,370.3    2,469.1    2,554.6     +19.5%      +3.5%
+  % Recurring Revenue of Total Revenue      85.3%      81.0%      85.5%      85.4%      83.8%    -154bp     -158bp
+
+REVENUE BY GEOGRAPHY
+  United States (U.S.)                    1,717.6    1,930.6    1,783.3    1,933.2    2,063.0     +20.1%      +6.7%
+  Outside of the U.S. (OUS)                 787.5      935.6      987.5      959.1      985.7     +25.2%      +2.8%
+  U.S. % of Total Revenue                   68.6%      67.4%      64.4%      66.8%      67.7%     -90bp      +83bp
+  OUS % of Total Revenue                    31.4%      32.6%      35.6%      33.2%      32.3%     +90bp      -83bp
+
+COST OF REVENUE
+  Product cost of revenue (1)               699.4      809.8      780.0      777.0      797.7     +14.1%      +2.7%
+  Service cost of revenue (1)               143.3      152.1      160.3      154.9      166.7     +16.3%      +7.6%
+  Total cost of revenue                     842.7      961.9      940.3      931.9      964.4     +14.4%      +3.5%
+
+GROSS PROFIT (GAAP)                       1,662.4    1,904.3    1,830.5    1,960.4    2,084.3     +25.4%      +6.3%
+  Product Gross Profit (GAAP)             1,409.8    1,634.4    1,557.1    1,642.9    1,768.8     +25.5%      +7.7%
+  Service Gross Profit (GAAP)               252.6      269.9      273.4      317.5      315.5     +24.9%      -0.6%
+  Gross Profit Margin (GAAP GPM)            66.4%      66.4%      66.1%      67.8%      68.4%    +201bp      +59bp
+  Product GPM (GAAP)                        66.8%      66.9%      66.6%      67.9%      68.9%    +208bp     +103bp
+  Service GPM (GAAP)                        63.8%      64.0%      63.0%      67.2%      65.4%    +162bp     -178bp
+
+OPERATING EXPENSES
+  Selling, general, and admin (excl. Settl) 573.3      687.1      613.3      617.9      633.4     +10.5%      +2.5%
+  Antitrust class action settlement (2)         —          —          —          —      450.0        N/A        N/A
+  Total SG&A (8-K presentation) (2)         573.3      687.1      613.3      617.9    1,083.4     +89.0%     +75.3%
+  Research and development (R&D)            329.4      352.9      361.9      370.6      408.3     +24.0%     +10.2%
+  Total operating expenses (GAAP)           902.7    1,040.0      975.2      988.5    1,491.7     +65.3%     +50.9%
+
+INCOME FROM OPERATIONS (GAAP OI)            759.7      864.3      855.3      971.9      592.6     -22.0%     -39.0%
+  Operating Profit Margin (GAAP OPM)        30.3%      30.2%      30.9%      33.6%      19.4%  -1,089bp   -1,417bp
+
+Interest and other income, net               95.5       91.3       85.1       82.7       75.8     -20.6%      -8.3%
+INCOME BEFORE TAXES (GAAP EBT)              855.2      955.6      940.4    1,054.6      668.4     -21.8%     -36.6%
+Income tax expense (3)                      146.0      156.1      114.4      231.4      144.0      -1.4%     -37.8%
+  Effective Tax Rate (GAAP ETR)             17.1%      16.3%      12.2%      21.9%      21.5%    +447bp      -40bp
+
+NET INCOME (Consolidated)                   709.2      799.5      826.0      823.2      524.4     -26.1%     -36.3%
+  Less: NI attrib to NCI in joint venture     4.8        4.7        4.5        5.1        1.6     -66.7%     -68.6%
+NET INCOME ATTRIB TO INTUITIVE (GAAP)       704.4      794.8      821.5      818.1      522.8     -25.8%     -36.1%
+  Net Margin (GAAP, attrib to Intuitive)    28.1%      27.7%      29.6%      28.3%      17.1%  -1,097bp   -1,114bp
+
+EPS — Basic (GAAP)                          $1.98      $2.24      $2.31      $2.31      $1.50     -24.2%     -35.1%
+EPS — Diluted (GAAP)                        $1.95      $2.21      $2.28      $2.29      $1.49     -23.6%     -34.9%
+Weighted-average shares — Basic (M)         356.6      354.9      354.9      354.1      349.0      -2.1%      -1.4%
+Weighted-average shares — Diluted (M)       361.8      360.4      359.8      357.3      351.6      -2.8%      -1.6%
+
+Footnotes to GAAP IS:
+(1) Cost of revenue in Q2-2026 and Q3-2026 includes benefits from refunds recognized for tariffs paid in prior periods
+    under IEEPA: Q2-2026 total $35.9M (Product $27.5M + Service $8.4M, net of tax $28M or $0.08/sh);
+    Q3-2026 total $27.8M (Product $25.7M + Service $2.1M, net of tax $22M or $0.06/sh).
+    Gross tariff & trade expenses in Cost of Revenue were $23.4M in Q3-2026 and $72.4M in 9M-2026.
+(2) Q3-2026 SG&A includes $454.9M total litigation charges, of which $450.0M is the one-time settlement of "In re: da Vinci
+    Surgical Robot Antitrust Litigation" ($347M net of tax, or $0.99/sh; total litigation charges net of tax $1.00/sh).
+    Q4-2025 SG&A includes a $70.0M multi-year contribution to the Intuitive Foundation ($0.15/sh net of tax).
+(3) Income tax expense includes excess tax benefits from SBC of $(24.2)M in Q3-25, $(43.0)M in Q4-25, $(73.3)M in Q1-26,
+    $(17.3)M in Q2-26, and $(12.6)M in Q3-26; and discrete tax benefits from release of unrecognized tax benefits of
+    $(22.5)M in Q3-25, $(22.5)M in Q4-25, $(1.6)M in Q1-26, $0 in Q2-26, and $0 in Q3-26.
+
+================================================================================
+2. GAAP TO NON-GAAP RECONCILIATION & SBC DETAIL — 5-QUARTER TREND
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+GROSS PROFIT RECONCILIATION
+  GAAP Gross Profit                       1,662.4    1,904.3    1,830.5    1,960.4    2,084.3     +25.4%      +6.3%
+  + Share-based compensation (COGS)          38.8       35.5       36.0       36.2       36.6      -5.7%      +1.1%
+  + Long-term incentive plan expense          0.2       (0.1)       0.1       (0.1)         —    -100.0%        N/A
+  + Amortization of intangible assets         2.4        2.4        6.6       23.3        8.7    +262.5%     -62.7%
+  + Acquisition-related items                   —          —        5.9        4.1          —        N/A    -100.0%
+  Non-GAAP Gross Profit                   1,703.8    1,942.1    1,879.1    2,023.9    2,129.6     +25.0%      +5.2%
+  Non-GAAP Gross Profit Margin (GPM)        68.0%      67.8%      67.8%      70.0%      69.9%    +184bp      -12bp
+  Non-GAAP GPM excl. IEEPA Tariff Refund    68.0%      67.8%      67.8%      68.7%      68.9%     +93bp      +21bp
+
+OPERATING INCOME RECONCILIATION
+  GAAP Income from Operations               759.7      864.3      855.3      971.9      592.6     -22.0%     -39.0%
+  + Share-based compensation (Total)        203.5      203.2      209.5      209.9      212.6      +4.5%      +1.3%
+  + Long-term incentive plan expense          1.3       (1.4)       0.5       (0.4)       0.3     -76.9%        N/M
+  + Amortization of intangible assets         3.3        3.3        7.1       24.0        9.3    +181.8%     -61.3%
+  + Facilities asset abandonment charge         —          —          —        6.9          —        N/A    -100.0%
+  + Litigation charges                        8.1        2.0        6.3          —      454.9  +5,516.0%        N/A
+  + Gains on sale of businesses/assets          —       (1.0)      (7.9)         —          —        N/A        N/A
+  + Acquisition-related items                   —          —        6.0        5.7          —        N/A    -100.0%
+  Non-GAAP Income from Operations           975.9    1,070.4    1,076.8    1,218.0    1,269.7     +30.1%      +4.2%
+  Non-GAAP Operating Margin (OPM)           39.0%      37.3%      38.9%      42.1%      41.6%    +269bp      -46bp
+  Non-GAAP OPM excl. IEEPA Tariff Refund    39.0%      37.3%      38.9%      40.9%      40.7%    +178bp      -14bp
+
+NET INCOME RECONCILIATION
+  GAAP NI attrib to Intuitive               704.4      794.8      821.5      818.1      522.8     -25.8%     -36.1%
+  + Share-based compensation (Total)        203.5      203.2      209.5      209.9      212.6      +4.5%      +1.3%
+  + Long-term incentive plan expense          1.3       (1.4)       0.5       (0.4)       0.3     -76.9%        N/M
+  + Amortization of intangible assets         3.3        3.3        7.1       24.0        9.3    +181.8%     -61.3%
+  + Facilities asset abandonment charge         —          —          —        6.9          —        N/A    -100.0%
+  + Litigation charges                        8.1        2.0        6.3          —      454.9  +5,516.0%        N/A
+  + Gains on sale of businesses/assets          —       (1.0)      (7.9)         —          —        N/A        N/A
+  + (Gains) losses on strategic invest.      (3.0)      (4.9)      (0.6)      (0.2)      (0.9)    -70.0%    +350.0%
+  + Acquisition-related items                   —          —        6.0        5.7          —        N/A    -100.0%
+  + Tax adjustments (a+b+c)                 (49.9)     (82.7)    (141.1)     (62.1)    (144.4)   +189.4%    +132.5%
+    — (a) Excess tax benefits on SBC        (24.2)     (43.0)     (73.3)     (17.3)     (12.6)    -47.9%     -27.2%
+    — (b) Intra-entity non-inv asset xfer    10.6       10.6       10.7       10.7       10.7      +0.9%       0.0%
+    — (c) Other Non-GAAP ETR tax effects    (36.3)     (50.3)     (78.5)     (55.5)    (142.5)   +292.6%    +156.8%
+  + Adjustments attrib to NCI in JV          (0.5)       0.3       (0.2)       0.2       (0.1)    -80.0%        N/M
+  Non-GAAP NI attrib to Intuitive           867.2      913.6      901.1    1,002.1    1,054.5     +21.6%      +5.2%
+  Non-GAAP Net Margin                       34.6%      31.9%      32.5%      34.6%      34.6%      -3bp       -6bp
+
+DILUTED EPS RECONCILIATION
+  GAAP Diluted EPS                          $1.95      $2.21      $2.28      $2.29      $1.49     -23.6%     -34.9%
+  + Share-based compensation                 0.56       0.56       0.58       0.59       0.60      +7.1%      +1.7%
+  + Long-term incentive plan expense         0.01          —          —          —          —    -100.0%        N/A
+  + Amortization of intangible assets        0.01       0.01       0.02       0.07       0.03    +200.0%     -57.1%
+  + Facilities asset abandonment charge         —          —          —       0.02          —        N/A    -100.0%
+  + Litigation charges                       0.02          —       0.02          —       1.29  +6,350.0%        N/A
+  + Gains on sale of businesses/assets          —          —      (0.02)         —          —        N/A        N/A
+  + (Gains) losses on strategic invest.     (0.01)     (0.02)         —          —          —    -100.0%        N/A
+  + Acquisition-related items                   —          —       0.01       0.01          —        N/A    -100.0%
+  + Tax adjustments                         (0.14)     (0.23)     (0.39)     (0.18)     (0.41)   +192.9%    +127.8%
+  Non-GAAP Diluted EPS                      $2.40      $2.53      $2.50      $2.80      $3.00     +25.0%      +7.1%
+  Non-GAAP Diluted EPS excl. Tariff Refund  $2.40      $2.53      $2.50      $2.72      $2.94     +22.5%      +8.1%
+
+SHARE-BASED COMPENSATION (SBC) BREAKDOWN (10-Q Note 10)
+  Cost of revenue — product                 $31.5      $28.0      $28.6      $29.5      $28.4      -9.8%      -3.7%
+  Cost of revenue — service                   8.8        9.5        9.2        9.3       10.1     +14.8%      +8.6%
+  Total cost of revenue SBC                  40.3       37.5       37.8       38.8       38.5      -4.5%      -0.8%
+  Selling, general, and administrative       88.1       90.0       90.0       90.8       89.5      +1.6%      -1.4%
+  Research and development                   77.6       79.7       85.2       83.5       87.7     +13.0%      +5.0%
+  Total GAAP IS SBC (incl.JV / payroll)     206.0      207.2      213.0      213.1      215.7      +4.7%      +1.2%
+  Income tax benefit on SBC                 (42.5)     (43.0)     (42.8)     (42.9)     (43.0)     +1.2%      +0.2%
+  Total SBC after income taxes             $163.5     $164.2     $170.2     $170.2     $172.7      +5.6%      +1.5%
+  SBC capitalized to Balance Sheet (Inv)    $31.1        N/A      $33.5      $34.3      $36.3     +16.7%      +5.8%
+
+================================================================================
+3. EBITDA BRIDGE (GAAP & NON-GAAP ADJUSTED) — 5-QUARTER TREND
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+  GAAP Income from Operations (OI)          759.7      864.3      855.3      971.9      592.6     -22.0%     -39.0%
+  + Depreciation & disposal loss (CF)       156.7      168.4      178.9      192.3      187.8     +19.8%      -2.3%
+  + Amortization of intangibles & other      12.9       25.1       21.1       38.8       25.1     +94.6%     -35.3%
+  Total D&A (Cash Flow Statement)           169.6      193.5      200.0      231.1      212.9     +25.5%      -7.9%
+  GAAP Operating EBITDA (OI + CF D&A)       929.3    1,057.8    1,055.3    1,203.0      805.5     -13.3%     -33.0%
+  + Non-GAAP OI Adjustments (excl. Amort)   212.9      202.8      214.4      222.1      667.8    +213.7%    +200.7%
+  Non-GAAP Adjusted EBITDA                1,142.2    1,260.6    1,269.7    1,425.1    1,473.3     +29.0%      +3.4%
+  Non-GAAP Adjusted EBITDA Margin           45.6%      44.0%      45.8%      49.3%      48.3%    +273bp      -95bp
+  (Note: FMP Standardized GAAP EBITDA)    1,015.2    1,176.5    1,140.4    1,205.4      668.4     -34.2%     -44.5%
+
+================================================================================
+4. CONDENSED CONSOLIDATED BALANCE SHEETS — 5-QUARTER TREND (10-Q & 8-K)
+================================================================================
+                                        30-Sep-25  31-Dec-25  31-Mar-26  30-Jun-26  30-Sep-26       YoY%       QoQ%
+ASSETS
+Current assets:
+  Cash and cash equivalents               2,806.6    3,368.0    2,037.1    2,760.4    2,978.1      +6.1%      +7.9%
+  Short-term investments                  2,102.2    2,566.9    2,510.8    2,455.8    1,064.4     -49.4%     -56.7%
+  Accounts receivable, net (1)            1,259.7    1,527.3    1,595.6    1,673.2    1,721.3     +36.6%      +2.9%
+  Inventory (2)                           1,781.9    1,840.0    1,945.1    2,028.7    2,128.2     +19.4%      +4.9%
+  Prepaids and other current assets (3)     574.9      477.3      751.5      624.6      536.3      -6.7%     -14.1%
+  Total current assets                    8,525.3    9,779.5    8,840.1    9,542.7    8,428.3      -1.1%     -11.7%
+
+Property, plant, and equipment, net (4)   5,150.9    5,342.4    5,447.9    5,551.5    5,676.2     +10.2%      +2.2%
+Long-term investments                     3,523.7    3,099.2    3,431.3    3,409.3    2,757.9     -21.7%     -19.1%
+Deferred tax assets                         978.9    1,018.6      683.8      652.4      719.7     -26.5%     +10.3%
+Intangible and other assets, net (3)        824.9      848.7    1,094.7    1,140.1    1,209.2     +46.6%      +6.1%
+Goodwill (5)                                348.1      370.3      613.2      580.6      557.8     +60.2%      -3.9%
+  Total assets                           19,351.8   20,458.7   20,111.0   20,876.6   19,349.1      -0.0%      -7.3%
+
+  Memo: Total Cash, Cash Equiv & Invest   8,432.5    9,034.1    7,979.2    8,625.5    6,800.4     -19.4%     -21.2%
+  Memo: Total Cash + Short-Term Invest    4,908.8    5,934.9    4,547.9    5,216.2    4,042.5     -17.6%     -22.5%
+
+LIABILITIES AND STOCKHOLDERS' EQUITY
+Current liabilities:
+  Accounts payable                          291.2      255.1      282.5      277.2      279.5      -4.0%      +0.8%
+  Accrued compensation & employee benef.    455.5      648.4      384.5      425.7      505.9     +11.1%     +18.8%
+  Deferred revenue — current                491.1      506.7      549.4      549.4      541.2     +10.2%      -1.5%
+  Other accrued liabilities (6)             565.4      596.0      646.9      670.6    1,206.4    +113.4%     +79.9%
+  Total current liabilities               1,803.2    2,006.2    1,863.3    1,922.9    2,533.0     +40.5%     +31.7%
+
+Other long-term liabilities:
+  Income taxes payable — long-term          231.2      193.6      234.1      242.3      273.6     +18.3%     +12.9%
+  Deferred revenue — long-term               79.4       91.4      114.1      112.6      128.2     +61.5%     +13.9%
+  Other long-term liabilities               195.9      225.8      302.3      301.1      296.5     +51.4%      -1.5%
+  Total other long-term liabilities         506.5      510.8      650.5      656.0      698.3     +37.9%      +6.4%
+  Total liabilities                       2,309.7    2,517.0    2,513.8    2,578.9    3,231.3     +39.9%     +25.3%
+
+  Memo: Total Debt (Short + Long-term)        0.0        0.0        0.0        0.0        0.0        0.0%       0.0%
+  Memo: Total Deferred Revenue (8-K)        570.5      598.1      663.5      662.0      669.4     +17.3%      +1.1%
+  Memo: Remaining Perf. Obligations (RPO) 2,880.0    3,000.0    3,300.0    3,400.0    3,800.0     +31.9%     +11.8%
+
+Stockholders' equity:
+  Common stock ($0.001 par value)             0.4        0.4        0.4        0.4        0.3     -25.0%     -25.0%
+  Additional paid-in capital             10,478.8   10,768.5   11,106.3   11,325.0   11,521.1      +9.9%      +1.7%
+  Retained earnings                       6,424.0    7,011.8    6,356.5    6,837.2    4,525.1     -29.6%     -33.8%
+  Accumulated other comp. income (loss)      26.5       43.3       11.3        5.8      (60.3)       N/M        N/M
+  Total Intuitive stockholders' equity   16,929.7   17,824.0   17,474.5   18,168.4   15,986.2      -5.6%     -12.0%
+  Noncontrolling interest in JV             112.4      117.7      122.7      129.3      131.6     +17.1%      +1.8%
+  Total stockholders' equity             17,042.1   17,941.7   17,597.2   18,297.7   16,117.8      -5.4%     -11.9%
+  Total liabilities and equity           19,351.8   20,458.7   20,111.0   20,876.6   19,349.1      -0.0%      -7.3%
+  Common shares outstanding (end, M)        354.9      355.1      353.8      353.9      346.6      -2.3%      -2.1%
+
+Footnotes to Balance Sheet (10-Q Notes 4, 5, 6, 7):
+(1) Accounts Receivable Breakdown (Note 4):
+                                        30-Sep-25  31-Dec-25  31-Mar-26  30-Jun-26  30-Sep-26       YoY%       QoQ%
+    Trade accounts receivable, net        1,120.0    1,357.7    1,391.1    1,433.4    1,471.8     +31.4%      +2.7%
+    Unbilled AR and other                   164.6      196.3      237.2      268.7      278.0     +68.9%      +3.5%
+    Gross accounts receivable             1,284.6    1,554.0    1,628.3    1,702.1    1,749.8     +36.2%      +2.8%
+    Sales returns and allowances            (24.9)     (26.7)     (32.7)     (28.9)     (28.5)    +14.5%      -1.4%
+    Total accounts receivable, net        1,259.7    1,527.3    1,595.6    1,673.2    1,721.3     +36.6%      +2.9%
+    Allowance / Gross AR (%)                1.94%      1.72%      2.01%      1.70%      1.63%     -31bp       -7bp
+
+(2) Inventory Breakdown (Note 4):
+                                        30-Sep-25  31-Dec-25  31-Mar-26  30-Jun-26  30-Sep-26       YoY%       QoQ%
+    Raw materials                           531.2      561.1      591.4      608.2      652.3     +22.8%      +7.3%
+    Work-in-process (WIP)                   225.2      287.9      306.9      332.3      333.2     +48.0%      +0.3%
+    Finished goods                        1,025.5      991.0    1,046.8    1,088.2    1,142.7     +11.4%      +5.0%
+    Total inventory                       1,781.9    1,840.0    1,945.1    2,028.7    2,128.2     +19.4%      +4.9%
+    Raw Materials % of Inventory            29.8%      30.5%      30.4%      30.0%      30.6%     +84bp      +67bp
+    WIP % of Inventory                      12.6%      15.6%      15.8%      16.4%      15.7%    +302bp      -72bp
+    Finished Goods % of Inventory           57.6%      53.9%      53.8%      53.6%      53.7%    -386bp       +5bp
+
+(3) Sales-Type Lease Receivables Breakdown (Note 6):
+                                        30-Sep-25  31-Dec-25  31-Mar-26  30-Jun-26  30-Sep-26       YoY%       QoQ%
+    Gross lease receivables                 345.2      317.5      396.9      367.8      358.4      +3.8%      -2.6%
+    Unearned income                         (14.8)     (14.7)     (30.9)     (30.4)     (27.1)    +83.1%     -10.9%
+    Amortized cost subtotal                 330.4      302.8      366.0      337.4      331.3      +0.3%      -1.8%
+    Allowance for credit loss                (2.6)      (2.6)      (2.6)      (2.6)      (2.6)      0.0%       0.0%
+    Net investment in sales-type leases     327.8      300.2      363.4      334.8      328.7      +0.3%      -1.8%
+      — Short-term (in Prepaids & other)    124.2      100.9      115.5      101.5      103.7     -16.5%      +2.2%
+      — Long-term (in Intang & other)       203.6      199.3      247.9      233.3      225.0     +10.5%      -3.6%
+
+(4) Operating Lease Assets: Per FY2025 10-K Note 4, gross operating lease assets (Intuitive System Leasing) within
+    PP&E were $2,096.6M (accumulated depreciation $(725.2)M, net $1,371.4M) as of Dec 31, 2025. During 9M-2026,
+    non-cash equipment transfers (primarily operating lease systems) from Inventory to PP&E totaled $670.5M
+    (Q1-26: $207.2M, Q2-26: $212.1M, Q3-26: $251.2M vs Q3-25: $222.9M).
+(5) On March 1, 2026, ISRG acquired the da Vinci and Ion distribution businesses of ab medica, Abex, and Excelencia
+    Robótica (Italy, Spain, Portugal) for $533.1M cash (net of $32.6M receivable settlement; $15.6M returned by
+    sellers in Q3-26), adding $196.3M Goodwill and $219.4M Intangibles ($195.5M customer relationships, 6.6 yr life).
+(6) Q3-2026 Other accrued liabilities (short-term) include $463.2M litigation-related accruals (vs $6.2M at Dec 31, 2025),
+    reflecting the $450.0M antitrust class action settlement liability.
+
+================================================================================
+5. CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS — 5-QUARTER & YTD TREND
+================================================================================
+(Note: Single-quarter cash flows derived from 3M, 6M, 9M 10-Q and FY 10-K filings)
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026    9M-2025    9M-2026
+OPERATING ACTIVITIES
+  Consolidated Net income                   709.2      799.5      826.0      823.2      524.4    2,077.1    2,173.6
+  Depreciation & loss on disposal of PP&E   156.7      168.4      178.9      192.3      187.8      446.3      559.0
+  Amortization of intangibles & other        12.9       25.1       21.1       38.8       25.1       37.3       85.0
+  Accretion/amort & (gains)/losses on inv   (14.9)     (14.9)     (10.2)      (8.8)      (9.1)     (42.3)     (28.1)
+  Gain on sale of business and assets           —       (1.0)      (7.9)         —          —          —       (7.9)
+  Deferred income taxes                      88.0      (39.5)     339.3       31.0      (54.4)      58.6      315.9
+  Share-based compensation expense          203.5      203.3      209.5      209.9      212.6      584.9      632.0
+  Changes in operating assets & liab:
+    Accounts receivable                       9.9     (267.5)      25.1      (74.9)     (53.4)     (34.2)    (103.2)
+    Inventory (incl. lease build)          (316.2)    (253.0)    (266.6)    (248.0)    (307.4)    (810.4)    (822.0)
+    Prepaids and other assets              (107.1)      61.8     (269.3)      90.3       11.3     (248.9)    (167.7)
+    Accounts payable                         24.6      (39.1)      73.9      (52.5)       4.7       97.0       26.1
+    Accrued comp & employee benefits         34.7      192.9     (284.7)      55.0       80.1      (80.2)    (149.6)
+    Deferred revenue                         (1.2)      27.6       46.1       (1.4)       7.4       47.6       52.1
+    Other liabilities (incl. $450M settl)    40.9       28.9       30.7        6.1      595.0        5.2      631.8
+  Net cash provided by operating (CFO)      841.0      892.5      911.9    1,061.0    1,224.1    2,138.0    3,197.0
+
+INVESTING ACTIVITIES
+  Purchase of investments                   (99.1)    (425.0)    (911.3)    (437.8)    (111.2)    (790.9)  (1,460.3)
+  Proceeds from sales of investments            —       10.8          —        0.1    1,845.0      249.1    1,845.1
+  Proceeds from maturities of investments   605.5      380.0      582.3      523.7      267.5    1,795.5    1,373.5
+  Proceeds from sale of assets                  —          —       46.0          —          —          —       46.0
+  Purchase of PP&E (CapEx)                 (105.4)    (162.5)    (103.3)    (112.6)    (113.1)    (377.3)    (329.0)
+  Acquisition of business/IP, net               —      (12.7)    (528.2)         —        9.6       (1.2)    (518.6)
+  Net cash provided by (used in) invest.    401.0     (209.4)    (914.5)     (26.6)   1,897.8      875.2      956.7
+
+FINANCING ACTIVITIES
+  Proceeds from employee stock plans         90.0       76.6      121.8       65.6       96.4      273.7      283.8
+  Taxes paid on net share settlement        (19.7)     (13.1)    (352.3)     (13.1)     (13.1)    (406.0)    (378.5)
+  Repurchase of common stock             (1,913.3)    (201.0)  (1,123.2)    (320.3)  (2,975.7)  (2,094.3)  (4,419.2)
+  Other financing activities                    —          —          —      (20.1)      (1.2)         —      (21.3)
+  Net cash used in financing activities  (1,843.0)    (137.5)  (1,353.7)    (287.9)  (2,893.6)  (2,226.6)  (4,535.2)
+
+Effect of FX on cash & restricted cash        4.0       12.3        1.0        7.1      (11.6)       0.5       (3.5)
+Net change in cash & restricted cash       (597.0)     557.9   (1,355.3)     753.6      216.7      787.1     (385.0)
+Cash, cash equiv & restricted, beginning  3,446.5    2,849.5    3,407.4    2,052.1    2,805.7    2,062.4    3,407.4
+Cash, cash equiv & restricted, ending     2,849.5    3,407.4    2,052.1    2,805.7    3,022.4    2,849.5    3,022.4
+
+SUPPLEMENTAL CASH FLOW & FCF METRICS
+  Non-cash equip xfer Inv -> PP&E (Lease)   222.9      228.8      207.2      212.1      251.2      580.1      670.5
+  Free Cash Flow (FCF = CFO - CapEx)        735.6      730.0      808.6      948.4    1,111.0    1,760.7    2,868.0
+  SBC-Adjusted FCF (= FCF - SBC)            532.1      526.7      599.1      738.5      898.4    1,175.8    2,236.0
+  Adjusted OCF (excl. $450M unpaid settl)   841.0      892.5      911.9    1,061.0      774.1    2,138.0    2,747.0
+  Adjusted FCF (excl. $450M unpaid settl)   735.6      730.0      808.6      948.4      661.0    1,760.7    2,418.0
+
+================================================================================
+6. CORE SURGICAL ROBOTICS OPERATIONAL METRICS — 5-QUARTER TREND
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+PROCEDURE GROWTH & VOLUMES
+  Total Worldwide Procedures YoY% (dV+Ion)   ~20%       ~18%       ~17%       ~16%       ~15%     -500bp     -100bp
+  Worldwide da Vinci Procedures (000s)        797        849        847        889        906     +13.7%      +1.9%
+    — U.S. da Vinci Procedures (000s)         507        N/A        529        552        559     +10.3%      +1.3%
+    — OUS da Vinci Procedures (000s)          290        N/A        319        337        347     +19.7%      +3.0%
+  Worldwide da Vinci Procedures YoY%         ~19%       ~17%       ~16%       ~15%       ~14%     -500bp     -100bp
+    — U.S. da Vinci Procedures YoY%          ~16%       ~15%       ~14%       ~12%       ~10%     -600bp     -200bp
+    — OUS da Vinci Procedures YoY%           ~24%       ~21%       ~19%       ~20%       ~20%     -400bp        0bp
+    — OUS Benign Procedures YoY%             ~39%       ~27%       ~34%       ~37%       ~41%     +200bp     +400bp
+  Worldwide Ion Procedures (000s)            37.9       40.2       42.7       47.9       49.7     +31.1%      +3.8%
+  Worldwide Ion Procedures YoY%              ~52%       ~44%       ~39%       ~36%       ~31%   -2,100bp     -500bp
+  Worldwide SP Procedures YoY%               ~91%       ~78%       ~68%       ~61%       ~55%   -3,600bp     -600bp
+  Total Worldwide Procedures (dV+Ion, 000s) 834.9      889.2      889.7      936.9      955.7     +14.5%      +2.0%
+  da Vinci Avg System Utilization YoY%        +4%        +4%        +4%        +3%        +2%     -200bp     -100bp
+  da Vinci I&A Rev per Procedure ($)       $1,800     $1,850     $1,880     $1,830     $1,860      +3.3%      +1.6%
+
+DA VINCI SYSTEM PLACEMENTS (Units)
+  Total da Vinci System Placements            427        532        431        468        546     +27.9%     +16.7%
+  By Region:
+    — United States (U.S.)                    263        304        226        267        335     +27.4%     +25.5%
+      of which: placed at U.S. ASCs           N/A        N/A        N/A         27         18        N/A     -33.3%
+    — Outside of U.S. (OUS)                   164        228        205        201        211     +28.7%      +5.0%
+      — Europe                                 63        118        117         79        115     +82.5%     +45.6%
+      — Asia                                   60         88         62         75         78     +30.0%      +4.0%
+      — Rest of World (Other markets)          41         22         26         47         18     -56.1%     -61.7%
+  By Model:
+    — da Vinci 5 (dV5) Placements             240        303        232        246        315     +31.3%     +28.0%
+      (% of Total da Vinci Placements)      56.2%      57.0%      53.8%      52.6%      57.7%    +149bp     +513bp
+      of which: OUS dV5 Placements             12         43         40        N/A         41    +241.7%        N/A
+    — da Vinci SP Placements                   30         35         34         38         42     +40.0%     +10.5%
+    — da Vinci Xi (New) Placements            N/A        156         90         62         87        N/A     +40.3%
+    — da Vinci XiR (Refurbished) Placements   N/A        ~22         34         64         65        N/A      +1.6%
+    — da Vinci X Placements                   N/A         38         41         58         37        N/A     -36.2%
+  By Trade-in vs Net Expansion:
+    — Placements involving Trade-ins          141        146        119        144        150      +6.4%      +4.2%
+    — Trade-in % of Total Placements        33.0%      27.4%      27.6%      30.8%      27.5%    -555bp     -330bp
+    — Net Placements (Installed Base Exp.)    286        386        312        324        396     +38.5%     +22.2%
+  By Financing / Lease Arrangement:
+    — Operating Lease Placements (Total)      231        250        243        254        291     +26.0%     +14.6%
+      — Fixed-payment Operating Lease         116        100        125        123        131     +12.9%      +6.5%
+      — Usage-based Operating Lease           115        150        118        131        160     +39.1%     +22.1%
+    — Operating Lease % of Total dV Place.  54.1%      47.0%      56.4%      54.3%      53.3%     -80bp      -98bp
+    — Usage-based % of Operating Leases     49.8%      60.0%      48.6%      51.6%      55.0%    +520bp     +341bp
+    — Sales-type Lease Placements              12         12         13         10         12       0.0%     +20.0%
+  Purchased da Vinci System ASP ($M)        $1.60      $1.68      $1.70      $1.60      $1.61      +0.6%      +0.6%
+    (Note: Q3-26 XiR ASP ~$1.2M, X ASP ~$0.5M)
+
+ION ENDOLUMINAL SYSTEM PLACEMENTS (Units)
+  Total Ion System Placements                  50         42         52         55         56     +12.0%      +1.8%
+    — U.S. Ion Placements                      41         36         39         42         44      +7.3%      +4.8%
+    — OUS Ion Placements                        9          6         13         13         12     +33.3%      -7.7%
+  Ion Operating Lease Placements               17         16         34         33         26     +52.9%     -21.2%
+    — Fixed-payment Operating Lease            11          5         19         17         11       0.0%     -35.3%
+    — Usage-based Operating Lease               6         11         15         16         15    +150.0%      -6.3%
+
+GLOBAL INSTALLED BASE (Cumulative Systems)
+  da Vinci Surgical System Installed Base  10,763     11,106     11,395     11,710     12,094     +12.4%      +3.3%
+    — U.S. da Vinci Installed Base          6,214      6,364      6,477      6,615      6,807      +9.5%      +2.9%
+    — Europe da Vinci Installed Base        2,071      2,168      2,257      2,325      2,436     +17.6%      +4.8%
+    — Asia da Vinci Installed Base          1,916      1,993      2,049      2,111      2,176     +13.6%      +3.1%
+    — Rest of World Installed Base            562        581        612        659        675     +20.1%      +2.4%
+  of which: da Vinci 5 Installed Base         929      1,232     ~1,464     ~1,710      2,023    +117.8%     +18.3%
+  of which: da Vinci SP Installed Base        342        377        407        445        487     +42.4%      +9.4%
+  da Vinci Installed Base on Oper. Lease    3,115      3,210      3,315      3,425      3,555     +14.1%      +3.8%
+    — Fixed-payment Operating Lease         1,379      1,400      1,462      1,522      1,581     +14.6%      +3.9%
+    — Usage-based Operating Lease           1,736      1,810      1,853      1,903      1,974     +13.7%      +3.7%
+    — Operating Lease % of dV Inst. Base    28.9%      28.9%      29.1%      29.2%      29.4%     +45bp      +15bp
+
+  Ion Endoluminal System Installed Base       954        995      1,041      1,096      1,152     +20.8%      +5.1%
+  Ion Installed Base on Operating Lease       362        360        380        397        411     +13.5%      +3.5%
+    — Fixed-payment Operating Lease           123        110        112        110        109     -11.4%      -0.9%
+    — Usage-based Operating Lease             239        250        268        287        302     +26.4%      +5.2%
+
+  Combined Installed Base (dV + Ion)       11,717     12,101     12,436     12,806     13,246     +13.0%      +3.4%
+
+================================================================================
+7. TRAILING TWELVE MONTH (TTM) & KEY COMPUTED RATIOS (RULES 9–14, 17–18)
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+TTM FINANCIAL SUMMARY ($M)
+  TTM Revenue                             9,612.0   10,064.7   10,582.1   11,034.4   11,578.0     +20.5%      +4.9%
+  TTM GAAP Gross Profit                   6,380.2    6,642.3    7,015.1    7,357.6    7,779.5     +21.9%      +5.7%
+  TTM Non-GAAP Gross Profit               6,535.9    6,799.6    7,182.1    7,548.9    7,974.7     +22.0%      +5.6%
+  TTM GAAP Operating Income (OI)          2,816.1    2,945.5    3,222.7    3,451.2    3,284.1     +16.6%      -4.8%
+  TTM Non-GAAP Operating Income           3,617.7    3,760.4    4,069.7    4,341.1    4,634.9     +28.1%      +6.8%
+  TTM GAAP Net Income (attrib to ISRG)    2,646.9    2,856.0    2,979.1    3,138.8    2,957.2     +11.7%      -5.8%
+  TTM Non-GAAP Net Income (attrib ISRG)   3,131.3    3,240.2    3,479.8    3,684.0    3,871.3     +23.6%      +5.1%
+  TTM Operating Cash Flow (CFO / OCF)     2,960.6    3,030.5    3,360.8    3,706.4    4,089.5     +38.1%     +10.3%
+  TTM Capital Expenditures (CapEx)         (689.3)    (539.8)    (526.5)    (483.8)    (491.5)    -28.7%      +1.6%
+  TTM Free Cash Flow (FCF)                2,271.3    2,490.7    2,834.3    3,222.6    3,598.0     +58.4%     +11.6%
+  TTM Share-Based Compensation (CF)         761.9      788.2      812.5      826.2      835.3      +9.6%      +1.1%
+  TTM SBC-Adjusted FCF (= FCF - SBC)      1,509.4    1,702.5    2,021.8    2,396.4    2,762.7     +83.0%     +15.3%
+  TTM D&A (Cash Flow Statement)             619.0      677.1      727.5      794.2      837.5     +35.3%      +5.5%
+  TTM Non-GAAP Adjusted EBITDA            4,224.4    4,424.5    4,750.3    5,127.6    5,428.7     +28.5%      +5.9%
+
+KEY RATIOS & QUALITY METRICS (Q3-2026)
+  CFO / GAAP Net Income                     2.33x  ($1,224.1M / $524.4M; TTM: $4,089.5M / $2,973.1M = 1.38x)
+  CFO / Non-GAAP Net Income                 1.16x  ($1,224.1M / $1,054.5M; TTM: $4,089.5M / $3,871.3M = 1.06x)
+  Adjusted CFO (excl. $450M) / Non-GAAP NI  0.73x  ($774.1M / $1,054.5M; TTM: $3,639.5M / $3,871.3M = 0.94x)
+  DSO (Ending AR / Quarterly Rev * 90)   50.8 days (vs Q2-26: 52.1d, Q1-26: 51.8d, Q4-25: 48.0d, Q3-25: 45.3d)
+  DIO (Ending Inv / Quarterly COGS * 90) 198.6 days (vs Q2-26: 195.9d, Q1-26: 186.2d, Q4-25: 172.2d, Q3-25: 190.3d)
+  Inventory / Quarterly Revenue             69.8%  (vs Q2-26: 70.1%, Q1-26: 70.2%, Q4-25: 64.2%, Q3-25: 71.1%)
+  Accounts Receivable / Quarterly Revenue   56.5%  (vs Q2-26: 57.8%, Q1-26: 57.6%, Q4-25: 53.3%, Q3-25: 50.3%)
+  SBC % of Revenue                           7.0%  ($212.6M / $3,048.7M; TTM: $835.3M / $11,578.0M = 7.2%)
+  SBC % of FCF                              19.1%  ($212.6M / $1,111.0M; TTM: $835.3M / $3,598.0M = 23.2%)
+  Net Share Dilution Rate (YoY)            -2.82%  (Diluted shares 351.6M vs 361.8M in Q3-25; Basic -2.13%)
+  Operating Leverage (GAAP OI YoY / Rev)   -1.01x  (-22.0% / +21.7%, distorted by $450M settlement)
+  Operating Leverage (Non-GAAP OI / Rev)    1.39x  (+30.1% / +21.7%; excl. tariff refund: +27.2% / +21.7% = 1.25x)
+  CapEx / Revenue                            3.7%  ($113.1M / $3,048.7M; TTM: 4.2%)
+  CapEx / D&A                               0.53x  ($113.1M / $212.9M; incl. lease transfers $364.3M / $212.9M = 1.71x)
+  OCF / CapEx                              10.82x  ($1,224.1M / $113.1M; TTM: 8.32x)
+  RPO / TTM Revenue Coverage                0.33x  ($3,800M / $11,578.0M; covers 2.57x TTM Service Revenue $1,476.6M)
+  Goodwill + Intangibles / Total Equity      4.7%  (($557.8M + $196.7M) / $16,117.8M)
+  Invested Capital (Equity+Debt-Cash)   $13,139.7M ($16,117.8M + $0 - $2,978.1M; excl. all cash & inv: $9,317.4M)
+  ROIC (TTM GAAP NOPAT / IC)                19.9%  (TTM GAAP NOPAT $2,616.0M / $13,139.7M; vs Q3-25: 16.5%)
+  ROIC (TTM Non-GAAP NOPAT / IC)            27.7%  (TTM Non-GAAP NOPAT $3,643.0M / $13,139.7M; excl. all inv: 39.1%)
+================================================================================

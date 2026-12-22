@@ -1,0 +1,163 @@
+==============================================================================
+META PLATFORMS, INC. — Q2 FY2026 8-K Earnings Press Release Data
+==============================================================================
+Source: 8-K EX-99.1, Filed 2026-07-29
+Period: Three Months Ended June 30, 2026
+Currency: USD (In millions, except per share amounts)
+==============================================================================
+
+=== INCOME STATEMENT (GAAP) ===
+                                    Q2 2026     Q2 2025     H1 2026     H1 2025
+Revenue                             $60,801     $47,516    $117,111     $89,830
+Cost of revenue                     $11,330      $8,491     $21,549     $16,063
+Gross Profit (calc)                 $49,471     $39,025     $95,562     $73,767
+  GPM%                               81.4%       82.1%       81.6%       82.1%
+Research and development            $21,656     $12,942     $39,354     $25,092
+Marketing and sales                  $3,431      $2,979      $6,339      $5,735
+General and administrative (1)       $5,609      $2,663      $8,222      $4,943
+Total costs and expenses            $42,026     $27,075     $75,464     $51,833
+Income from operations              $18,775     $20,441     $41,647     $37,997
+  OPM%                               30.9%       43.0%       35.6%       42.3%
+Interest and other income (exp)        ($19)        $93     ($1,139)       $919
+Income before income taxes          $18,756     $20,534     $40,508     $38,916
+Provision (benefit) for income tax   $2,908      $2,197     ($2,113)     $3,935
+  ETR%                               15.5%       10.7%       -5.2%       10.1%
+Net income                          $15,848     $18,337     $42,621     $34,981
+  Net Margin%                        26.1%       38.6%       36.4%       38.9%
+EPS - Basic                          $6.23       $7.28      $16.79      $13.87
+EPS - Diluted                        $6.18       $7.14      $16.62      $13.56
+Shares - Basic                       2,543       2,518       2,538       2,522
+Shares - Diluted                     2,566       2,570       2,565       2,580
+
+Note (1): Q2 2026 G&A includes $2.40B charges related to legal proceedings.
+
+=== SEGMENT INFORMATION ===
+                                    Q2 2026     Q2 2025     H1 2026     H1 2025
+Revenue:
+  Advertising                       $59,363     $46,563    $114,387     $87,955
+  Other revenue                      $1,007        $583      $1,891      $1,093
+  Family of Apps (FoA)              $60,370     $47,146    $116,278     $89,048
+  Reality Labs (RL)                    $431        $370        $833        $782
+  Total Revenue                     $60,801     $47,516    $117,111     $89,830
+
+Income (loss) from operations:
+  Family of Apps (FoA)              $23,394     $24,971     $50,294     $46,736
+  Reality Labs (RL)                 ($4,619)    ($4,530)    ($8,647)    ($8,739)
+  Total OI                          $18,775     $20,441     $41,647     $37,997
+
+FoA OPM%                             38.8%       53.0%       43.3%       52.5%
+RL OPM%                           -1071.5%   -1224.3%    -1038.1%    -1117.9%
+
+=== BALANCE SHEET ===
+                                  Jun 30, 2026  Dec 31, 2025
+Current assets:
+  Cash and cash equivalents          $15,462     $35,873
+  Marketable securities              $74,798     $45,719
+  Accounts receivable, net           $21,752     $19,769
+  Prepaid & other current             $13,463      $7,361
+  Total current assets              $125,475    $108,722
+Non-marketable equity investments    $30,157     $27,524
+Property and equipment, net         $225,724    $176,400
+Operating lease ROU assets           $23,985     $20,404
+Goodwill                             $23,406     $24,534
+Other assets                         $21,209      $8,437
+Total assets                        $449,956    $366,021
+
+Current liabilities:
+  Accounts payable                   $15,889      $8,894
+  Operating lease liabilities, cur    $2,425      $2,213
+  Accrued exp & other current        $38,065     $30,729
+  Total current liabilities          $56,379     $41,836
+Operating lease liabilities, NC      $26,229     $22,940
+Long-term debt                       $83,664     $58,744
+Long-term income taxes               $18,326     $21,005
+Other liabilities                     $4,137      $4,253
+Total liabilities                   $188,735    $148,778
+
+Stockholders' equity:
+  Common stock & APIC               $103,981     $95,793
+  AOCI                                 ($603)       $271
+  Retained earnings                 $157,843    $121,179
+  Total stockholders' equity        $261,221    $217,243
+Total liab & equity                 $449,956    $366,021
+
+=== CASH FLOW STATEMENT ===
+                                    Q2 2026     Q2 2025     H1 2026     H1 2025
+Operating Activities:
+  Net income                        $15,848     $18,337     $42,621     $34,981
+  D&A                                $6,356      $4,342     $12,355      $8,242
+  SBC                                $7,658      $4,834     $13,690      $8,981
+  Deferred income taxes              $1,445     ($1,170)     $1,568     ($2,163)
+  Unrealized loss on equity inv        $111        $455      $1,185        $320
+  Other                                ($56)      ($280)       ($73)      ($376)
+  Δ Accounts receivable             ($4,401)    ($1,338)    ($2,273)     $1,466
+  Δ Prepaid & other current           ($807)       $326     ($3,230)       $686
+  Δ Other assets                    ($1,454)      ($190)    ($2,535)      ($242)
+  Δ Accounts payable                   $584        $460       ($354)      ($574)
+  Δ Accrued exp & other cur          $5,933     ($1,107)     $5,662     ($3,338)
+  Δ Other liabilities                  $645        $892     ($4,528)     $1,604
+  Net CFO                           $31,862     $25,561     $64,088     $49,587
+
+Investing Activities:
+  Purchases of PP&E                ($30,116)   ($16,538)   ($49,113)   ($29,479)
+  Purchases of mkt securities      ($42,615)    ($7,746)   ($75,592)   ($19,509)
+  Sales/mat of mkt securities       $24,860     $14,273     $44,036     $19,057
+  Purch of non-mkt equity inv       ($1,126)   ($15,114)    ($1,670)   ($15,214)
+  Payments for held-for-sale          ($556)      ($775)      ($674)      ($775)
+  Acquisitions                        ($101)       ($61)      ($474)       ($62)
+  Other investing                       $1          $3        $156         $14
+  Net investing                    ($49,653)   ($25,958)   ($83,331)   ($45,968)
+
+Financing Activities:
+  Taxes paid (net share settle)     ($4,281)    ($4,110)    ($8,704)    ($8,993)
+  Repurchases of Class A stock          $0    ($10,167)         $0    ($22,921)
+  Dividends & equivalents           ($1,353)    ($1,327)    ($2,699)    ($2,656)
+  Proceeds from LT debt, net       $24,910          $0     $24,910          $0
+  Principal pymt finance leases       ($962)      ($474)    ($1,805)    ($1,225)
+  Other financing                   ($2,347)       $101     ($2,288)       $323
+  Net financing                    $15,967    ($15,977)      $9,414    ($35,472)
+
+FX effect                              ($7)       $131          $0        $243
+Net decrease in cash               ($1,831)   ($16,243)    ($9,829)   ($31,610)
+
+Supplemental:
+  Cash paid for income taxes (net)   $1,458      $5,096      $1,999      $5,544
+
+=== NON-GAAP RECONCILIATION ===
+                                    Q2 2026     Q2 2025     H1 2026     H1 2025
+Revenue (GAAP)                      $60,801     $47,516    $117,111     $89,830
+FX effect on 2026 rev                 ($685)                ($2,433)
+Revenue ex-FX                       $60,116                $114,678
+GAAP Rev YoY%                          28%                     30%
+Rev ex-FX YoY%                         27%                     28%
+
+Advertising Revenue (GAAP)          $59,363     $46,563    $114,387     $87,955
+FX effect on 2026 ad rev              ($693)                ($2,428)
+Ad Rev ex-FX                        $58,670                $111,959
+GAAP Ad Rev YoY%                       27%                     30%
+Ad Rev ex-FX YoY%                      26%                     27%
+
+=== FREE CASH FLOW (Company Definition) ===
+                                    Q2 2026     Q2 2025     H1 2026     H1 2025
+CFO                                 $31,862     $25,561     $64,088     $49,587
+Purchases of PP&E                  ($30,116)   ($16,538)   ($49,113)   ($29,479)
+Principal payments on fin leases      ($962)      ($474)    ($1,805)    ($1,225)
+Free Cash Flow                         $784      $8,549     $13,170     $18,883
+
+=== KEY METRICS ===
+                                    Q2 2026     Q2 2025      YoY%
+DAP (Family daily active people)    3.60B       3.50B         3%
+Ad impressions growth                                        14%
+Avg price per ad growth                                      12%
+Headcount                           75,472      76,234        -1%
+CapEx (incl fin lease principal)   $31,078     $17,012        83%
+
+=== GUIDANCE (CFO Commentary) ===
+Q3 2026 Revenue:           $61B - $64B
+FX headwind:               ~1% to YoY growth
+FY 2026 Total Expenses:    $165B - $169B (raised lower end from prior)
+FY 2026 Operating Income:  Above 2025 OI
+FY 2026 CapEx:             $130B - $145B (narrowed from $125-145B)
+Tax Rate (remaining 2026): 15-17% (raised from 13-16%)
+
+==============================================================================

@@ -1,0 +1,15 @@
+# 📂 `PLTR/IPO_Filing` — 财报网页渲染与下载入口
+
+[⬅️ 返回 PLTR 总表](../README.md) ｜ [🏠 仓库首页](../../README.md) ｜ [🌐 阅读中心](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=PLTR)
+
+> 💡 **直接点击上方 GitHub 文件列表只会打开纯文本源码**；请点击下方表格中的 **🌐 网页渲染阅读** 查看完整排版的 HTML 财报：
+
+| 期间 | 文件名 | 大小 | 网页渲染链接与下载 |
+| :--- | :--- | :---: | :--- |
+| `-` | `S-1_A_2020-09-21_250103.htm` | 3.16 MB | **[🌐 网页渲染阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_A_2020-09-21_250103.htm)** · [⬇️ 下载原文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_A_2020-09-21_250103.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/PLTR/IPO_Filing/S-1_A_2020-09-21_250103.htm) |
+| `-` | `S-1_A_2020-09-21_249544.htm` | 3.16 MB | **[🌐 网页渲染阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_A_2020-09-21_249544.htm)** · [⬇️ 下载原文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_A_2020-09-21_249544.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/PLTR/IPO_Filing/S-1_A_2020-09-21_249544.htm) |
+| `-` | `S-1_A_2020-09-18_248369.htm` | 3.15 MB | **[🌐 网页渲染阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_A_2020-09-18_248369.htm)** · [⬇️ 下载原文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_A_2020-09-18_248369.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/PLTR/IPO_Filing/S-1_A_2020-09-18_248369.htm) |
+| `-` | `S-1_A_2020-09-14_244936.htm` | 3.08 MB | **[🌐 网页渲染阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_A_2020-09-14_244936.htm)** · [⬇️ 下载原文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_A_2020-09-14_244936.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/PLTR/IPO_Filing/S-1_A_2020-09-14_244936.htm) |
+| `-` | `S-1_A_2020-09-09_241694.htm` | 3.06 MB | **[🌐 网页渲染阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_A_2020-09-09_241694.htm)** · [⬇️ 下载原文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_A_2020-09-09_241694.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/PLTR/IPO_Filing/S-1_A_2020-09-09_241694.htm) |
+| `-` | `S-1_A_2020-09-03_239121.htm` | 3.05 MB | **[🌐 网页渲染阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_A_2020-09-03_239121.htm)** · [⬇️ 下载原文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_A_2020-09-03_239121.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/PLTR/IPO_Filing/S-1_A_2020-09-03_239121.htm) |
+| `-` | `S-1_2020-08-25_230013.htm` | 2.94 MB | **[🌐 网页渲染阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_2020-08-25_230013.htm)** · [⬇️ 下载原文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=PLTR/IPO_Filing/S-1_2020-08-25_230013.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/PLTR/IPO_Filing/S-1_2020-08-25_230013.htm) |

@@ -1,0 +1,401 @@
+######################################################################
+# ORACLE CORPORATION (ORCL) — Q3 FY2026 Earnings Press Release
+# Period: Three Months Ended February 28, 2026
+# Fiscal Year: Jun 1, 2025 – May 31, 2026
+# Source: 8-K EX-99.1 filed 2026-03-10
+# Currency: USD (In millions, except per share data)
+######################################################################
+
+======================================================================
+HIGHLIGHTS (Q3 FY2026)
+======================================================================
+
+• RPO (Remaining Performance Obligations): $553B, up 325% YoY
+• Total Revenue: $17,190M, +22% YoY (USD), +18% CC
+• Cloud Revenue (IaaS + SaaS): $8,914M, +44% YoY (USD), +41% CC
+  - Cloud Infrastructure (IaaS): $4,888M, +84% YoY (USD), +81% CC
+  - Cloud Applications (SaaS): $4,026M, +13% YoY (USD), +11% CC
+• GAAP EPS: $1.27, +24% YoY
+• Non-GAAP EPS: $1.79, +21% YoY
+• Multicloud Database Revenue: +531% YoY
+• Fusion Cloud ERP (SaaS): $1.1B, +17% YoY
+• NetSuite Cloud ERP (SaaS): $1.1B, +14% YoY
+
+Guidance Q4 FY2026:
+  - Total Revenue: +19% to +21% YoY (USD), +18% to +20% CC
+  - Cloud Revenue: +46% to +50% YoY (USD), +44% to +48% CC
+  - Non-GAAP EPS: $1.96-$2.00 (USD), +15% to +17% YoY
+
+FY2026 Guidance: Revenue $67B, CapEx $50B (unchanged)
+FY2027 Guidance: Revenue raised to $90B
+
+======================================================================
+INCOME STATEMENT — GAAP (Three Months Ended Feb 28)
+======================================================================
+
+                                           Q3 FY2026    Q3 FY2025    YoY %
+                                           ---------    ---------    -----
+REVENUES
+  Cloud                                      8,914        6,210      +44%
+  Software                                   6,119        5,926       +3%
+  Hardware                                     714          703       +2%
+  Services                                   1,443        1,291      +12%
+  ─────────────────────────────────────────────────────────────────
+  Total Revenues                            17,190       14,130      +22%
+
+OPERATING EXPENSES
+  Cloud and software                         4,776        2,882      +66%
+  Hardware                                     183          197       -7%
+  Services                                   1,133        1,116       +2%
+  Sales and marketing                        2,052        2,119       -3%
+  Research and development                   2,607        2,429       +7%
+  General and administrative                   389          390        0%
+  Amortization of intangible assets            413          548      -25%
+  Acquisition related and other                 20           28      -28%
+  Restructuring                                153           63     +142%
+  ─────────────────────────────────────────────────────────────────
+  Total Operating Expenses                  11,726        9,772      +20%
+
+OPERATING INCOME (EBIT)                      5,464        4,358      +25%
+  Operating Margin %                          31.8%        30.8%
+
+Interest Expense                            (1,180)        (892)     +32%
+Non-operating Income (Expense), net            132          (18)       NM
+
+INCOME BEFORE INCOME TAXES                   4,416        3,448      +28%
+Provision for Income Taxes                     695          512      +36%
+  Effective Tax Rate %                        15.7%        14.8%
+
+NET INCOME                                   3,721        2,936      +27%
+  Net Margin %                                21.6%        20.8%
+
+Preferred Stock Dividends                       22            —
+NET INCOME AVAILABLE TO COMMON SHAREHOLDERS  3,699        2,936      +26%
+
+EARNINGS PER SHARE (GAAP):
+  Basic                                      $1.29        $1.05      +23%
+  Diluted                                    $1.27        $1.02      +24%
+
+WEIGHTED AVERAGE SHARES:
+  Basic                                      2,874        2,799
+  Diluted                                    2,912        2,874
+
+======================================================================
+INCOME STATEMENT — NON-GAAP RECONCILIATION (Three Months Ended Feb 28)
+======================================================================
+
+                                           Q3 FY2026                Q3 FY2025
+                                       GAAP    Adj.   Non-GAAP   GAAP    Adj.   Non-GAAP
+                                       ----    ----   --------   ----    ----   --------
+Total Revenues                        17,190     —    17,190    14,130     —    14,130
+Total Operating Expenses              11,726  (1,914)  9,812     9,772  (1,837)  7,935
+
+  Non-GAAP Adjustments:
+    Stock-based compensation           1,328  (1,328)     —      1,198  (1,198)     —
+    Amortization of intangible assets    413    (413)     —        548    (548)     —
+    Acquisition related and other         20     (20)     —         28     (28)     —
+    Restructuring                        153    (153)     —         63     (63)     —
+
+OPERATING INCOME                       5,464   1,914   7,378     4,358   1,837   6,195
+  GAAP Operating Margin %               31.8%          43.0%      30.8%          43.9%
+
+Income Tax Effects                       695     412   1,107       512     542   1,054
+  Non-GAAP Tax Rate %                                   21.2%                    24.9%
+
+NET INCOME                             3,721   1,502   5,223     2,936   1,295   4,231
+NET INCOME AVAIL. TO COMMON            3,699   1,502   5,201     2,936   1,295   4,231
+  Non-GAAP Net Margin %                                30.4%                     29.9%
+
+DILUTED EPS                            $1.27           $1.79     $1.02           $1.47
+DILUTED SHARES                         2,912           2,912     2,874           2,874
+
+Non-GAAP YoY Growth:
+  Non-GAAP Revenue: +22% (USD), +18% CC
+  Non-GAAP Operating Income: +19% (USD), +14% CC
+  Non-GAAP Net Income: +23% (USD), +18% CC
+  Non-GAAP EPS: +21% (USD), +16% CC
+
+======================================================================
+SBC DETAIL BY FUNCTION (Three Months Ended Feb 28)
+======================================================================
+
+                                       Q3 FY2026    Q3 FY2025
+                                       ---------    ---------
+Cloud and software                        171          160
+Hardware                                    8            8
+Services                                   58           54
+Sales and marketing                       212          200
+Research and development                  785          675
+General and administrative                 94          101
+─────────────────────────────────────────────────
+Total SBC                               1,328        1,198     (+11% YoY)
+
+======================================================================
+BALANCE SHEET — CONDENSED CONSOLIDATED ($ in millions)
+======================================================================
+
+                                           Feb 28, 2026  May 31, 2025
+                                           ------------  ------------
+ASSETS
+Current Assets:
+  Cash and cash equivalents                  38,455        10,786
+  Marketable securities                         677           417
+  Trade receivables, net                     10,719         8,558
+  Prepaid expenses and other current assets   5,023         4,818
+  ─────────────────────────────────────────────────────────────
+  Total Current Assets                       54,874        24,579
+
+Non-Current Assets:
+  Property, plant and equipment, net         83,617        43,522
+  Intangible assets, net                      3,641         4,587
+  Goodwill                                   62,274        62,207
+  Deferred tax assets                        11,360        11,877
+  Other non-current assets                   29,474        21,589
+  ─────────────────────────────────────────────────────────────
+  Total Non-Current Assets                  190,366       143,782
+
+TOTAL ASSETS                               245,240       168,361
+
+LIABILITIES AND STOCKHOLDERS' EQUITY
+Current Liabilities:
+  Notes payable and other borrowings, current  9,887        7,271
+  Accounts payable                             9,474        5,113
+  Accrued compensation and related benefits    1,940        2,243
+  Deferred revenues                            9,881        9,387
+  Other current liabilities                    9,555        8,629
+  ─────────────────────────────────────────────────────────────
+  Total Current Liabilities                   40,737       32,643
+
+Non-Current Liabilities:
+  Notes payable and other borrowings, non-current 124,718   85,297
+  Income taxes payable                         11,402       10,269
+  Operating lease liabilities                  18,512       11,536
+  Other non-current liabilities                10,820        7,647
+  ─────────────────────────────────────────────────────────────
+  Total Non-Current Liabilities               165,452      114,749
+
+Stockholders' Equity                           39,051       20,969
+
+TOTAL LIABILITIES AND STOCKHOLDERS' EQUITY    245,240      168,361
+
+======================================================================
+CASH FLOW STATEMENT — CONDENSED CONSOLIDATED (Nine Months Ended Feb 28)
+======================================================================
+
+                                              9M FY2026    9M FY2025
+                                              ---------    ---------
+OPERATING ACTIVITIES:
+  Net income                                   12,783        9,016
+  Adjustments:
+    Depreciation                                5,208        2,715
+    Amortization of intangible assets           1,239        1,763
+    Deferred income taxes                        (295)      (1,097)
+    Stock-based compensation                    3,608        3,374
+    Gains from investments and other, net      (2,149)         422
+  Changes in operating assets and liabilities:
+    Increase in trade receivables, net         (2,201)        (312)
+    Decrease in prepaid expenses / other        1,386          603
+    Decrease in AP and other liabilities          (821)        (633)
+    Decrease in income taxes payable           (1,651)      (1,222)
+    Increase in deferred revenues                 250           35
+  ─────────────────────────────────────────────────────────────
+  Net Cash from Operating Activities           17,357       14,664
+
+INVESTING ACTIVITIES:
+  Purchases of marketable securities / investments (1,663)    (838)
+  Proceeds from sales/maturities of investments  4,857         444
+  Capital expenditures                        (39,170)     (12,135)
+  ─────────────────────────────────────────────────────────────
+  Net Cash used in Investing Activities       (35,976)     (12,529)
+
+FINANCING ACTIVITIES:
+  Proceeds from issuances of common stock       1,317          520
+  Repurchases of common stock                     (95)        (450)
+  Shares repurchased for tax withholdings        (111)        (900)
+  Proceeds from mandatory convertible preferred   4,954          —
+  Dividends paid                               (4,285)      (3,340)
+  Commercial paper and short-term, net          2,279         (396)
+  Proceeds from senior notes/term loans/borrowings 44,544    19,548
+  Repayments of senior notes/term loans/borrowings (2,193)   (9,771)
+  Other financing activities, net                (215)        (299)
+  ─────────────────────────────────────────────────────────────
+  Net Cash from Financing Activities           46,195        4,912
+
+Effect of exchange rate changes                    93          (95)
+
+Net Increase in Cash                           27,669        6,952
+Cash at Beginning of Period                    10,786       10,454
+Cash at End of Period                          38,455       17,406
+
+======================================================================
+FREE CASH FLOW — TRAILING FOUR-QUARTERS ($ in millions)
+======================================================================
+
+                    FY25-Q1  FY25-Q2  FY25-Q3  FY25-Q4  FY26-Q1  FY26-Q2  FY26-Q3
+                    ------   ------   ------   ------   ------   ------   ------
+GAAP Op. CF (T4Q)  19,126   20,287   20,745   20,821   21,534   22,296   23,514
+CapEx (T4Q)        (7,855) (10,745) (14,933) (21,215) (27,414) (35,477) (48,250)
+Free Cash Flow     11,271    9,542    5,812     (394)  (5,880) (13,181) (24,736)
+
+OCF Growth % YoY      8%      19%      14%      12%      13%      10%      13%
+FCF Growth % YoY     19%      (6%)    (53%)   (103%)   (152%)   (238%)   (526%)
+
+GAAP NI (T4Q)      10,976   11,624   12,160   12,443   12,441   15,425   16,210
+OCF as % of NI       174%     175%     171%     167%     173%     145%     145%
+FCF as % of NI       103%      82%      48%      (3%)    (47%)    (85%)   (153%)
+
+======================================================================
+REVENUE SUPPLEMENTAL — QUARTERLY TRENDS ($ in millions)
+======================================================================
+
+REVENUES BY OFFERINGS:
+                    FY25-Q1  FY25-Q2  FY25-Q3  FY25-Q4  FY25-TOT FY26-Q1  FY26-Q2  FY26-Q3  FY26-9M
+                    ------   ------   ------   ------   -------- ------   ------   ------   -------
+Cloud               5,623    5,937    6,210    6,737    24,506    7,186    7,977    8,914   24,076
+Software License      870    1,195    1,129    2,007     5,201      766      939    1,150    2,856
+Software Support    4,896    4,869    4,797    4,961    19,523    4,955    4,938    4,969   14,861
+Software            5,766    6,064    5,926    6,968    24,724    5,721    5,877    6,119   17,717
+Hardware              655      728      703      850     2,936      670      776      714    2,160
+Services            1,263    1,330    1,291    1,348     5,233    1,349    1,428    1,443    4,220
+─────────────────────────────────────────────────────────────────────────────────────────────
+Total Revenues     13,307   14,059   14,130   15,903    57,399   14,926   16,058   17,190   48,173
+
+AS REPORTED GROWTH RATES:
+Cloud                 21%      24%      23%      27%      24%      28%      34%      44%      35%
+Software               1%       0%      (4%)      3%       0%      (1%)     (3%)      3%       0%
+Hardware              (8%)     (4%)     (7%)      1%      (4%)      2%       7%       2%       4%
+Services              (9%)     (3%)     (1%)     (2%)     (4%)      7%       7%      12%       9%
+Total Revenues         7%       9%       6%      11%       8%      12%      14%      22%      16%
+
+CLOUD REVENUES BY SUB-CATEGORY:
+                    FY25-Q1  FY25-Q2  FY25-Q3  FY25-Q4  FY25-TOT FY26-Q1  FY26-Q2  FY26-Q3  FY26-9M
+Cloud Apps (SaaS)   3,469    3,503    3,558    3,742    14,272    3,839    3,898    4,026   11,762
+Cloud Infra (IaaS)  2,154    2,434    2,652    2,995    10,234    3,347    4,079    4,888   12,314
+Total Cloud         5,623    5,937    6,210    6,737    24,506    7,186    7,977    8,914   24,076
+
+Cloud Infra Growth    45%      52%      49%      52%      50%      55%      68%      84%      70%
+Cloud Apps Growth     10%      10%       9%      12%      10%      11%      11%      13%      12%
+
+GEOGRAPHIC REVENUES:
+Americas            8,372    8,933    9,000   10,034    36,339    9,662   10,467   11,361   31,490
+EMEA                3,228    3,381    3,421    3,996    14,025    3,481    3,760    3,964   11,204
+Asia Pacific        1,707    1,745    1,709    1,873     7,035    1,783    1,831    1,865    5,479
+Total Revenues     13,307   14,059   14,130   15,903    57,399   14,926   16,058   17,190   48,173
+
+======================================================================
+9M FY2026 INCOME STATEMENT (GAAP) — FOR REFERENCE
+======================================================================
+
+                                           9M FY2026    9M FY2025    YoY %
+                                           ---------    ---------    -----
+Total Revenues                              48,173       41,496      +16%
+Total Operating Expenses                    33,700       28,927      +17%
+OPERATING INCOME                            14,473       12,569      +15%
+  Operating Margin %                          30.0%        30.3%
+Interest Expense                            (3,160)      (2,600)     +22%
+Non-operating Income, net                    2,872           39        NM
+INCOME BEFORE INCOME TAXES                  14,185       10,008      +42%
+Provision for Income Taxes                   1,402          992      +41%
+NET INCOME                                  12,783        9,016      +42%
+Preferred Stock Dividends                       22            —
+NET INCOME AVAIL. TO COMMON                 12,761        9,016      +42%
+
+Diluted EPS                                  $4.38        $3.15      +39%
+Diluted Shares                               2,914        2,865
+
+Non-GAAP 9M:
+  Non-GAAP Operating Income                 20,336       17,998      +13%
+  Non-GAAP Operating Margin %                 42.2%        43.4%
+  Non-GAAP Net Income                       16,103       12,403      +30%
+  Non-GAAP EPS                               $5.52        $4.33      +27%
+
+======================================================================
+CALCULATED KEY METRICS
+======================================================================
+
+--- Profitability (Q3 FY2026 GAAP) ---
+  Gross Profit*:               12,098      (Rev 17,190 - COGS 5,092**)
+  Gross Margin %:                70.4%
+  Operating Income:              5,464
+  Operating Margin %:            31.8%
+  Net Income:                    3,721
+  Net Margin %:                  21.6%
+  EBITDA***:                     7,486      (OI 5,464 + Dep ~1,609**** + Amort 413)
+  EBITDA Margin %:               43.5%
+
+  * COGS = Cloud & Software COGS (4,776) + Hardware COGS (183) + Services COGS (1,133) - SBC in COGS (~237) = 5,092 (approximate)
+  ** Alternative view: Revenue 17,190 - Total OpEx 11,726 = OI 5,464 (OpEx includes SG&A, R&D, D&A)
+  *** Depreciation estimated: 9M Dep 5,208 ÷ 3 ≈ 1,736/quarter, but Q3 likely higher due to CapEx ramp
+  **** Using 9M depreciation prorated: 5,208/3 = 1,736; EBITDA = 5,464 + 1,736 + 413 = 7,613
+
+--- Profitability (Q3 FY2026 Non-GAAP) ---
+  Non-GAAP Operating Income:     7,378
+  Non-GAAP Operating Margin %:   42.9%
+  Non-GAAP Net Income:           5,223
+  Non-GAAP Net Margin %:         30.4%
+
+--- Balance Sheet Metrics (Feb 28, 2026) ---
+  Cash & Equivalents:           38,455
+  Total Debt:                  134,605      (ST 9,887 + LT 124,718)
+  Net Debt:                     96,150      (134,605 - 38,455)
+  Total Assets:                245,240
+  Total Equity:                 39,051
+  Working Capital:              14,137      (CA 54,874 - CL 40,737)
+  Debt/Equity:                    3.4x
+  Net Debt/Equity:                2.5x
+
+--- Cash Flow Metrics (9M FY2026) ---
+  Operating Cash Flow:          17,357
+  Capital Expenditures:        (39,170)
+  Free Cash Flow:              (21,813)     (OCF 17,357 - CapEx 39,170)
+  CapEx % of Revenue:             81.3%     (39,170 / 48,173)
+
+--- Trailing Four-Quarter Metrics (as of Q3 FY2026) ---
+  T4Q Operating Cash Flow:      23,514
+  T4Q Capital Expenditures:    (48,250)
+  T4Q Free Cash Flow:          (24,736)
+  T4Q GAAP Net Income:          16,210
+  OCF as % of NI:                145%
+  FCF as % of NI:              (153%)
+
+--- Growth (Q3 YoY) ---
+  Revenue Growth:                 +22%
+  Cloud Revenue Growth:           +44%
+  Cloud Infrastructure Growth:    +84%
+  GAAP OI Growth:                 +25%
+  GAAP NI Growth:                 +27%
+  Non-GAAP OI Growth:            +19%
+  Non-GAAP NI Growth:            +23%
+  GAAP EPS Growth:                +24%
+  Non-GAAP EPS Growth:           +21%
+
+--- Per Share ---
+  GAAP Diluted EPS:              $1.27
+  Non-GAAP Diluted EPS:         $1.79
+  Annualized GAAP EPS (×4):     $5.08
+  Annualized Non-GAAP EPS (×4): $7.16
+
+--- Annualized Run Rate ---
+  Revenue (Q3×4):               68,760
+  Cloud Revenue (Q3×4):         35,656
+  Cloud Infra Revenue (Q3×4):   19,552
+  OCF (T4Q):                    23,514
+  FCF (T4Q):                   (24,736)
+
+======================================================================
+INTANGIBLE ASSETS AMORTIZATION SCHEDULE
+======================================================================
+
+  Remainder FY2026:     $421
+  Fiscal 2027:          $729
+  Fiscal 2028:          $692
+  Fiscal 2029:          $618
+  Fiscal 2030:          $580
+  Fiscal 2031:          $375
+  Thereafter:           $226
+  ─────────────────────
+  Total Intangibles:  $3,641
+
+======================================================================
+END OF REPORT
+======================================================================

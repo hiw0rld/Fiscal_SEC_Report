@@ -1,0 +1,314 @@
+NVIDIA Corporation (NVDA) — Q3 FY2027 8-K & Supplemental Statements
+Source (primary):   8-K EX-99.1 (q3fy27pr.htm), release date 2026-11-17
+Source (secondary): 8-K EX-99.2 CFO Commentary (q3fy27cfocommentary.htm), release date 2026-11-17
+Source (tertiary):  8-K EX-99.3 Supplemental Financial Information (supplementalfinancialinfor.htm), release date 2026-11-17
+Source (governance & subsequent events):
+  - 8-K Item 5.02 filed 2026-11-12 (event 2026-11-11): Resignation of CEO Jensen Huang; appointment of Colette Kress as Interim CEO & Harvey Jones as Board Chair
+  - 13F-HR filed 2026-11-16 (period 2026-09-30): Institutional public equity holdings ($48.33B across 8 positions incl. SpaceX $19.68B, Intel $19.37B, CoreWeave $4.11B)
+  - 8-K Item 5.02 filed 2026-11-23 (event 2026-11-22): Board unanimously reinstated Jensen Huang as President, CEO & Director following U.S. government national security clearance; independent committee investigation into foreign intelligence targeting continues; Chief Compliance Officer search initiated
+Source (transcript): EarningsCall_NVDA_2027_Q3.txt (call held 2026-11-17, Colette Kress / Harvey Jones / Ian Buck / Toshiya Hari)
+Period: Three & Nine Months Ended October 25, 2026 (fiscal Q3 FY2027, 13-week quarter; Q4 FY2027 is a 14-week quarter; FY2027 is a 53-week fiscal year ending Jan 31, 2027)
+Currency: USD (in millions, except per share data; unaudited)
+Cross-verification: fiscal_data_verify.py NVDA --quarter 2027-Q3 → 4/4 math checks passed (saved to log/NVDA_FMP_Verify_2027Q3.json)
+Notes/Footnotes Status: ⚠️ 异常延迟提交 — 截至 2026-11-30 完整 Form 10-Q 仍未提交（管理层称"in the coming weeks"，打破 Q1/Q2 财报当日同步提交惯例）；本底稿已完整覆盖 EX-99.2 与 EX-99.3 补充附注，但 VIE 并表评估、AR 账龄分桶、坏账准备存量、递延收入拆分、分部营业利润、利息收支明细及采购承诺终止费待 10-Q 补齐。
+CIK: 0001045810 | Analysis date: 2026-11-30
+
+================================================================================
+== Headline Anchors (from 8-K EX-99.1 & EX-99.2 text; used to validate extraction) == [确认]
+================================================================================
+Total revenue: $115,844M ($115.8B), +103.2% YoY (USD), +20.4% QoQ
+Data Center revenue: $107.6B, +110% YoY (USD), +21% QoQ (incl. ~$20B Vera Rubin ramp; $2.4B China licensed Hopper)
+Edge Computing revenue: $8.2B, +42% YoY (USD), +14% QoQ
+GAAP gross margin: 74.8% | Non-GAAP gross margin: 74.9%
+GAAP operating income: $77,520M | Non-GAAP operating income: $77,883M
+GAAP net income: $65,287M | Non-GAAP net income: $64,870M
+GAAP diluted EPS: $2.70 | Non-GAAP diluted EPS: $2.68 | Core diluted EPS (ex-equity gains): $2.64
+Net cash provided by operating activities (OCF): $48,253M | Free cash flow (8-K official): $43,777M
+Capital returned in Q3: $28,148M ($22,122M share repurchases + $6,026M cash dividends)
+9M FY27 capital returned: $73,482M ($61,166M share repurchases + $12,316M cash dividends)
+Share repurchase authorization: +$150.0B approved Sept 2026; ~$227.3B remaining as of Oct 25, 2026
+Next quarterly dividend: $0.25/share payable Dec 23, 2026 (record date Dec 2, 2026)
+⚠️ Non-GAAP 口径说明：自 Q1 FY2027 起 NVDA 的 Non-GAAP 指标不再剔除 SBC（股份支付），历史对比期已同步重述。
+   本季 Non-GAAP OpEx 额外剔除了 $107M Legal settlement costs（法律和解费）。
+⚠️ 汇率口径说明：NVDA 全部收入以 USD 计价，不披露 CC（Constant Currency）口径，全部增速均为 USD（As Reported）。
+
+================================================================================
+== Income Statement (GAAP) — Three Months & Nine Months == [确认, EX-99.1 + EX-99.3 + FMP 三源一致]
+================================================================================
+Metric                                    | Q3 FY27  | Q2 FY27  | Q3 FY26  | YoY(USD) | QoQ(USD) | 9M FY27  | 9M FY26  | 9M YoY(USD)
+Revenue                                   | 115,844  |  96,221  |  57,006  | +103.2%  |  +20.4%  | 293,681  | 147,811  |   +98.7%
+Cost of revenue                           |  29,168  |  24,079  |  15,157  |  +92.4%  |  +21.1%  |  73,705  |  45,441  |   +62.2%
+Gross profit                              |  86,676  |  72,142  |  41,849  | +107.1%  |  +20.1%  | 219,976  | 102,370  |  +114.9%
+Research and development                  |   7,454  |   7,054  |   4,705  |  +58.4%  |   +5.7%  |  20,829  |  12,985  |   +60.4%
+Sales, general and administrative         |   1,702  |   1,354  |   1,134  |  +50.1%  |  +25.7%  |   4,356  |   3,297  |   +32.1%
+Total operating expenses                  |   9,156  |   8,408  |   5,839  |  +56.8%  |   +8.9%  |  25,185  |  16,282  |   +54.7%
+Operating income                          |  77,520  |  63,734  |  36,010  | +115.3%  |  +21.6%  | 194,791  |  86,088  |  +126.3%
+Other income, net*                        |   1,497  |   7,773  |   1,926  |  -22.3%  |  -80.7%  |  25,636  |   4,964  |  +416.4%
+Income before income tax                  |  79,017  |  71,507  |  37,936  | +108.3%  |  +10.5%  | 220,427  |  91,052  |  +142.1%
+Income tax expense                        |  13,730  |  11,819  |   6,026  | +127.8%  |  +16.2%  |  37,130  |  13,945  |  +166.3%
+Net income                                |  65,287  |  59,688  |  31,910  | +104.6%  |   +9.4%  | 183,297  |  77,107  |  +137.7%
+Basic EPS ($)                             |    2.71  |    2.47  |    1.31  | +106.9%  |   +9.7%  |    7.58  |    3.16  |  +139.9%
+Diluted EPS ($)                           |    2.70  |    2.46  |    1.30  | +107.7%  |   +9.8%  |    7.55  |    3.14  |  +140.4%
+Basic weighted-avg shares (M)             |  24,106  |  24,190  |  24,327  |   -0.9%  |   -0.3%  |  24,194  |  24,378  |    -0.8%
+Diluted weighted-avg shares (M)           |  24,186  |  24,285  |  24,483  |   -1.2%  |   -0.4%  |  24,287  |  24,542  |    -1.0%
+*注：因 Q3 10-Q 延迟提交，8-K 未单独拆分 Interest income 与 Interest expense，合并列于 Other income, net ($1,497M，其中含净股权投资收益 $1,767M，反推利息净额及其他衍生品约 -$270M；CF 表披露衍生品净亏损 $492M)。
+
+================================================================================
+== GAAP Margins & Tax Rate == [确认/推算]
+================================================================================
+Metric                          | Q3 FY27 | Q2 FY27 | Q3 FY26 | YoY Change | QoQ Change | 9M FY27 | 9M FY26
+Gross margin (GPM)              |  74.82% |  74.98% |  73.41% |   +141bp   |    -16bp   |  74.90% |  69.26%
+R&D / Revenue                   |   6.43% |   7.33% |   8.25% |   -182bp   |    -90bp   |   7.09% |   8.78%
+SG&A / Revenue                  |   1.47% |   1.41% |   1.99% |    -52bp   |     +6bp   |   1.48% |   2.23%
+Total OpEx / Revenue            |   7.90% |   8.74% |  10.24% |   -234bp   |    -84bp   |   8.58% |  11.02%
+Operating margin (OPM)          |  66.92% |  66.24% |  63.17% |   +375bp   |    +68bp   |  66.33% |  58.24%
+Pre-tax margin                  |  68.21% |  74.32% |  66.55% |   +166bp   |   -611bp   |  75.06% |  61.60%
+Net margin (GAAP)               |  56.36% |  62.03% |  55.98% |    +38bp   |   -567bp   |  62.41% |  52.17%
+Core Net margin (ex-eq gains)   |  55.10% |  55.29% |  53.98% |   +112bp   |    -19bp   |  55.20% |  50.23%
+Effective tax rate (ETR, GAAP)  |  17.38% |  16.53% |  15.88% |   +150bp   |    +85bp   |  16.84% |  15.32%
+
+================================================================================
+== Non-GAAP Reconciliation (含 SBC 重述口径) == [确认, EX-99.1 & EX-99.2]
+================================================================================
+Metric                                    | Q3 FY27  | Q2 FY27  | Q3 FY26  | 9M FY27  | 9M FY26
+GAAP cost of revenue                      |  29,168  |  24,079  |  15,157  |  73,705  |  45,441
+ - Acquisition-related and other costs(A) |     (47) |     (46) |     (48) |    (140) |    (219)
+ - Other                                  |      (1) |      —   |      —   |     (29) |      (4)
+Non-GAAP cost of revenue                  |  29,120  |  24,033  |  15,109  |  73,536  |  45,218
+Non-GAAP gross profit                     |  86,724  |  72,188  |  41,897  | 220,145  | 102,593
+Non-GAAP gross margin                     |   74.9%  |   75.0%  |   73.5%  |   75.0%  |   69.4%
+GAAP operating expenses                   |   9,156  |   8,408  |   5,839  |  25,185  |  16,282
+ - Acquisition-related and other costs(A) |    (208) |    (176) |     (39) |    (556) |    (113)
+ - Legal settlement costs                 |    (107) |      —   |      —   |    (107) |     (15)
+Non-GAAP operating expenses               |   8,841  |   8,232  |   5,800  |  24,522  |  16,154
+GAAP operating income                     |  77,520  |  63,734  |  36,010  | 194,791  |  86,088
+ + Total Non-GAAP adj. to OI              |     363  |     222  |      87  |     832  |     351
+Non-GAAP operating income                 |  77,883  |  63,956  |  36,097  | 195,623  |  86,439
+Non-GAAP operating margin                 |   67.2%  |   66.5%  |   63.3%  |   66.6%  |   58.5%
+GAAP other income, net                    |   1,497  |   7,773  |   1,926  |  25,636  |   4,964
+ - Gains from equity securities, net      |  (1,767) |  (7,771) |  (1,354) | (25,474) |  (3,426)
+ + Other (B)                              |     523  |     298  |       1  |     848  |       3
+Non-GAAP other income, net                |     253  |     300  |     573  |   1,010  |   1,541
+GAAP net income                           |  65,287  |  59,688  |  31,910  | 183,297  |  77,107
+ Total pre-tax impact of Non-GAAP adj.    |    (881) |  (7,251) |  (1,266) | (23,794) |  (3,072)
+ Income tax impact of Non-GAAP adj.       |     464  |   1,517  |     335  |   4,871  |     753
+ Tax expense from OBBBA                   |      —   |      —   |      —   |      —   |      48
+Non-GAAP net income                       |  64,870  |  53,954  |  30,979  | 164,374  |  74,836
+Non-GAAP net margin                       |   56.0%  |   56.1%  |   54.3%  |   56.0%  |   50.6%
+Non-GAAP diluted EPS ($)                  |    2.68  |    2.22  |    1.27  |    6.77  |    3.05
+Core Net Income (GAAP NI ex after-tax eq) |  63,827  |  53,201  |  30,771  | 162,114  |  74,206
+Core Diluted EPS ($)                      |    2.64  |    2.19  |    1.26  |    6.67  |    3.02
+(A) Q3 FY27 Acq-related detail: COGS $47M / R&D $193M / SG&A $15M = $255M.
+(B) Includes equity derivatives (Q3 loss $492M), equity method investments, convertible debt, dividend income, and interest expense on accrued purchase consideration.
+
+================================================================================
+== Revenue Breakdown: Market Platform, Reportable Segments & Geography == [确认, EX-99.2 & EX-99.3]
+================================================================================
+1. By Market Platform ($ in billions, EX-99.2; Q/Q & Y/Y computed from underlying $M):
+Platform                              | Q3 FY27 | Q2 FY27 | Q3 FY26 | YoY(USD) | QoQ(USD) | % of Q3 Rev
+Data Center                           | $107.6B |  $89.0B |  $51.2B |  +110%   |   +21%   |    92.9%
+  ├ Hyperscale                        |  $60.1B |  $48.7B |  $35.1B |   +71%   |   +23%   |    51.9%
+  └ AI Clouds, Industrial & Ent.(ACIE)|  $47.5B |  $40.3B |  $16.1B |  +195%   |   +18%   |    41.0%
+Edge Computing                        |   $8.2B |   $7.2B |   $5.8B |   +42%   |   +14%   |     7.1%
+Total                                 | $115.8B |  $96.2B |  $57.0B |  +103%   |   +20%   |   100.0%
+补充定量披露 (Transcript & EX-99.2):
+  - Vera Rubin 平台首季量产出货收入: 接近 $20B ("nearly $20 billion")
+  - Networking 网络业务 Q3 收入: 超过 $21B ("exceeding $21 billion")
+  - 对华受许可 Hopper 数据中心产品 Q3 收入: $2.4B（Q4 指引设为 $0，已停止出货）
+  - Frontier AI Labs 预计占本财年 Data Center 收入比例: ~15%
+
+2. By Reportable Segment ($ in billions, EX-99.2; Segment OI awaits 10-Q):
+Segment                               | Q3 FY27 | Q2 FY27 | Q3 FY26 | YoY(USD) | QoQ(USD) | % of Q3 Rev
+Compute & Networking                  | $106.0B |  $88.3B |  $50.9B |  +108%   |   +20%   |    91.5%
+Graphics                              |   $9.8B |   $7.9B |   $6.1B |   +62%   |   +25%   |     8.5%
+Total                                 | $115.8B |  $96.2B |  $57.0B |  +103%   |   +20%   |   100.0%
+
+3. By Geographic Region — Direct Customer Headquarters Location ($ in millions, EX-99.3):
+Region (Customer HQ)      | Q3 FY27 | %Rev  | Q3 FY26 | %Rev  | YoY(USD) | 9M FY27 | %9M   | 9M FY26 | %9M
+United States             |  72,899 | 62.9% |  39,177 | 68.7% |  +86.1%  | 196,742 | 67.0% |  97,759 | 66.1%
+Taiwan                    |  30,295 | 26.2% |  13,751 | 24.1% | +120.3%  |  69,286 | 23.6% |  30,301 | 20.5%
+China (incl. Hong Kong)   |  11,050 |  9.5% |   2,973 |  5.2% | +271.7%  |  23,480 |  8.0% |  16,617 | 11.2%
+Other countries           |   1,600 |  1.4% |   1,105 |  1.9% |  +44.8%  |   4,173 |  1.4% |   3,134 |  2.1%
+Total revenue             | 115,844 |100.0% |  57,006 |100.0% | +103.2%  | 293,681 |100.0% | 147,811 |100.0%
+Non-US Customer HQ Share: Q3 FY27 = 37.1% ($42,945M) vs Q3 FY26 = 31.3% ($17,829M).
+
+4. Dual Customer Concentration (EX-99.3 Page 7) [确认]:
+  - Accounts Receivable Concentration (as of Oct 25, 2026):
+      Customer A = 18% of AR ($14,586M) | Customer B = 17% of AR ($13,776M)
+      → Top 2 Direct Customers = 35% of Total AR ($28,362M)!
+  - Revenue Concentration (Q3 FY27):
+      Customer 1 = 14% ($16,218M) | Customer 2 = 11% ($12,743M) | Customer 3 = 11% ($12,743M)
+      → Top 3 Direct Customers = 36% of Q3 Revenue ($41,704M), primarily Compute & Networking.
+  - Revenue Concentration (9M FY27):
+      4 Direct Customers = 13%, 12%, 12%, 11% (Total = 48% of 9M Revenue = $140,967M).
+
+================================================================================
+== Balance Sheet & Strategic Equity / Inventory Supplements == [确认, EX-99.1 + EX-99.3]
+================================================================================
+Metric ($ in millions)                   | Oct 25 2026 | Jul 26 2026 | Jan 25 2026 | QoQ Chg | YTD Chg
+Cash and cash equivalents                |     29,089  |     22,443  |     10,605  | +29.6%  | +174.3%
+Marketable debt securities               |     24,423  |     34,143  |     39,065  | -28.5%  |  -37.5%
+Marketable equity securities             |     44,219  |     42,783  |     12,886  |  +3.4%  | +243.2%
+Accounts receivable, net                 |     81,033  |     63,059  |     38,466  | +28.5%  | +110.7%
+Inventories                              |     39,724  |     31,575  |     21,403  | +25.8%  |  +85.6%
+Prepaid expenses and other current       |      3,506  |      3,409  |      3,180  |  +2.8%  |  +10.3%
+Total current assets                     |    221,994  |    197,412  |    125,605  | +12.5%  |  +76.7%
+Property and equipment, net              |     19,227  |     14,285  |     10,383  | +34.6%  |  +85.2%
+Operating lease assets                   |      6,383  |      5,390  |      2,867  | +18.4%  | +122.6%
+Goodwill                                 |     26,451  |     21,125  |     20,832  | +25.2%  |  +27.0%
+Intangible assets, net                   |      4,056  |      2,998  |      3,306  | +35.3%  |  +22.7%
+Deferred income tax assets               |     11,383  |     12,159  |     13,258  |  -6.4%  |  -14.1%
+Non-marketable securities                |     65,528  |     51,157  |     22,251  | +28.1%  | +194.5%
+Other assets (incl. $4,669M LT lock-up)  |     17,166  |     15,746  |      8,301  |  +9.0%  | +106.8%
+Total assets                             |    372,188  |    320,272  |    206,803  | +16.2%  |  +80.0%
+Accounts payable                         |     21,074  |     15,059  |      9,812  | +39.9%  | +114.8%
+Accrued and other current liabilities    |     33,287  |     26,960  |     21,352  | +23.5%  |  +55.9%
+Short-term debt (repaid $1B in Q3)       |         —   |      1,000  |        999  | -100.0% | -100.0%
+Total current liabilities                |     54,361  |     43,019  |     32,163  | +26.4%  |  +69.0%
+Long-term debt                           |     32,371  |     32,366  |      7,469  |   0.0%  | +333.4%
+Long-term operating lease liabilities    |      5,777  |      4,985  |      2,572  | +15.9%  | +124.6%
+Other long-term liabilities              |     13,013  |     10,918  |      7,306  | +19.2%  |  +78.1%
+Total liabilities                        |    105,522  |     91,288  |     49,510  | +15.6%  | +113.1%
+Shareholders' equity                     |    266,666  |    228,984  |    157,293  | +16.5%  |  +69.5%
+Total liabilities and equity             |    372,188  |    320,272  |    206,803  | +16.2%  |  +80.0%
+
+== Supplement A: Strategic Equity & Convertible Portfolio (EX-99.3 Pages 4–5 + 13F-HR) == [确认]
+1. Publicly Held & Convertible Securities (Oct 25, 2026):
+   - Publicly held equity (Level 1): $38,372M ($33,703M in Marketable Equity + $4,669M LT lock-up through Dec 2027 in Other Assets)
+   - Publicly held equity warrants/preferred (Level 2): $10,516M (in Marketable Equity)
+   - Convertible debt securities (Level 2, FVO): $3,471M (in Marketable Debt Securities)
+   - Short-term lock-up restriction included above: $21,000M (Total restricted public = $25.7B)
+   - 13F-HR Public Holdings Snapshot (as of Sept 30, 2026, total $48.33B):
+     SpaceX $19.68B (130.47M shs) | Intel $19.37B (161.08M shs) | CoreWeave $4.11B (47.21M shs) |
+     Coherent $2.24B (7.79M shs) | Synopsys $1.89B (4.35M shs) | Nokia $0.74B | Nebius $0.28B | Generate Bio $0.01B
+2. Non-Marketable Private Equity Rollforward (EX-99.3 Page 5):
+   - Beginning balance (Jul 26 / Jan 25): Q3 $47,898M | 9M $22,251M
+   - Net additions:                       Q3 +$15,431M | 9M +$46,436M
+   - Unrealized gains:                    Q3   +$804M | 9M  +$8,308M
+   - Reclassifications (to public/M&A):   Q3   -$637M | 9M -$13,349M
+   - Impairments & unrealized losses:     Q3 -$1,846M | 9M  -$1,996M  ⚠️ (Q3 单季集中爆出 $1.85B 减值/亏损)
+   - Ending Non-marketable Equity:        $61,650M (plus $3,878M other non-marketable securities = $65,528M BS line)
+   - Total Combined Equity/Strategic Book: $44,219M (Mkt Eq) + $4,669M (LT Lock-up) + $65,528M (Non-mkt) = $114,416M ($109,747M on headline BS lines)
+
+== Supplement B: Inventory Components & Obsolescence Provisions (EX-99.3 Page 6) == [确认]
+Component ($M)            | Oct 25 2026 | Jul 26 2026 | Jan 25 2026 | QoQ Chg | YTD Chg | % of Total
+Raw materials             |     15,802  |     11,341  |      3,807  | +39.3%  | +315.1% |   39.8%
+Work in process (WIP)     |     17,767  |     13,377  |      8,822  | +32.8%  | +101.4% |   44.7%
+Finished goods            |      6,155  |      6,857  |      8,774  | -10.2%  |  -29.8% |   15.5%
+Total inventories         |     39,724  |     31,575  |     21,403  | +25.8%  |  +85.6% |  100.0%
+Inventory Provisions (charged to COGS):
+  - Q3 FY27: $680M vs Q3 FY26 $378M (+79.9% YoY; 1.71% of ending inventory vs 1.91% in Q3 FY26)
+  - 9M FY27: $2,300M vs 9M FY26 $3,600M (-36.1% YoY, 尽管期末存货同比翻倍 +100.8% [注: 9M FY26 含 H20 专项计提])
+
+================================================================================
+== Cash Flow Statement — Three Months & Nine Months == [确认, EX-99.1 + EX-99.3]
+================================================================================
+Metric ($ in millions)                           | Q3 FY27  | Q2 FY27  | Q3 FY26  | 9M FY27  | 9M FY26
+Net income                                       |  65,287  |  59,688  |  31,910  | 183,297  |  77,107
+ + Stock-based compensation expense              |   2,088  |   2,027  |   1,655  |   6,042  |   4,753
+ + Depreciation and amortization                 |   1,254  |   1,127  |     752  |   3,378  |   2,031
+ + Deferred income taxes                         |     676  |    (602) |     124  |   1,658  |  (2,035)
+ + Losses from derivatives, net                  |     492  |      —   |      —   |     829  |      —
+ - Gains from equity securities, net             |  (1,767) |  (7,771) |  (1,354) | (25,474) |  (3,426)
+ + Other                                         |    (183) |     315  |     (80) |    (298) |    (276)
+ Δ Accounts receivable                           | (18,052) | (22,346) |  (5,583) | (42,642) | (10,325)
+ Δ Inventories                                   |  (8,148) |  (5,784) |  (4,823) | (18,352) |  (9,703)
+ Δ Prepaid expenses and other assets             |  (1,366) |  (5,497) |     (89) |  (7,846) |     857
+ Δ Accounts payable                              |   4,424  |   1,915  |    (223) |   8,550  |   2,032
+ Δ Accrued and other current liabilities         |   1,651  |     252  |   1,129  |   9,666  |   4,204
+ Δ Other long-term liabilities                   |   1,897  |     753  |     332  |   3,867  |   1,311
+Net cash provided by operating activities (OCF)  |  48,253  |  24,077  |  23,750  | 122,675  |  66,530
+ Proceeds from sales/maturities of debt sec.     |  21,258  |  24,592  |   2,728  |  47,821  |   9,467
+ Proceeds from sales of equity securities        |   2,253  |   7,215  |       2  |   9,493  |      72
+ Purchases of equity securities                  | (15,696) | (15,822) |  (3,706) | (58,100) |  (4,952)
+ Purchases of debt securities                    | (11,414) | (21,777) |  (5,718) | (33,191) | (19,826)
+ Purchases related to PP&E and intangibles(CapEx)|  (4,422) |  (2,677) |  (1,637) |  (8,856) |  (4,758)
+ Acquisitions, net of cash acquired & other      |  (2,718) |    (226) |    (694) |  (3,031) |  (1,370)
+Net cash used in investing activities            | (10,739) |  (8,695) |  (9,025) | (45,864) | (21,367)
+ Proceeds related to issuance of debt, net       |      —   |  24,896  |      —   |  24,896  |      —
+ Proceeds related to employee stock plans        |     279  |      —   |     274  |     795  |     643
+ Payments related to repurchases of common stock | (22,122) | (19,732) | (12,456) | (61,166) | (36,271)
+ Dividends paid                                  |  (6,026) |  (6,047) |    (243) | (12,316) |    (732)
+ Payments related to employee stock plan taxes   |  (1,707) |  (2,311) |  (2,429) |  (6,238) |  (5,809)
+ Groq, Inc.                                      |      —   |      —   |      —   |  (2,944) |      —
+ Repayment of debt                               |  (1,000) |      —   |      —   |  (1,000) |      —
+ Principal payments on PP&E and intangibles      |     (54) |     (59) |     (24) |    (147) |     (97)
+ Other financing                                 |    (238) |      —   |      —   |    (207) |      —
+Net cash used in financing activities            | (30,868) |  (3,253) | (14,878) | (58,327) | (42,266)
+Change in cash and cash equivalents              |   6,646  |  12,129  |    (153) |  18,484  |   2,897
+Ending cash and cash equivalents                 |  29,089  |  22,443  |  11,486  |  29,089  |  11,486
+Free Cash Flow (8-K official: OCF - CapEx - Prin)|  43,777  |  21,341  |  22,089  | 113,672  |  61,675
+
+================================================================================
+== 5-Layer Off-Balance-Sheet Commitments & Contingent Guarantees (EX-99.2) == [确认]
+================================================================================
+Category ($ in billions)                    | Rem. FY27 | FY28 | FY29 | FY30 | FY31 | FY32+ | Oct 25 Total | Jul 26 Total | QoQ Chg
+1. Supply and capacity (prim. memory/wafers)|       $69 | $203 |  $92 |  $10 |   $8 |    $8 |        $390B |        $279B |  +39.8%
+2. Data center leases not commenced (≤20yr) |         — |    1 |    2 |    4 |    4 |    63 |         $74B |        ~$49B |  +51.0%
+3. Cloud service agreements                 |         2 |    7 |    7 |    6 |    4 |     2 |         $28B |        ~$25B |  +12.0%
+4. Equity investment commitments            |         5 |   11 |    2 |    2 |    — |     — |         $20B |         $10B | +100.0%
+5. Capital expenditures commitments         |         6 |    — |    — |    — |    — |     — |          $6B |          $3B | +100.0%
+Subtotal Planned Commitments                |      $82B |$222B |$103B | $22B | $16B |  $73B |        $518B |        $366B |  +41.5%
+6. Additional: Contingent Neocloud Backstops|         — |   $6 |   $7 |   $6 |   $5 |    $8 |         $32B |         $56B*|  -42.9%
+7. Maximum Contingent Guarantees:
+   ├ SB Energy PORTS-Pike (OpenAI 4.25GW)   |                                               |       $105.0B|       $105.0B|    0.0%
+   ├ Power and systems credit support       |                                               |         $9.5B|            — |     NEW
+   └ Neocloud land, power & shell guarantees|                                               |         $3.5B|         $3.5B|    0.0%
+Subtotal Maximum Guarantees                 |                                               |       $118.0B|       $108.5B|   +8.8%
+GRAND TOTAL OFF-BS COMMITMENTS & GUARANTEES |                                               |       $668.0B|       $530.5B|  +25.9%
+*注: Q2 披露附加承诺 $56B 含尚未拆出的其他项目；本季重命名并单独列示 Neocloud agreements $32B，同时新增 $9.5B 电力/系统信贷担保及 PORTS-Pike 额外 ~3.8GW 增信期权。
+全口径表外承诺与担保倍数 ($668.0B):
+  - ÷ TTM Revenue ($361.81B)           = 1.85x 🔴 (>1.0x 高危阈值)
+  - ÷ Q3 Annualized Revenue ($463.38B) = 1.44x 🔴
+  - ÷ Shareholders' Equity ($266.67B)  = 2.50x 🔴
+  - FY2028 单年计划承诺到期墙          = $222.0B (占计划承诺总额 42.9%) 🔴
+
+================================================================================
+== Q4 FY2027 Guidance & 14-Week Calendar Buffer Normalization (Rule 1b) == [确认/推算]
+================================================================================
+Item                                 | Reported Q4 Outlook (14 Weeks) | 13-Week Normalized (×13/14) | True Weekly Run-Rate vs Q3
+Revenue                              | $130.0B ± 3% ($126.1B–$133.9B) | $120.71B ($117.09B–$124.34B)| +4.20% QoQ (vs Reported +12.22%!)
+China DC Compute Assumed             | $0.0B (vs $2.4B shipped in Q3) | $0.0B                       | Ex-China 13w-adj QoQ = +6.41%
+GAAP / Non-GAAP Gross Margin         | 71.0% – 72.0% (mid 71.5%)      | 71.5%                       | -332bp GAAP / -340bp Non-GAAP QoQ
+GAAP / Non-GAAP OpEx                 | ~$11.0B / ~$10.7B              | ~$10.21B / ~$9.94B          | +11.6% / +12.4% 13w-adj QoQ
+Implied Non-GAAP Operating Income    | ~$82.25B (OPM 63.3%)           | ~$76.38B (OPM 63.3%)        | -1.9% 13w-adj QoQ (-390bp OPM!)
+Implied Non-GAAP Diluted EPS         | ~$2.84/sh                      | ~$2.64/sh (Ann ×52/14=$10.55)| -1.5% 13w-adj QoQ (vs Rep +6.0%)
+FY2028 Management Outlook            | Revenue YoY ~+75% (up from +70% off $423.7B FY27E → ~$741.4B, ΔRev +$317.8B!); GM 72%–73% (below 75% peak)
+
+================================================================================
+== Key Ratios & Forensic Metrics Summary == [推算, verified]
+================================================================================
+Metric                                      | Q3 FY27  | Q2 FY27  | Q3 FY26  | 9M FY27  | 9M FY26
+CFO / GAAP Net Income                       |   0.74x  |   0.40x  |   0.74x  |   0.67x  |   0.86x
+CFO / Non-GAAP Net Income                   |   0.74x  |   0.45x  |   0.77x  |   0.75x  |   0.89x
+FCF / GAAP Net Income (%)                   |   67.1%  |   35.8%  |   69.2%  |   62.0%  |   80.0%  (-18.0pp YoY 🔴)
+FCF / Non-GAAP Net Income (%)               |   67.5%  |   39.6%  |   71.3%  |   69.2%  |   82.4%  (-13.3pp YoY 🔴)
+CF Working Capital Drain (ΔAR + ΔInv, $M)   | (26,200) | (28,130) | (10,406) | (60,994) | (20,028) (3.05x YoY 🔴)
+DSO (91-day basis, days; CFO cited 64d)     |   63.7d  |   59.6d  |   53.3d  |     —    |     —
+Excess AR YoY / QoQ ($M)                    | +13,178  |  +9,792  |     —    |     —    |     —    (QoQ Excess +$5,114M)
+DIO (91-day ending basis, days)             |  123.9d  |  119.3d  |  118.8d  |     —    |     —
+AR / Quarterly Revenue (%)                  |   70.0%  |   65.5%  |   58.6%  |     —    |     —
+Inventory / Quarterly Revenue (%)           |   34.3%  |   32.8%  |   34.7%  |     —    |     —
+SBC / Revenue (%)                           |    1.8%  |    2.1%  |    2.9%  |    2.1%  |    3.2%
+SBC / FCF (%)                               |    4.8%  |    9.5%  |    7.5%  |    5.3%  |    7.7%
+Operating Leverage (OI YoY% / Rev YoY%)     |   1.12x  |   1.17x  |   1.20x  |   1.28x  |     —
+CapEx / D&A                                 |   3.53x  |   2.38x  |   2.18x  |   2.62x  |   2.34x
+ROIC (Annualized NOPAT / Ending IC)         |   94.9%  |   88.7%  |   96.8%  |     —    |     —
+Incremental ROIC (YoY ΔNOPAT_ann / ΔIC)     |   87.6%  |   81.5%  |     —    |     —    |     —
+Financial Debt ($32,371M) / TTM Op. EBITDA  |   0.13x  |   0.17x  |   0.07x  |     —    |     —
+Total Debt incl. LT Lease / TTM Op. EBITDA  |   0.16x  |   0.19x  |   0.09x  |     —    |     —
+Goodwill + Intangibles / Equity (%)         |   11.4%  |   10.5%  |   20.3%  |     —    |     —
+Net Cash (Cash+MDS $53,512M - Debt $32,371M)| +21,141  | +23,220  | +48,253  |     —    |     —
+
+================================================================================
+== Math Self-Consistency & FMP Cross-Verification == [确认]
+================================================================================
+1. Revenue - COGS = Gross Profit: 115,844 - 29,168 = 86,676 vs 86,676 (0.00% diff ✅)
+2. Gross Profit - (R&D + SG&A) = OI: 86,676 - (7,454 + 1,702) = 77,520 vs 77,520 (0.00% diff ✅)
+3. Diluted EPS × Diluted Shares ≈ NI: $2.70 × 24,186 = 65,302 vs 65,287 (+0.02% rounding ✅)
+4. OCF - CapEx - Principal PP&E = Official FCF: 48,253 - 4,422 - 54 = 43,777 vs 43,777 (0.00% diff ✅)
+5. BS Assets = Liabilities + Equity: 372,188 = 105,522 + 266,666 = 372,188 (0.00% diff ✅)
+6. FMP Cross-Check (NVDA_FMP_Verify_2027Q3.json):
+   - IS (Rev, COGS, GP, R&D, SG&A, OI, NI, EPS, Shares, D&A): 100% exact match ✅
+   - CF (OCF 48,253, CapEx 4,422, SBC 2,088): 100% exact match; FMP FCF ($43,831M) omits $54M financing principal payment on PP&E, so 8-K official FCF ($43,777M) is used ✅
+   - BS (Cash 29,089, AR 81,033, Inv 39,724, Goodwill 26,451, Intangibles 4,056, Equity 266,666): 100% exact match; FMP Short-term Investments ($68,642M) = Marketable Debt ($24,423M) + Marketable Equity ($44,219M); FMP Total Debt ($38,148M) = LT Debt ($32,371M) + LT Operating Lease Liabilities ($5,777M) ✅

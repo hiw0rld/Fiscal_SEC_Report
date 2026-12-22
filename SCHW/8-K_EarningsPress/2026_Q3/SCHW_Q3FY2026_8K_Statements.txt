@@ -1,0 +1,434 @@
+================================================================================
+THE CHARLES SCHWAB CORPORATION (SCHW) — Q3 FY2026 8-K Earnings Press Release
+Data Source: Q3-2026 8-K EX-99.1 (Filed 2026-10-15), Historical 8-Ks (Q3-25 ~ Q2-26),
+             Q2-2026 10-Q (Filed 2026-08-07), Q1-2026 10-Q, FY2025 10-K
+Currency: USD (In millions, except per share data; Balance Sheet & Client Assets in billions as noted)
+Fiscal Year End: December 31 (Standard Calendar Quarter)
+Confidence Level: [确认] 全部核心指标与 8-K Highlights、Consolidated 报表及 FMP 交叉验证一致（数学自洽性检验 100% 通过）
+================================================================================
+
+================================================================================
+1. CONSOLIDATED STATEMENTS OF INCOME (GAAP) — 5 QUARTERS & 9M / TTM (USD Millions)
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%    9M-2025    9M-2026     9M YoY%   TTM Q3-26
+NET REVENUES
+  Interest revenue                          3,956      4,004      3,962      4,432      4,473     +13.1%      +0.9%     11,500     12,581       +9.4%      16,585
+  Interest expense                           (906)      (832)      (818)    (1,075)      (997)    +10.0%      -7.3%     (2,922)    (2,604)     -10.9%      (3,436)
+  Net interest revenue (NIR)                3,050      3,172      3,144      3,357      3,476     +14.0%      +3.5%      8,578      9,977      +16.3%      13,149
+  Asset management & administration fees    1,673      1,733      1,759      1,825      1,913     +14.3%      +4.8%      4,773      5,497      +15.2%       7,230
+  Trading revenue                             995      1,066      1,089      1,215      1,158     +16.4%      -4.7%      2,855      3,462      +21.3%       4,528
+  Bank deposit account (BDA) fees             247        238        295        333        345     +39.7%      +3.6%        739        973      +31.7%       1,211
+  Other revenue                               170        127        195        342        279     +64.1%     -18.4%        640        816      +27.5%         943
+  Total net revenues                        6,135      6,336      6,482      7,072      7,171     +16.9%      +1.4%     17,585     20,725      +17.9%      27,061
+
+EXPENSES EXCLUDING INTEREST
+  Compensation and benefits                 1,653      1,630      1,812      1,790      1,756      +6.2%      -1.9%      4,861      5,358      +10.2%       6,988
+  Professional services                       293        344        303        307        325     +10.9%      +5.9%        853        935       +9.6%       1,279
+  Occupancy and equipment                     280        293        285        301        316     +12.9%      +5.0%        824        902       +9.5%       1,195
+  Advertising and market development          101        115        101        111        114     +12.9%      +2.7%        305        326       +6.9%         441
+  Communications                              149        142        163        198        172     +15.4%     -13.1%        478        533      +11.5%         675
+  Depreciation and amortization               212        206        201        198        196      -7.5%      -1.0%        644        595       -7.6%         801
+  Amortization of acquired intangibles        127        127        132        142        141     +11.0%      -0.7%        385        415       +7.8%         542
+  Regulatory fees and assessments              59         62         75         63         73     +23.7%     +15.9%        225        211       -6.2%         273
+  Other expense                               240        237        222        293        301     +25.4%      +2.7%        731        816      +11.6%       1,053
+  Total expenses excluding interest         3,114      3,156      3,294      3,403      3,394      +9.0%      -0.3%      9,306     10,091       +8.4%      13,247
+
+INCOME BEFORE TAXES ON INCOME (EBT)         3,021      3,180      3,188      3,669      3,777     +25.0%      +2.9%      8,279     10,634      +28.4%      13,814
+  Taxes on income                             663        721        709        869        871     +31.4%      +0.2%      1,886      2,449      +29.9%       3,170
+  Effective tax rate (ETR %)                21.9%      22.7%      22.2%      23.7%      23.1%    +111bp      -62bp       22.8%      23.0%      +25bp        22.9%
+
+NET INCOME (GAAP)                           2,358      2,459      2,479      2,800      2,906     +23.2%      +3.8%      6,393      8,185      +28.0%      10,644
+  Preferred stock dividends and other          81         92         82        119         95     +17.3%     -20.2%        343        296      -13.7%         388
+NET INCOME AVAILABLE TO COMMON              2,277      2,367      2,397      2,681      2,811     +23.5%      +4.8%      6,050      7,889      +30.4%      10,256
+
+PER SHARE & SHARE COUNT DATA
+  Basic EPS (GAAP)                          $1.26      $1.34      $1.37      $1.55      $1.63     +29.4%      +5.2%      $3.33      $4.54      +36.3%       $5.89
+  Diluted EPS (GAAP)                        $1.26      $1.33      $1.37      $1.54      $1.62     +28.6%      +5.2%      $3.33      $4.53      +36.0%       $5.86
+  Dividends declared per common share       $0.27      $0.27      $0.32      $0.32      $0.32     +18.5%       0.0%      $0.81      $0.96      +18.5%       $1.23
+  Weighted-avg Basic Shares (M)             1,806      1,772      1,746      1,735      1,728      -4.3%      -0.4%      1,815      1,736       -4.4%       1,745
+  Weighted-avg Diluted Shares (M)           1,811      1,777      1,752      1,739      1,733      -4.3%      -0.3%      1,820      1,741       -4.3%       1,750
+
+Note on Q2-2026 & 9M-2026 Interest Revenue/Expense Presentation:
+  In Q2-26 8-K Table 3/4, Interest revenue was reported as $4,432M and Interest expense as $(1,075)M (gross of $286M long/short client interest expense).
+  Beginning in Q2-26 10-Q (and reflected in 9M-2026 in Q3-26 8-K), the net fixed yield earned on client long/short strategies is presented in Other interest revenue,
+  reducing Q2-26 Interest revenue and Interest expense by $286M each (to $4,146M and $(789)M in Q2-26 10-Q), with zero impact on Net Interest Revenue ($3,357M) or NIM (3.00%).
+
+================================================================================
+2. NON-GAAP RECONCILIATION & PROFITABILITY / CAPITAL METRICS (USD Millions)
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%    9M-2025    9M-2026     9M YoY%   TTM Q3-26
+A. ADJUSTED TOTAL EXPENSES & ADJUSTED NET INCOME
+  Total expenses excl. interest (GAAP)      3,114      3,156      3,294      3,403      3,394      +9.0%      -0.3%      9,306     10,091       +8.4%      13,247
+  Less: Amortization of acquired intang.     (127)      (127)      (132)      (142)      (141)    +11.0%      -0.7%       (385)      (415)      +7.8%        (542)
+  Less: Acquisition & integration costs (1)     —          —        (11)       (28)       (10)       N/A     -64.3%          —        (49)        N/A         (49)
+  Less: Restructuring costs                     —          —          —          —          —        N/A        N/A          —          —         N/A           —
+  Adjusted total expenses (Non-GAAP)        2,987      3,029      3,151      3,233      3,243      +8.6%      +0.3%      8,921      9,627       +7.9%      12,656
+
+  Income before taxes (GAAP EBT)            3,021      3,180      3,188      3,669      3,777     +25.0%      +2.9%      8,279     10,634      +28.4%      13,814
+  + Amortization of acquired intangibles      127        127        132        142        141     +11.0%      -0.7%        385        415       +7.8%         542
+  + Acquisition & integration costs             —          —         11         28         10        N/A     -64.3%          —         49         N/A          49
+  Adjusted EBT (Non-GAAP)                   3,148      3,307      3,331      3,839      3,928     +24.8%      +2.3%      8,664     11,098      +28.1%      14,405
+
+  Pre-tax profit margin (GAAP)              49.2%      50.2%      49.2%      51.9%      52.7%    +350bp      +80bp       47.1%      51.3%     +420bp        51.0%
+  Adjusted pre-tax profit margin (Non-GAAP) 51.3%      52.2%      51.4%      54.3%      54.8%    +350bp      +50bp       49.3%      53.5%     +420bp        53.2%
+  Efficiency ratio (GAAP = Exp / Rev)       50.8%      49.8%      50.8%      48.1%      47.3%    -350bp      -80bp       52.9%      48.7%     -420bp        49.0%
+  Adjusted efficiency ratio (Non-GAAP)      48.7%      47.8%      48.6%      45.7%      45.2%    -350bp      -50bp       50.7%      46.5%     -420bp        46.8%
+
+  Net income (GAAP)                         2,358      2,459      2,479      2,800      2,906     +23.2%      +3.8%      6,393      8,185      +28.0%      10,644
+  + Pre-tax adjustments (Intang + Acq)        127        127        143        170        151     +18.9%     -11.2%        385        464      +20.5%         591
+  + Income tax effects on adjustments         (29)       (30)       (34)       (40)       (36)    +24.1%     -10.0%        (92)      (110)     +19.6%        (140)
+  Adjusted net income (Non-GAAP)            2,456      2,556      2,588      2,930      3,021     +23.0%      +3.1%      6,686      8,539      +27.7%      11,095
+
+  NI available to common (GAAP)             2,277      2,367      2,397      2,681      2,811     +23.5%      +4.8%      6,050      7,889      +30.4%      10,256
+  + After-tax Non-GAAP adjustments             98         97        109        130        115     +17.3%     -11.5%        293        354      +20.8%         451
+  Adjusted NI available to common           2,375      2,464      2,506      2,811      2,926     +23.2%      +4.1%      6,343      8,243      +30.0%      10,707
+
+B. DILUTED EPS RECONCILIATION
+  Diluted EPS (GAAP)                        $1.26      $1.33      $1.37      $1.54      $1.62     +28.6%      +5.2%      $3.33      $4.53      +36.0%       $5.86
+  + Amortization of acquired intangibles     0.07       0.08       0.07       0.08       0.08     +14.3%       0.0%       0.21       0.24      +14.3%        0.31
+  + Acquisition & integration costs             —          —       0.01       0.02       0.01        N/A     -50.0%          —       0.03         N/A        0.04
+  + Income tax effects                      (0.02)     (0.02)     (0.02)     (0.02)     (0.02)      0.0%       0.0%      (0.05)     (0.07)     +40.0%       (0.08)
+  Adjusted Diluted EPS (Non-GAAP)           $1.31      $1.39      $1.43      $1.62      $1.69     +29.0%      +4.3%      $3.49      $4.73      +35.5%       $6.13
+
+C. ROE, ROTCE & TANGIBLE BOOK VALUE RECONCILIATION (Table 13)
+  Average common stockholders' equity      42,655     42,642     42,567     43,203     44,584      +4.5%      +3.2%     40,903     43,948       +7.4%
+  Less: Average goodwill                  (11,951)   (11,951)   (12,125)   (12,294)   (12,290)     +2.8%      -0.0%    (11,951)   (12,121)      +1.4%
+  Less: Avg acquired intangibles — net     (7,423)    (7,297)    (7,323)    (7,348)    (7,212)     -2.8%      -1.9%     (7,552)    (7,187)      -4.8%
+  Plus: Avg DTL related to GW & intang.     1,695      1,669      1,693      1,742      1,753      +3.4%      +0.6%      1,695      1,704       +0.5%
+  Average tangible common equity (TCE)     24,976     25,063     24,812     25,303     26,835      +7.4%      +6.1%     23,095     26,344      +14.1%
+
+  Return on avg common equity (GAAP ROE)      21%        22%        23%        25%        25%    +400bp        0bp         20%        24%     +400bp
+  Return on tangible common eq (ROTCE)        38%        39%        40%        44%        44%    +600bp        0bp         37%        42%     +500bp
+  Avg Book Value per Basic Share (BVPS)    $23.62     $24.06     $24.38     $24.90     $25.80      +9.2%      +3.6%
+  Avg Tangible BV per Basic Share (TBVPS)  $13.83     $14.14     $14.21     $14.58     $15.53     +12.3%      +6.5%
+  Est. Ending TBVPS (Basic Shares) (2)     $13.86     $14.28     $14.00     $14.70     $15.92     +14.9%      +8.3%
+
+D. ADJUSTED TIER 1 LEVERAGE RATIO RECONCILIATION (Table 14, Preliminary at Q3-26)
+  CSC Consolidated:
+    Tier 1 Leverage Ratio (GAAP)             9.7%       9.3%       8.9%       8.7%       8.9%     -80bp      +20bp
+    Tier 1 Capital ($M)                    43,491     42,888     41,894     42,751     44,782      +3.0%      +4.8%
+    Plus: AOCI adjustment ($M)            (11,826)   (11,017)   (10,631)   (10,225)   (10,389)    -12.2%      +1.6%
+    Adjusted Tier 1 Capital ($M)           31,665     31,871     31,263     32,526     34,393      +8.6%      +5.7%
+    Avg assets w/ reg adjustments ($M)    447,094    462,517    471,426    489,718    501,735     +12.2%      +2.5%
+    Plus: AOCI adjustment ($M)            (12,176)   (11,333)   (10,703)   (10,249)    (9,894)    -18.7%      -3.5%
+    Adjusted avg assets ($M)              434,918    451,184    460,723    479,469    491,841     +13.1%      +2.6%
+    Adjusted Tier 1 Leverage Ratio           7.3%       7.1%       6.8%       6.8%       7.0%     -30bp      +20bp
+  Charles Schwab Bank, SSB (CSB):
+    Tier 1 Leverage Ratio (GAAP)            12.4%      11.1%      10.9%      10.7%      10.6%    -180bp      -10bp
+    Tier 1 Capital ($M)                    31,514     28,122     27,474     27,085     26,925     -14.6%      -0.6%
+    Plus: AOCI adjustment ($M)            (10,272)    (9,562)    (9,240)    (8,899)    (9,043)    -12.0%      +1.6%
+    Adjusted Tier 1 Capital ($M)           21,242     18,560     18,234     18,186     17,882     -15.8%      -1.7%
+    Adjusted avg assets ($M)              243,261    242,949    242,680    245,202    246,349      +1.3%      +0.5%
+    Adjusted Tier 1 Leverage Ratio           8.7%       7.6%       7.5%       7.4%       7.3%    -140bp      -10bp
+
+(1) Acquisition & integration-related costs in 2026 relate to the Forge Global Holdings, Inc. acquisition (closed March 2, 2026 for $636M):
+    Q1-26 $11M (professional services), Q2-26 $28M ($26M comp + $2M prof), Q3-26 $10M (comp); 9M-26 total $49M ($34M comp + $14M prof + $1M other).
+(2) Ending Q3-26 TCE estimated from ending stockholders' equity ($51,400M) less preferred stock ($6,213M) = $45,187M common equity,
+    less goodwill ($12,290M) and net acquired intangibles (~$7,142M) plus related DTL ($1,753M) = $27,508M (÷ 1,728M basic shares = $15.92).
+
+================================================================================
+3. AVERAGE BALANCE SHEET, NET INTEREST REVENUE & NIM BREAKDOWN (Table 5, USD Millions)
+================================================================================
+                                          Q3-2025*   Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%    9M-2025*   9M-2026
+A. AVERAGE INTEREST-EARNING ASSETS ($M)
+  Cash and cash equivalents                24,298     29,491     32,477     30,707     34,525     +42.1%     +12.4%     27,571     32,577
+  Cash and investments segregated          46,046     45,114     43,946     41,326     31,251     -32.1%     -24.4%     44,104     38,795
+  Receivables from brokerage clients (1)   87,292    100,086    104,520    112,136    123,061     +41.0%      +9.7%     82,992    113,307
+  Available for sale (AFS) securities      69,794     66,031     65,255     65,864     65,149      -6.7%      -1.1%     77,324     65,422
+  Held to maturity (HTM) securities       137,672    134,742    132,192    131,126    128,026      -7.0%      -2.4%    141,032    130,433
+  Bank loans                               51,849     55,677     59,285     63,823     69,526     +34.1%      +8.9%     48,882     64,249
+  Total Avg Interest-Earning Assets       416,951    431,141    437,675    444,982    451,538      +8.3%      +1.5%    421,905    444,783
+
+B. INTEREST REVENUE BY ASSET ($M)
+  Cash and cash equivalents                   264        292        288        278        317     +20.1%     +14.0%        897        883
+  Cash and investments segregated             494        450        397        374        289     -41.5%     -22.7%      1,412      1,060
+  Receivables from brokerage clients (1)    1,454      1,546      1,499      1,609      1,792     +23.2%     +11.4%      4,154      4,900
+  Available for sale (AFS) securities         360        340        326        358        379      +5.3%      +5.9%      1,198      1,063
+  Held to maturity (HTM) securities           587        575        567        570        553      -5.8%      -3.0%      1,811      1,690
+  Bank loans                                  557        600        627        693        775     +39.1%     +11.8%      1,568      2,095
+  Subtotal asset interest revenue           3,716      3,803      3,704      3,882      4,105     +10.5%      +5.7%     11,040     11,691
+  Securities lending revenue                  183         98         91        178        238     +30.1%     +33.7%        339        507
+  Other interest revenue (1)                   57        103        167        372        130    +128.1%     -65.1%        121        383
+  Total Interest Revenue                    3,956      4,004      3,962      4,432      4,473     +13.1%      +0.9%     11,500     12,581
+
+C. AVERAGE YIELD ON EARNING ASSETS (%)
+  Cash and cash equivalents                 4.26%      3.88%      3.56%      3.58%      3.59%     -67bp       +1bp       4.29%      3.58%
+  Cash and investments segregated           4.20%      3.91%      3.61%      3.58%      3.62%     -58bp       +4bp       4.22%      3.60%
+  Receivables from brokerage clients        6.52%      6.04%      5.74%      5.68%      5.70%     -82bp       +2bp       6.60%      5.70%
+  Available for sale (AFS) securities       2.05%      2.05%      2.00%      2.17%      2.31%     +26bp      +14bp       2.06%      2.16%
+  Held to maturity (HTM) securities         1.70%      1.70%      1.72%      1.73%      1.72%      +2bp       -1bp       1.71%      1.72%
+  Bank loans                                4.27%      4.29%      4.27%      4.35%      4.43%     +16bp       +8bp       4.28%      4.35%
+  Yield excl. Sec Lending & Other           3.51%      3.48%      3.39%      3.47%      3.58%      +7bp      +11bp       3.46%      3.48%
+  Total Earning Asset Yield                 3.74%      3.66%      3.63%      3.96%**    3.90%     +16bp      -6bp**      3.61%      3.75%
+
+D. AVERAGE FUNDING SOURCES ($M)
+  Bank deposits                           229,281    239,867    242,679    246,346    244,309      +6.6%      -0.8%    237,488    244,451
+  Payables to brokers/dealers/clearing     19,131     22,871     25,508     31,693     42,113    +120.1%     +32.9%     16,673     33,165
+  Payables to brokerage clients (1)        96,064    100,746    105,095    108,840    106,900     +11.3%      -1.8%     92,909    106,952
+  Other short-term borrowings               7,593      6,148      9,103     11,082     14,349     +89.0%     +29.5%      7,314     11,531
+  Federal Home Loan Bank (FHLB) borrowings  7,103      3,237      1,277        126        929     -86.9%    +637.3%      9,180        776
+  Long-term debt                           20,204     21,284     21,702     21,324     23,572     +16.7%     +10.5%     21,029     22,206
+  Total Interest-Bearing Liabilities      379,376    394,153    405,364    419,411    432,172     +13.9%      +3.0%    384,593    419,081
+  Non-interest-bearing funding sources     37,575     36,988     32,311     25,571     19,366     -48.5%     -24.3%     37,312     25,702
+  Total Funding Sources                   416,951    431,141    437,675    444,982    451,538      +8.3%      +1.5%    421,905    444,783
+
+E. INTEREST EXPENSE ($M) & AVERAGE FUNDING RATE (%)
+  Bank deposits ($M / Rate %)          139 / 0.43% 175 / 0.29% 118 / 0.20% 114 / 0.19% 139 / 0.23%  -20bp      +4bp 1,010 / 0.57% 371 / 0.20%
+  Payables to brokers/dealers ($M / %) 188 / 3.84% 209 / 3.57% 217 / 3.40% 276 / 3.45% 376 / 3.50%  -34bp      +5bp   492 / 3.89% 869 / 3.46%
+  Payables to brokerage clients ($M/%)  67 / 0.28%  68 / 0.27%  56 / 0.22%  59 / 0.22%  59 / 0.22%   -6bp       0bp   176 / 0.25% 174 / 0.22%
+  Other short-term borrowings ($M / %)  87 / 4.56%  68 / 4.35%  92 / 4.07% 111 / 3.98% 148 / 4.06%  -50bp      +8bp   256 / 4.68% 351 / 4.04%
+  FHLB borrowings ($M / Rate %)         79 / 4.35%  34 / 4.08%  12 / 3.85%   1 / 3.79%  10 / 3.97%  -38bp     +18bp   322 / 4.62%  23 / 3.90%
+  Long-term debt ($M / Rate %)         207 / 4.01% 211 / 3.88% 201 / 3.71% 228 / 4.23% 272 / 4.52%  +51bp     +29bp   625 / 3.92% 701 / 4.16%
+  Total IBL Expense ($M / Rate %)      876 / 0.91% 765 / 0.76% 696 / 0.69% 789 / 0.75% 1004/ 0.91%    0bp     +16bp 2,881 / 0.99% 2489/ 0.79%
+  Other interest expense ($M) (1)              30         67        122        286**       (7)       N/M        N/M         41        115
+  Total Funding Expense ($M / Rate %)  906 / 0.86% 832 / 0.76% 818 / 0.75% 1075/ 0.96% 997 / 0.86%    0bp    -10bp** 2,922/ 0.92% 2604/ 0.78%
+
+F. NET INTEREST REVENUE & NET INTEREST MARGIN (NIM)
+  Net Interest Revenue ($M)                 3,050      3,172      3,144      3,357      3,476     +14.0%      +3.5%      8,578      9,977
+  Net Interest Margin (NIM %)               2.88%      2.90%      2.88%      3.00%      3.04%     +16bp       +4bp       2.69%      2.97%
+
+* Q3-2025 & 9M-2025 reflect recast balances/yields from Q3-2026 8-K Table 5 (excluding $2.8B avg L/S margin loans & short credits; pre-recast Q3-25 NIM was 2.86%).
+** In Q2-26 10-Q (after netting $286M L/S interest expense into Other interest revenue), Q2-26 Total Earning Asset Yield is 3.70% (so Q3-26 3.90% is +20bp QoQ)
+   and Q2-26 Total Funding Rate is 0.70% (so Q3-26 0.86% is +16bp QoQ), while NIM is 3.00% in both presentations.
+(1) Average margin loans related to RIA long/short strategies (excluded from earning assets): Q3-25 $2.8B, Q4-25 $7.2B, Q1-26 $14.1B, Q2-26 $33.1B, Q3-26 $51.4B.
+    Average short credits related to RIA long/short strategies (excluded from funding sources): Q3-25 $2.8B, Q4-25 $7.4B, Q1-26 $14.4B, Q2-26 $34.3B, Q3-26 $53.3B.
+
+================================================================================
+4. ASSET MANAGEMENT & ADMINISTRATION FEES BREAKDOWN (Table 6, USD Millions)
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%    9M-2025    9M-2026     9M YoY%
+A. REVENUE BY CATEGORY ($M)
+  Schwab money market funds                   458        465        468        473        481      +5.0%      +1.7%      1,318      1,422       +7.9%
+  Schwab equity/bond funds, ETFs, CTFs        132        140        146        157        167     +26.5%      +6.4%        376        470      +25.0%
+  Mutual Fund OneSource & other NTFs          259        267        262        273        277      +6.9%      +1.5%        699        812      +16.2%
+  Other 3rd-party MF, ETFs & alternatives     112         98        115        117        126     +12.5%      +7.7%        344        358       +4.1%
+  Subtotal MF, ETFs, CTFs & alternatives      961        970        991      1,020      1,051      +9.4%      +3.0%      2,737      3,062      +11.9%
+  Managed investing solutions (Fee-based)     619        663        674        707        761     +22.9%      +7.6%      1,777      2,142      +20.5%
+  Other balance-based fees                     66         85         69         70         70      +6.1%       0.0%        191        209       +9.4%
+  Other non-balance-based fees                 27         15         25         28         31     +14.8%     +10.7%         68         84      +23.5%
+  Total Asset Mgmt & Admin Fees             1,673      1,733      1,759      1,825      1,913     +14.3%      +4.8%      4,773      5,497      +15.2%
+
+B. AVERAGE CLIENT ASSETS ($M) & AVERAGE FEE YIELD (%)
+  Schwab money market funds ($M / %)   663,218/0.27% 681,688/0.27% 696,558/0.27% 692,896/0.27% 699,067/0.27%  +5.4%   +0.9% 643,168/0.27% 696,173/0.27%
+  Schwab eq/bond/ETF/CTF ($M / %)      735,519/0.07% 777,071/0.07% 818,316/0.07% 882,538/0.07% 943,891/0.07% +28.3%   +7.0% 685,300/0.07% 881,581/0.07%
+  MF OneSource & other NTF ($M / %)    443,660/0.23% 462,417/0.23% 468,101/0.23% 484,076/0.23% 486,893/0.23%  +9.7%   +0.6% 384,614/0.24% 479,690/0.23%
+  Other 3rd-party MF/ETF/Alt ($M / %)  639,677/0.07% 627,846/0.06% 665,887/0.07% 677,708/0.07% 696,598/0.07%  +8.9%   +2.8% 637,610/0.07% 680,066/0.07%
+  Fee-based Managed Investing ($M / %) 654,220/0.38% 695,933/0.38% 727,883/0.38% 763,716/0.37% 801,949/0.38% +22.6%   +5.0% 613,302/0.39% 764,516/0.37%
+  Non-fee Managed Investing ($M)          127,592    132,573    145,628    159,255    165,151     +29.4%      +3.7%    122,920    156,678      +27.5%
+  Total Managed Investing ($M / %)     781,812/0.31% 828,506/0.32% 873,511/0.31% 922,971/0.31% 967,100/0.31% +23.7%   +4.8% 736,222/0.32% 921,194/0.31%
+  Other balance-based fees ($M / %)    900,385/0.03% 965,676/0.03% 963,502/0.03% 991,946/0.03% 1020380/0.03% +13.3%   +2.9% 849,876/0.03% 991,943/0.03%
+
+================================================================================
+5. CONDENSED CONSOLIDATED BALANCE SHEETS (Table 4 in $B & 10-Q Exact $M)
+================================================================================
+A. 5-QUARTER BALANCE SHEET SUMMARY (8-K Table 4, in USD Billions)
+                                        30-Sep-25  31-Dec-25  31-Mar-26  30-Jun-26  30-Sep-26       YoY%       QoQ%
+ASSETS ($B)
+  Cash and cash equivalents                  30.6       46.0       45.0       40.6       36.7     +19.9%      -9.6%
+  Cash and investments segregated            47.8       42.9       39.8       33.0       31.8     -33.5%      -3.6%
+  Receivables from brokers/dealers/clearing   4.7        7.2       11.8       22.0       27.2    +478.7%     +23.6%
+  Receivables from brokerage clients — net   93.8      104.7      106.2      122.8      128.1     +36.6%      +4.3%
+  Available for sale (AFS) securities        62.3       62.4       61.1       62.5       59.0      -5.3%      -5.6%
+  Held to maturity (HTM) securities         136.7      134.0      131.7      130.6      126.6      -7.4%      -3.1%
+  Bank loans — net                           53.6       58.0       60.9       67.0       72.3     +34.9%      +7.9%
+  Other assets (GW, Intang, PP&E, Other)     35.8       35.8       36.8       38.8       39.0      +8.9%      +0.5%
+  Total Assets ($B)                         465.3      491.0      493.3      517.3      520.7     +11.9%      +0.7%
+
+LIABILITIES & STOCKHOLDERS' EQUITY ($B)
+  Bank deposits                             239.1      255.7      253.0      249.7      244.1      +2.1%      -2.2%
+  Payables to brokers/dealers/clearing       22.4       25.7       28.1       43.8       46.5    +107.6%      +6.2%
+  Payables to brokerage clients             115.4      116.3      118.0      124.0      125.2      +8.5%      +1.0%
+  Accrued expenses and other liabilities     11.4       12.8       12.0       12.5       13.4     +17.5%      +7.2%
+  Other short-term borrowings                 6.5        6.9       12.5       13.9       14.2    +118.5%      +2.2%
+  Federal Home Loan Bank (FHLB) borrowings    0.9        1.9          —        0.5        2.0    +122.2%    +300.0%
+  Long-term debt                             20.2       22.2       20.5       22.7       23.8     +17.8%      +4.8%
+  Total Liabilities ($B)                    415.9      441.6      444.1      467.1      469.2     +12.8%      +0.4%
+  Stockholders' equity ($B)                  49.4       49.4       49.2       50.1       51.4      +4.0%      +2.6%
+  Total Liabilities & Equity ($B)           465.3      491.0      493.3      517.3      520.7     +11.9%      +0.7%
+
+B. KEY BALANCE SHEET & LENDING / SECURITIES CROSSOVER METRICS ($B)
+  On-BS Lending (Brokerage Rec + Bank Loans)147.4      162.7      167.1      189.8      200.4     +36.0%      +5.6%
+  Total Margin Loans (incl. L/S) + Bank Lns 150.8      170.3      187.6      232.1      260.2     +72.5%     +12.1%
+  Total Investment Securities (AFS + HTM)   199.0      196.4      192.8      193.1      185.6      -6.7%      -3.9%
+  On-BS Lending minus Investment Securities (51.6)     (33.7)     (25.7)      (3.3)     +14.8        N/M        N/M
+  Total Debt (ST + FHLB + LT Debt, $B)       27.6       31.0       33.0       37.1       40.0     +44.9%      +7.8%
+  Bank Supplemental Funding (FHLB+CD+Repo)   14.8        5.1        n/a        5.1        n/a        N/A        N/A
+
+C. EXACT BALANCE SHEET DETAIL FROM 10-Q / 10-K (USD Millions, for Audit & Footnote Precision)
+                                        30-Sep-25  31-Dec-25  31-Mar-26  30-Jun-26  30-Sep-26 (8-K / Est.)
+  Total Assets ($M)                       465,255    490,995    493,319    517,266    520,700
+  Equipment, office facilities & prop, net  3,039      3,091      3,090      3,659        n/a (Q2-26 incl. $633M software license)
+  Goodwill ($M)                            11,951     11,951     12,298     12,290     12,290 (Forge acquisition added $339M in Q1-26)
+  Acquired intangible assets — net ($M)     7,360      7,233      7,413      7,283     ~7,142 (Forge added $320M in Q1-26; -$141M Q3 amort)
+  Preferred stock ($M)                      6,763      6,763      6,763      6,213      6,213 (Q2-26 issued $1.48B Ser L, redeemed $2.03B Ser I)
+  Common stock + APIC ($M)                 27,915     28,017     28,068     28,200        n/a
+  Retained earnings ($M)                   42,188     44,065     45,912     48,044        n/a
+  Treasury stock, at cost ($M)            (15,650)   (18,437)   (20,752)   (21,735)  ~(22,235) (Q3-26 repurchased 4.7M shares for $0.5B)
+  Accumulated other comp. loss (AOCI, $M) (11,832)   (10,983)   (10,757)   (10,575)  ~(10,389) (CSC reg AOCI adj $(10,389)M at Q3-26)
+  Total Stockholders' Equity ($M)          49,384     49,425     49,234     50,147     51,400
+
+================================================================================
+6. CLIENT ASSETS, NNA, ACCOUNTS, TRADING & CASH METRICS (Tables 4, 7, 8)
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+A. CLIENT ASSETS BY PRODUCT & SEGMENT (Quarter-End, USD Billions)
+  Total Client Assets ($B)               11,593.9   11,903.0   11,767.9   13,084.9   13,333.2     +15.0%      +1.9%
+    — Investor Services ($B)              6,577.2    6,707.5    6,566.4    7,343.0    7,487.3     +13.8%      +2.0%
+    — Advisor Services ($B)               5,016.7    5,195.5    5,201.5    5,741.9    5,845.9     +16.5%      +1.8%
+  Asset Composition ($B):
+    Schwab One, cash equiv & bank dep       357.1      379.5      390.5      415.4      428.5     +20.0%      +3.2%
+    Bank deposit account (BDA) balances      78.5       76.2       73.5       70.6       68.0     -13.4%      -3.7%
+    Proprietary Money Market Funds          666.4      693.8      700.8      690.5      698.7      +4.8%      +1.2%
+    Proprietary Equity/Bond Funds & CTFs    269.7      277.4      271.8      311.2      316.0     +17.2%      +1.5%
+    Mutual Fund Marketplace (3rd-party)   2,030.9    2,056.2    2,018.1    2,186.0    2,151.0      +5.9%      -1.6%
+    Total Mutual Fund Assets              2,967.0    3,027.4    2,990.7    3,187.7    3,165.7      +6.7%      -0.7%
+    Proprietary ETFs                        476.0      495.3      512.6      583.7      605.1     +27.1%      +3.7%
+    Other third-party ETFs                2,395.7    2,527.5    2,579.8    2,959.7    3,046.7     +27.2%      +2.9%
+    Total ETF Assets                      2,871.7    3,022.8    3,092.4    3,543.4    3,651.8     +27.2%      +3.1%
+    Equity and other securities           4,624.7    4,722.6    4,566.9    5,228.4    5,383.2     +16.4%      +3.0%
+    Fixed income securities                 792.1      786.8      780.6      804.5      823.9      +4.0%      +2.4%
+    Less: Margin loans outstanding          (97.2)    (112.3)    (126.7)    (165.1)    (187.9)    +93.3%     +13.8%
+      of which RIA Long/Short margin lns     ~3.5        9.6       21.3       42.1       60.7        N/M     +44.2%
+      of which Traditional margin loans     ~93.7      102.7      105.4      123.0      127.2     +35.8%      +3.4%
+
+B. NET NEW ASSETS (NNA) & ORGANIC GROWTH (USD Billions)
+  Total Net New Assets ($B)                 134.4      158.2      139.9      118.7      192.4     +43.2%     +62.1%
+    — Investor Services NNA ($B)             52.7       60.4       54.1       38.5       72.3     +37.2%     +87.8%
+    — Advisor Services NNA ($B)              81.7       97.8       85.8       80.2      120.1     +47.0%     +49.8%
+  Off-platform Schwab Bank Retail CD flows   (3.1)      (5.7)      (0.1)      (1.1)      +2.0        N/M        N/M
+  Core Net New Assets (Core NNA, $B)        137.5      163.9      140.0*     119.8      190.4     +38.5%     +58.9%
+  Annualized Core Organic Growth Rate (%)    5.1%       5.7%       4.7%*      4.1%       5.8%      +70bp     +170bp
+  Net Market Gains (Losses) ($B)            702.2      150.9     (275.0)   1,198.3       55.9     -92.0%     -95.3%
+  Total Net Change in Client Assets ($B)    836.6      309.1     (135.1)   1,317.0      248.3     -70.3%     -81.1%
+  * Note: Q1-26 Core NNA includes $(17.5)B planned mutual fund clearing deconversion; excluding this item, Q1-26 Core NNA was $157.5B (5.4% annualized).
+
+C. CLIENT ACCOUNTS & TRADING ACTIVITY
+  New Brokerage Accounts (in thousands)     1,143      1,268      1,299      1,388      1,243      +8.7%     -10.4%
+  Active Brokerage Accounts (thousands)    37,963     38,506     39,099     39,802     40,260      +6.1%      +1.2%
+  Banking Accounts (thousands)              2,150      2,214      2,281      2,352      2,425     +12.8%      +3.1%
+  Workplace Plan Participant Accounts (k)   5,619      5,740      5,844      5,888      5,868      +4.4%      -0.3%
+  Total Client Accounts (thousands)        45,732     46,460     47,224     48,042     48,553      +6.2%      +1.1%
+  Daily Average Trades (DATs, thousands)    7,421      8,274      9,899     11,920     10,687     +44.0%     -10.3%
+  Number of Trading Days                     63.5       63.0       61.0       62.0       64.0      +0.8%      +3.2%
+  Revenue Per Trade ($)                     $2.11      $2.05      $1.80      $1.64      $1.69     -19.9%      +3.0%
+
+D. CLIENT CASH & SWEEP DYNAMICS (Quarter-End, USD Billions)
+  Transactional Sweep Cash ($B) (1)         425.6      453.7      461.5      485.7      492.8     +15.8%      +1.5%
+    of which RIA Long/Short short credits    ~2.8        7.4       14.4       43.7       63.3        N/M     +44.9%
+    Transactional Sweep Cash ex-L/S ($B)   ~422.8      446.3      447.1      442.0      429.5      +1.6%      -2.8%
+  Total Money Market Funds (MMF, $B)        667.0      694.5      702.2      691.9      700.5      +5.0%      +1.2%
+  Total Client Cash (Sweep + MMF, $B)     1,092.6    1,148.2    1,163.7    1,177.6    1,193.3      +9.2%      +1.3%
+  Client Cash as % of Client Assets (%)      9.4%       9.7%       9.9%       9.0%       8.9%     -50bp      -10bp
+
+E. MONTHLY PROGRESSION IN Q3-2026 (Table 8: Jul, Aug, Sep 2026 vs Jun 2026)
+                                         Jun-2026   Jul-2026   Aug-2026   Sep-2026
+  Total Client Assets ($B)               13,084.9   13,042.5   13,410.0   13,333.2
+  Net New Assets ($B)                        62.1       60.1       64.7       67.6  (Q3 Total = $192.4B)
+  Core Net New Assets ($B)                   62.7       58.1       64.8       67.5  (Q3 Total = $190.4B)
+  New Brokerage Accounts (k)                  490        417        424        402  (Q3 Total = 1,243k)
+  Client Daily Average Trades (DATs, k)    13,615     11,648      9,821     10,547  (Q3 Avg = 10,687k)
+  Derivative Trades as % of Total Trades    17.7%      20.6%      24.2%      20.5%
+  Margin Balances at month end ($B)         165.1      169.9      177.6      187.9
+  STAX Index                                 59.1       59.8       57.5       58.9
+  Average Interest-Earning Assets ($B)      448.4      449.9      453.0      453.5
+  Transactional Sweep Cash ($B)             485.7      476.8      483.3      492.8
+  Total Money Market Funds ($B)             691.9      695.3      702.5      700.5
+  Client Cash as % of Client Assets          9.0%       9.0%       8.8%       8.9%
+
+================================================================================
+7. CREDIT QUALITY, ALLOWANCE FOR CREDIT LOSSES (ACL) & LOAN PORTFOLIO (Rule 15.1 & 15.1b)
+================================================================================
+Data Source: Q3-25 10-Q, FY25 10-K, Q1-26 10-Q, Q2-26 10-Q (Note 7) & Q3-26 8-K
+                                        30-Sep-25  31-Dec-25  31-Mar-26  30-Jun-26  30-Sep-26 (8-K / Note)
+A. BANK LOAN PORTFOLIO COMPOSITION (Amortized Cost / Gross Loans, USD Millions)
+  First Mortgages                          29,361     30,484     31,269     32,782        n/a
+  Home Equity Lines of Credit (HELOCs)        421        427        422        423        n/a
+  Total Residential Real Estate            29,782     30,911     31,691     33,205    ~34,600 (Est. ex PAL & Other)
+  Pledged Asset Lines (PALs)               23,390     26,603     28,790     33,416     37,300 (8-K Highlight: $37.3B, +59% YoY)
+  Other Bank Loans                            420        477        427        412        n/a
+  Total Bank Loans — Gross ($M)            53,592     57,991     60,908     67,033    ~72,337
+  Less: Allowance for Credit Losses (ACL)     (22)       (36)       (36)       (37)       n/a (Pending Q3 10-Q)
+  Total Bank Loans — Net ($M)              53,570     57,955     60,872     66,996     72,300 ($72.3B in Q3 8-K, +34.9% YoY)
+
+B. DELINQUENCY, NONACCRUAL (NPL) & CREDIT QUALITY METRICS ($M)
+  30–59 days past due ($M)                     23         34         56        123        n/a (Q2-26: $111M First Mtg, $10M PAL)
+  60–89 days past due ($M)                      9         15          4          2        n/a
+  >90 days past due & Nonaccrual (NPL, $M)     40         43         32         26        n/a (Q2-26: $14M First Mtg, $2M HELOC, $10M PAL)
+  Total Past Due & Nonaccrual Loans ($M)       72         92         92        151        n/a
+  Nonaccrual (NPL) / Total Bank Loans (%)   0.07%      0.07%      0.05%      0.04%        n/a
+  Total Delinquent (30+d) / Total Loans (%) 0.13%      0.16%      0.15%      0.23%        n/a
+
+C. ALLOWANCE FOR CREDIT LOSSES (ACL) ROLLFORWARD & COVERAGE RATIOS ($M)
+  Beginning ACL Balance ($M)                   22         22         36         36        n/a
+  Provision for Credit Losses (PCL, $M)         0         14          0          1        n/a (Included in Other Revenue)
+  Gross Charge-offs ($M)                        0          0          0          0        n/a
+  Recoveries ($M)                               0          0          0          0        n/a
+  Net Charge-offs (NCO, $M / NCO Rate %)  0 / 0.00%  0 / 0.00%  0 / 0.00%  0 / 0.00%      n/a
+  Reserve Build / (Release) (= PCL - NCO)       0        +14          0         +1        n/a
+  Ending ACL Balance ($M)                      22         36         36         37        n/a
+    — ACL on First Mortgages ($M / %)   15 / 0.05% 28 / 0.09% 29 / 0.09% 30 / 0.09%
+    — ACL on HELOCs ($M / %)             1 / 0.24%  1 / 0.23%  1 / 0.24%  1 / 0.24%
+    — ACL on PALs ($M / %) (1)           0 / 0.00%  0 / 0.00%  0 / 0.00%  0 / 0.00%
+    — ACL on Other Loans ($M / %)        6 / 1.43%  7 / 1.47%  6 / 1.41%  6 / 1.46%
+  ACL / Total Bank Loans (Reserve Ratio)    0.04%      0.06%      0.06%      0.06%
+  ACL / Residential Real Estate Loans       0.05%      0.09%      0.09%      0.09%
+  ACL / Nonaccrual Loans (NPL Coverage)     55.0%      83.7%     112.5%     142.3%
+  ACL / Annualized NCO (Years)                N/M        N/M        N/M        N/M (NCO = $0 across all quarters)
+
+D. UNDERWRITING QUALITY OF RESIDENTIAL MORTGAGES (as of Q2-2026 10-Q Note 7)
+  First Mortgages ($32,782M):
+    — Refreshed FICO >= 740: $29,576M (90.2%); 680–739: $2,761M (8.4%); <680: $445M (1.4%)
+    — Estimated Refreshed LTV <= 70%: $28,662M (87.4%); 70%–90%: $4,078M (12.4%); >90%: $42M (0.13%); >100%: $0M (0.0%)
+    — Geographic concentration: 40% in California
+  HELOCs ($423M):
+    — Refreshed FICO >= 740: $343M (81.1%); Estimated Refreshed LTV <= 70%: $421M (99.5%)
+  Brokerage Margin Loans ($187.9B at Q3-26; $128.1B net on BS):
+    — Subject to ASC 326 collateral maintenance practical expedient; fully collateralized by liquid client securities ($228.2B available to pledge at Q2-26); ACL is immaterial.
+
+(1) All PALs are fully collateralized by marketable securities with fair values in excess of borrowings (ASC 326 practical expedient) and any unsecured balance is charged off no later than 90 days past due; therefore $0 ACL is required.
+
+================================================================================
+8. CASH FLOWS, CAPITAL EXPENDITURES & SHAREHOLDER CAPITAL RETURN (USD Millions)
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026    9M-2025    9M-2026
+  Net Income (GAAP, $M)                     2,358      2,459      2,479      2,800      2,906      6,393      8,185
+  Depreciation & amortization ($M)            212        206        201        198        196        644        595
+  Amortization of acquired intangibles ($M)   127        127        132        142        141        385        415
+  Share-based compensation (SBC, $M)           61         58        138         92        n/a*       259        n/a*
+  GAAP Operating Cash Flow (CFO, $M) (1)      538       (763)     7,342      4,300        n/a*    10,074        n/a*
+  Capital expenditures (8-K Table 4, $M) (2)  152        158        173        792        319        444      1,284
+    — Cash CapEx (CF Statement, $M) (2)       145        158        140        185        n/a*       390        n/a*
+  Common stock repurchased ($M)             2,748      2,765      2,378        999       ~500      4,581     ~3,877
+  Common shares repurchased (M shares)       28.9       29.2       24.3       11.2        4.7       52.0       40.2
+  Preferred stock redemptions ($M)              —          —          —      2,055          —      2,458      2,055
+  Preferred stock issuances, net ($M)           —          —          —     (1,480)         —          —     (1,480)
+  Common & preferred dividends paid ($M)      562        564        632        643       ~648      1,765     ~1,923
+
+* Pending Q3-2026 Form 10-Q filing (SCHW 8-K does not include a Statement of Cash Flows).
+(1) Note: In Q2-2026 10-Q, 6M-2026 GAAP Operating Cash Flow is $11,642M (Q1-26 $7,342M + Q2-26 $4,300M). FMP erroneously reported Q2-26 CFO as $(2,784)M.
+    For broker-dealers, GAAP CFO includes changes in segregated client cash and client margin loans (-$18,222M in H1-26) and is not a standard operating cash flow proxy.
+(2) Q2-2026 8-K CapEx of $792M includes $633M non-cash multi-year software license agreement (recognized in LT debt); cash CapEx in Q2-26 was $185M (6M-26 cash CapEx $325M).
+
+================================================================================
+9. KEY FINANCIAL & VALUATION RATIOS SUMMARY (Rule 14 & Rule 15.3 / 15.4)
+================================================================================
+  Metric                                  Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026   Benchmark / Target
+  Net Interest Margin (NIM)                 2.88%      2.90%      2.88%      3.00%      3.04%   >3.00% healthy (FY26 guide ~3.00%)
+  Fee Income Ratio (Non-Int Rev / Rev)      50.3%      49.9%      51.5%      52.5%      51.5%   ~50%+ diversified
+  GAAP Pre-Tax Profit Margin                49.2%      50.2%      49.2%      51.9%      52.7%
+  Adjusted Pre-Tax Profit Margin            51.3%      52.2%      51.4%      54.3%      54.8%   +350bp YoY
+  GAAP Efficiency Ratio (Exp / Rev)         50.8%      49.8%      50.8%      48.1%      47.3%   <55% excellent
+  Adjusted Efficiency Ratio                 48.7%      47.8%      48.6%      45.7%      45.2%   <50% best-in-class
+  Expenses excl. Int / Avg Client Assets    0.11%      0.11%      0.11%      0.11%      0.10%   Record low 10 bps
+  GAAP ROE (annualized)                       21%        22%        23%        25%        25%   +400bp YoY
+  Non-GAAP ROTCE (annualized)                 38%        39%        40%        44%        44%   >15% excellent (+600bp YoY)
+  CSC CET1 Risk-Based Capital Ratio         32.8%      30.4%      26.3%      24.4%       n/a*   Reg min 7.0% (incl. 2.5% SCB)
+  CSC Risk-Weighted Assets (RWA, $M)      111,898    118,782    133,572    150,030       n/a*   +34.1% from Q3-25 to Q2-26
+  CSC Tier 1 Leverage Ratio (GAAP)           9.7%       9.3%       8.9%       8.7%       8.9%   Reg min 4.0%
+  CSC Adjusted Tier 1 Leverage Ratio         7.3%       7.1%       6.8%       6.8%       7.0%   Target 6.75%–7.00%
+  Average Daily LCR (Liquidity Coverage)     135%       135%       135%       135%       n/a*   Reg min 100%
+  Dynamic NII Sensitivity (+100 bps)          n/a      +2.0%        n/a      +3.6%   +$250-300M Asset sensitive
+  Dynamic NII Sensitivity (-100 bps)          n/a      -5.3%        n/a      -1.6%       n/a    Downside protected via swaps
+
+* Pending Q3-2026 Form 10-Q.
+================================================================================

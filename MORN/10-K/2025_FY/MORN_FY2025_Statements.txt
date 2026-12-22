@@ -1,0 +1,217 @@
+================================================================================
+MORNINGSTAR, INC. (MORN) — FY2025 vs FY2024 Annual Financial Statements
+Source: 10-K for years ended December 31, 2025 and December 31, 2024
+Currency: USD (In millions, except per share amounts)
+================================================================================
+
+=== INCOME STATEMENT (GAAP) ===
+                                            FY2025      FY2024      FY2023
+Revenue                                    2,445.5     2,275.1     2,038.6
+Cost of revenue                              952.9       895.7       843.5
+  Gross Profit                             1,492.6     1,379.4     1,195.1
+  Gross Margin                              61.0%       60.6%       58.6%
+Sales and marketing                          467.0       441.0       423.8
+General and administrative                   334.0       327.2       355.8
+Depreciation and amortization                189.9       190.4       184.9
+Total operating expense                    1,943.8     1,854.3     1,808.0
+Gain on sale of customer assets               22.7        64.0         —
+Other operating income                         2.2         —           —
+Operating income                             526.6       484.8       230.6
+  Operating Margin                          21.5%       21.3%       11.3%
+Interest expense, net                        (28.6)      (37.7)      (51.7)
+Gain on sale of business                       —          45.3         —
+Expense from equity method transaction         —           —         (11.8)
+Other income (expense), net                    1.0        (1.1)       14.4
+Non-operating income (expense), net          (27.6)        6.5       (49.1)
+Income before taxes & equity investments     499.0       491.3       181.5
+Equity in investments of unconsolidated      (3.3)       (17.4)       (7.4)
+Income tax expense                           121.5       104.0        33.0
+Consolidated net income                      374.2       369.9       141.1
+  Net Margin                                15.3%       16.3%        6.9%
+Net income per share — Basic                  8.93        8.64        3.31
+Net income per share — Diluted                8.87        8.58        3.29
+Dividends declared per share                  1.87        1.67        1.53
+Dividends paid per share                      1.82        1.62        1.50
+Weighted avg shares — Basic                   41.9        42.8        42.6
+Weighted avg shares — Diluted                 42.2        43.1        42.9
+
+=== INCOME STATEMENT (Non-GAAP / Adjusted) ===
+                                            FY2025      FY2024      Change
+Operating income (GAAP)                      526.6       484.8       +8.6%
+  + Intangible amortization expense           59.8        64.5
+  + M&A-related expenses                      21.4         8.5
+  + Other non-recurring items (TAMP gain)    (24.9)      (64.0)
+Adjusted operating income                    582.9       493.8      +18.0%
+Adjusted operating margin                   23.8%       21.7%     +2.1 pp
+
+=== EBITDA (Calculated) ===
+                                            FY2025      FY2024
+Operating Income                             526.6       484.8
+  + Depreciation & Amortization              189.9       190.4
+EBITDA                                       716.5       675.2
+  EBITDA Margin                             29.3%       29.7%
+
+=== SEGMENT REVENUE ===
+                                            FY2025      FY2024      Change
+Morningstar Direct Platform                  830.6       788.1       +5.4%
+PitchBook                                    671.8       618.4       +8.6%
+Morningstar Credit                           354.4       291.1      +21.7%
+Morningstar Wealth                           251.4       248.4       +1.2%
+Morningstar Retirement                       137.6       127.1       +8.3%
+Corporate and All Other                      199.7       202.0       -1.1%
+  (Sustainalytics)                          (112.0)     (117.3)
+  (Indexes)                                  (87.7)      (84.7)
+Consolidated Revenue                       2,445.5     2,275.1       +7.5%
+
+=== SEGMENT ADJUSTED OPERATING INCOME ===
+                                            FY2025      FY2024      Change
+Morningstar Direct Platform                  369.4       355.4       +3.9%
+PitchBook                                    210.1       186.4      +12.7%
+Morningstar Credit                           114.8        75.6      +51.9%
+Morningstar Wealth                             9.6        (9.3)       NMF
+Morningstar Retirement                        67.7        65.6       +3.2%
+Corporate and All Other                     (188.7)     (179.9)       NMF
+Total Adjusted OI                            582.9       493.8      +18.0%
+
+=== REVENUE BY TYPE ===
+                                            FY2025      FY2024      Change
+License-based                              1,719.2     1,625.1       +5.8%
+  % of revenue                             70.3%       71.4%
+Asset-based                                  343.0       333.2       +2.9%
+  % of revenue                             14.0%       14.6%
+Transaction-based                            383.3       316.8      +21.0%
+  % of revenue                             15.7%       14.0%
+Consolidated Revenue                       2,445.5     2,275.1       +7.5%
+
+=== BALANCE SHEET ===
+                                        Dec 31, 2025  Dec 31, 2024
+ASSETS
+Cash and cash equivalents                    474.5       502.7
+Investments                                   54.2        48.3
+Accounts receivable, net                     390.4       358.1
+Other current assets                         119.0       105.0
+Total current assets                       1,038.0     1,014.1
+Goodwill                                   1,610.8     1,562.0
+Intangible assets, net                       379.3       408.8
+PP&E and capitalized software, net           231.9       218.9
+Operating lease assets                       159.0       181.2
+Investments in unconsolidated entities        50.3        85.3
+Deferred tax assets                           78.7        43.2
+Other non-current assets                      42.2        35.4
+Total assets                               3,590.2     3,548.9
+
+LIABILITIES
+Deferred revenue (current)                   586.1       540.8
+Accrued compensation (current)               294.2       272.2
+Other current liabilities                    173.0       154.3
+Total current liabilities                  1,053.3       967.3
+Long-term debt                             1,072.6       698.6
+Operating lease liabilities (LT)             146.7       170.3
+Other long-term liabilities                   95.7       104.1
+Total liabilities                          2,368.3     1,930.3
+
+EQUITY
+Treasury stock                            (1,785.7)     (993.9)
+Additional paid-in capital                   869.5       822.7
+Retained earnings                          2,206.2     1,909.2
+AOCI                                         (68.1)     (119.4)
+Total equity                               1,221.9     1,618.6
+Total liabilities and equity               3,590.2     3,548.9
+Shares outstanding                      39,740,881  42,869,380
+
+=== CASH FLOW STATEMENT ===
+                                            FY2025      FY2024      FY2023
+OPERATING ACTIVITIES
+Consolidated net income                      374.2       369.9       141.1
+  Depreciation and amortization              189.9       190.4       184.9
+  Stock-based compensation                    56.4        54.7        52.8
+  Deferred income taxes                      (42.2)      (34.8)      (32.4)
+  Gain on sale of business                     —         (45.3)        —
+  Gain on sale of customer assets            (22.7)      (64.0)        —
+  Equity in unconsolidated entities            3.3        17.4         7.4
+  Other adjustments                           (1.4)        5.8       (25.1)
+  Working capital changes                     31.9        93.3        18.4
+Cash provided by operating activities        589.7       591.6       316.4
+
+INVESTING ACTIVITIES
+Capital expenditures                        (147.1)     (142.7)     (119.1)
+Acquisitions, net of cash                    (39.0)        —          (0.8)
+Proceeds from sale of business                 —          52.4         —
+Proceeds from sale of customer assets         22.7        65.0         —
+Investment securities, net                    23.3        11.1        15.4
+Investments in unconsolidated entities        (4.1)       (7.3)       (3.7)
+Other                                          4.9         0.2        26.3
+Cash used for investing activities          (139.3)      (21.3)      (81.9)
+
+FINANCING ACTIVITIES
+Share repurchases                           (787.0)      (11.6)       (1.4)
+Dividends paid                               (76.9)      (69.3)      (63.9)
+Net credit facility proceeds/(repayments)    375.0      (274.4)      (62.5)
+Employee taxes withheld for stock awards     (22.8)      (29.1)      (30.2)
+Other                                         (3.0)        —        (120.4)
+Cash used for financing activities          (514.7)     (384.4)     (278.4)
+
+FX effect on cash                             36.1       (21.1)        5.2
+Net change in cash                           (28.2)      164.8       (38.7)
+Cash — beginning of period                   502.7       337.9       376.6
+Cash — end of period                         474.5       502.7       337.9
+
+Supplemental:
+  Cash paid for income taxes                 171.8       115.6        73.2
+  Cash paid for interest                      37.3        47.4        58.4
+
+=== FREE CASH FLOW ===
+                                            FY2025      FY2024
+CFO                                          589.7       591.6
+CapEx                                       (147.1)     (142.7)
+Free Cash Flow                               442.6       448.9
+  FCF Margin                                18.1%       19.7%
+
+=== KEY FINANCIAL RATIOS ===
+                                            FY2025      FY2024      Change
+Revenue Growth YoY                           7.5%       11.6%     -4.1 pp
+Gross Margin                                61.0%       60.6%     +0.4 pp
+Operating Margin (GAAP)                     21.5%       21.3%     +0.2 pp
+Adjusted Operating Margin                   23.8%       21.7%     +2.1 pp
+Net Margin                                  15.3%       16.3%     -1.0 pp
+EBITDA Margin                               29.3%       29.7%     -0.4 pp
+FCF Margin                                  18.1%       19.7%     -1.6 pp
+Effective Tax Rate                          24.5%       21.9%     +2.6 pp
+CFO / Net Income                            1.58x       1.60x
+SBC / Revenue                                2.3%        2.4%
+SBC / FCF                                   12.7%       12.2%
+D&A / Revenue                                7.8%        8.4%
+CapEx / Revenue                              6.0%        6.3%
+CapEx / D&A                                  0.77x       0.75x
+
+Debt / Equity                               0.88x       0.43x
+Net Debt                                     598.1       195.9
+Net Debt / EBITDA                            0.83x       0.29x
+Funded Debt / EBITDA (Company calc)           ~1.3x        —
+Interest Coverage (EBITDA/Interest)          25.1x       17.9x
+
+Goodwill + Intangibles                     1,990.1     1,970.8
+GW+Intang / Equity                         162.9%      121.7%
+
+ROIC (NOPAT/IC)                             21.8%       20.9%
+  NOPAT                                      397.6       378.6
+  Invested Capital                          1,820.0     1,814.5
+ROE (NI/Equity)                             30.6%       22.8%
+ROA (NI/Assets)                             10.4%       10.4%
+
+Shareholder Yield:
+  Share Repurchases                          787.0        11.6
+  Dividends                                   76.9        69.3
+  Total Return to Shareholders               863.9        80.9
+
+Diluted Shares Change YoY                    -2.1%       +0.5%
+Shares Outstanding Change YoY               -7.3%       +0.3%
+
+Operating Leverage (Adj OI Growth / Rev Growth)
+  Revenue Growth                              7.5%       11.6%
+  Adj OI Growth                              18.0%       51.2%
+  Operating Leverage                         2.4x        4.4x
+
+================================================================================
+END OF STATEMENTS
+================================================================================

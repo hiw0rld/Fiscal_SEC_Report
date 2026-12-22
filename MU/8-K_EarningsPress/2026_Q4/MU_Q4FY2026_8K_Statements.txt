@@ -1,0 +1,235 @@
+######################################################################
+# MICRON TECHNOLOGY, INC. (MU) — Q4 FY2026 8-K Statements
+# Source: 8-K_2026_Q4_ReleaseDate_2026-09-30.htm (EX-99.1)
+# Period: Fourth Quarter Ended September 3, 2026 (14 WEEKS) / FY2026 (53 WEEKS)
+# Comparatives: Q3 FY2026 (May 28, 2026, 13 weeks) / Q4 FY2025 (Aug 28, 2025, 13 weeks)
+# Currency: USD (In millions, except per share; shares in millions)
+# NOTE: FY2026 contains 53 weeks; Q4 FY2026 contains 14 weeks (10-Q Q3 FY26 Note 1).
+#       All QoQ/YoY comparisons below are REPORTED (unadjusted) unless marked "13w-adj".
+######################################################################
+
+======================================================================
+CONSOLIDATED STATEMENTS OF OPERATIONS (GAAP)
+======================================================================
+                                   Q4 FY26     Q3 FY26     Q4 FY25  |   FY2026     FY2025
+                                   (14 wks)    (13 wks)    (13 wks) |  (53 wks)   (52 wks)
+Revenue                             54,229      41,456      11,315  |  133,188     37,378
+Cost of goods sold                   7,182       6,400       6,261  |   25,684     22,505
+Gross margin                        47,047      35,056       5,054  |  107,504     14,873
+  Gross Margin %                     86.8%       84.6%       44.7%  |    80.7%      39.8%
+Research and development             1,913       1,316       1,047  |    5,650      3,798
+Selling, general and administrative    859         407         314  |    1,947      1,205
+Other operating (income) expense       524          15          39  |      567        100
+  (incl. Patent license charges)      (500)          —           —  |     (500)       (57)
+Operating income                    43,751      33,318       3,654  |   99,340      9,770
+  Operating Margin %                 80.7%       80.4%       32.3%  |    74.6%      26.1%
+Interest income                        575         215         146  |    1,084        496
+Interest expense                         —           —        (124) |     (106)      (477)
+Other non-operating, net               (88)       (321)        (45) |     (647)      (135)
+Pre-tax income                      44,238      33,212       3,631  |   99,671      9,654
+Income tax provision                (6,583)     (4,978)       (429) |  (14,761)    (1,124)
+  Effective Tax Rate %               14.9%       15.0%       11.8%  |    14.8%      11.6%
+Equity method income                    46           9          (1) |       59          9
+Net income                          37,701      28,243       3,201  |   84,969      8,539
+  Net Margin %                       69.5%       68.1%       28.3%  |    63.8%      22.8%
+EPS - Basic                         $33.36      $25.03       $2.86  |   $75.38      $7.65
+EPS - Diluted                       $32.87      $24.67       $2.83  |   $74.33      $7.59
+Shares - Basic                       1,130       1,128       1,120  |    1,127      1,116
+Shares - Diluted                     1,147       1,145       1,131  |    1,143      1,125
+
+======================================================================
+NON-GAAP RECONCILIATION
+======================================================================
+                                   Q4 FY26     Q3 FY26     Q4 FY25  |   FY2026     FY2025
+Non-GAAP gross margin               47,204      35,199       5,169  |  108,032     15,286
+  Non-GAAP GM %                      87.0%       84.9%       45.7%  |    81.1%      40.9%
+Non-GAAP operating expenses          2,568       1,518       1,214  |    6,841      4,440
+Non-GAAP operating income           44,636      33,681       3,955  |  101,191     10,846
+  Non-GAAP OPM %                     82.3%       81.2%       35.0%  |    76.0%      29.0%
+Non-GAAP net income                 38,398      28,857       3,469  |   86,758      9,470
+Non-GAAP diluted shares              1,149       1,149       1,145  |    1,149      1,143
+Non-GAAP diluted EPS                $33.42      $25.11       $3.03  |   $75.52      $8.29
+Adjustments (NI): SBC 364 / Patent license 500 / Debt prepayment loss 9 / Other 22 / Tax (198)
+
+======================================================================
+BUSINESS UNIT RESULTS (Q4 FY26 / Q3 FY26 / Q4 FY25)
+======================================================================
+                         Revenue                       GM%           OPM%        QoQ      YoY
+CMBU (Cloud Memory)    16,283 / 13,769 /  4,543    83 / 83 / 59   76 / 78 / 48   +18.3%   +258%
+CDBU (Core Data Ctr)   18,002 / 11,524 /  1,577    90 / 87 / 41   85 / 83 / 25   +56.2%  +1042%
+MCBU (Mobile&Client)   13,114 / 11,521 /  3,760    90 / 87 / 36   88 / 86 / 29   +13.8%   +249%
+AEBU (Auto&Embedded)    6,824 /  4,634 /  1,434    84 / 79 / 31   79 / 75 / 20   +47.3%   +376%
+
+======================================================================
+PRODUCT REVENUE (DRAM / NAND)
+======================================================================
+                  Q4 FY26              Q3 FY26       Q2 FY26       Q1 FY26
+DRAM          ~39,800 [确认-PR]          31,328        18,768        10,812
+NAND          ~14,100 [确认-PR]           9,943         4,997         2,743
+Source: Q1-Q3 from 10-Q (DRAMProductsMember/NANDProductsMember); Q4 from Prepared Remarks
+(2026-09-30, stockanalysis.com transcript + SA slides). FY2026 10-K not yet filed (as of 2026-10-09).
+DRAM = 73% of revenue, +343% YoY; NAND = 26%, +526% YoY. Data center SSD ~$10B (>2/3 of NAND).
+
+VOLUME x PRICE (QoQ, reported; management ranges)
+              DRAM Rev   bits            ASP              | NAND Rev   bits          ASP
+Q4 FY25        +27%      low-teens       low-double-digit |  —         -mid-single   +high-single
+Q1 FY26        +20%      up slightly     ~+20%            |  —         n/a           n/a
+Q2 FY26        +74%      mid-single      mid-60s%         |  +82%      low-single    high-70s%
+Q3 FY26        +67%      low-single      ~60%+ [article]  |  +99%      mid-single    ~80% [article]
+Q4 FY26        +27%      mid-single      high-teens       |  +42%      ~+10%         ~+30%
+Multiplication check: Q2 DRAM 1.05x1.65=1.73 OK; Q2 NAND 1.02x1.78=1.82 OK; Q4 DRAM 1.06x1.19=1.26 OK;
+Q4 NAND 1.10x1.30=1.43 OK; Q3 NAND 1.05x1.80=1.89 vs 1.99 -> ASP likely ~85-90% [存疑]
+13w-adj Q4 bits: DRAM ~-1.5% to -2.5% / NAND ~+2.1% (ASP unaffected by week count)
+ASP increment change: DRAM ~+60% -> high-teens (-70%); NAND ~+80% -> ~+30% (-63%)  => 定价动能放缓 trigger
+
+======================================================================
+CONSOLIDATED BALANCE SHEETS
+======================================================================
+                                       Sep 3,2026   May 28,2026   Aug 28,2025
+Cash and equivalents                       38,364        24,995         9,642
+Short-term investments                      5,070         1,027           665
+Receivables                                36,197        31,025         9,265
+Inventories                                10,372         8,567         8,355
+Other current assets                        1,067         1,123           914
+Total current assets                       91,070        66,737        28,841
+Long-term marketable investments           30,019         4,106         1,629
+Property, plant, and equipment             63,310        56,426        46,590
+Goodwill                                    1,150         1,150         1,150
+Other noncurrent assets                    10,339         5,693         4,588
+Total assets                              195,888       134,112        82,798
+Accounts payable and accrued expenses      22,605        15,521         9,649
+Current debt                                  491           582           560
+Other current liabilities                   4,386         3,385         1,245
+Total current liabilities                  27,482        19,488        11,454
+Long-term debt                              4,688         5,140        14,017
+Noncurrent unearned government incentives     786         1,020         1,018
+Noncurrent customer contract liabilities   12,895           568           142   <-- SCA prepayments
+Other noncurrent liabilities               11,659         7,172         2,002
+Total liabilities                          57,510        33,388        28,633
+Total equity                              138,378       100,724        54,165
+
+Total debt                                  5,179         5,722        14,577
+Cash + ST + LT investments                 73,453        30,128        11,936
+Net cash                                   68,274        24,406        (2,641)
+
+======================================================================
+CASH FLOW (FY2026 vs FY2025, full year; quarterly from reconciliation)
+======================================================================
+                                             FY2026       FY2025
+Net income                                   84,969        8,539
+D&A                                           9,503        8,352
+SBC                                           1,333          972
+Receivables                                 (25,206)      (1,776)
+Inventories                                  (2,017)         520
+AP and accrued                                8,707          862
+Other current liabilities                     3,141         (272)
+Other noncurrent liabilities                  9,633          381
+Net cash from operating activities           89,675       17,525
+Expenditures for PP&E                       (30,712)     (15,857)
+Purchases of AFS securities                 (34,871)      (1,890)
+Proceeds from government incentives           3,316        2,005
+Net cash used for investing                 (61,641)     (14,087)
+Proceeds from customer contract deposits     12,747            —   <-- in FINANCING, not OCF
+Repayments of debt                          (10,043)      (4,619)
+Buyback (program)                              (650)           —
+Dividends                                      (610)        (522)
+Net cash from financing                         630         (850)
+
+Quarterly (GAAP OCF / Net CapEx / Adj. FCF):
+              OCF      CapEx(net)   Adj.FCF   OCF YoY    OCF/CapEx
+Q1 FY25     3,244       3,132         112    +131.5%      1.04x
+Q2 FY25     3,942       3,085         857    +223.4%      1.28x
+Q3 FY25     4,609       2,660       1,949     +85.7%      1.73x
+Q4 FY25     5,730       4,927         803     +68.3%      1.16x
+Q1 FY26     8,411       4,505       3,906    +159.3%      1.87x
+Q2 FY26    11,903       5,004       6,899    +202.0%      2.38x
+Q3 FY26    25,388       7,084      18,304    +450.8%      3.58x
+Q4 FY26    43,973      10,774      33,199    +667.4%      4.08x
+Q4 FY26 gross PP&E 11,110; FY26 net CapEx 27,367 (FY25 13,804, +98.3%)
+
+======================================================================
+KEY RATIOS / QUARTERLY TRENDS
+======================================================================
+              Rev     YoY      QoQ     GM%    DIO(end)  DIO(avg)  Inv/Rev  CapEx/Rev
+Q1 FY25     8,709   +84.3%     n/a   38.4%    147.8     149.2    100.0%    36.0%
+Q2 FY25     8,053   +38.3%   -7.5%   36.8%    161.0     158.3    111.8%    38.3%
+Q3 FY25     9,301   +36.6%  +15.5%   37.7%    137.1     139.3     93.8%    28.6%
+Q4 FY25    11,315   +46.0%  +21.7%   44.7%    121.4     124.1     73.8%    43.5%
+Q1 FY26    13,643   +56.7%  +20.6%   56.0%    124.5     125.6     60.1%    33.0%
+Q2 FY26    23,860  +196.3%  +74.9%   74.4%    123.2     122.8     34.6%    21.0%
+Q3 FY26    41,456  +345.7%  +73.7%   84.6%    121.8     119.7     20.7%    17.1%
+Q4 FY26    54,229  +379.3%  +30.8%   86.8%    141.5     129.2     19.1%    19.9%
+DIO uses period days (Q4 FY26 = 98 days). DIO(avg) uses average of opening/closing inventory.
+
+13-week adjusted Q4 FY26: Revenue 50,356 (QoQ +21.5%); EPS run-rate x52/14 = $124.13 (not x4 = $133.68)
+FQ1-27 guide $61.5B vs 13w-adj Q4: +22.1% (reported basis +13.4%)
+Q4 beat vs prior guide midpoint ($50.0B): +8.5%; GM 86.8% vs guide ~86%
+
+DSO: Q4 65.4d / Q3 68.1d | Tax rate Q4 14.9% | OCF/NI FY 1.06x | CapEx/D&A FY 2.88x, Q4 4.08x
+ROE (FY, avg equity) 88.3% | SBC/Rev 1.0% | EV/FY26 EBITDA 10.1x | Debt/EBITDA ~0.05x
+
+======================================================================
+GUIDANCE (FQ1 FY27, 13 weeks)
+======================================================================
+                         GAAP                 Non-GAAP
+Revenue            $61.5B ± $1.5B        $61.5B ± $1.5B
+Gross margin           ~85.95%               ~86.25%   (vs Q4 non-GAAP 87.0%: -0.75pp)
+Operating expenses     ~$2.31B               ~$2.06B
+Diluted EPS          $37.84 ± $1.00        $38.15 ± $1.00
+Diluted shares ~1.15B; bit growth single-digit QoQ (DRAM & NAND), cost declines double-digit (call)
+
+Management color (Prepared Remarks): Q1 GM guide includes ~$1B higher cost (FY26 incentive comp
+absorbed in inventory + startup costs); ex-this, Q1 GM ~87.9%. "Q1 is the floor for FY27 GM";
+sequential revenue growth each quarter in FY27. FY27 OpEx +~$2.5B; tax ~15.5%.
+FQ1 CapEx ~$11.5B; H1 FY27 ~$25B; H2 higher (FY27 > $50B per analyst). Capital return to increase
+from 2026-12-09; buyback authorization $2.2B (to be raised); long-run return 100% of excess cash.
+
+======================================================================
+SCA / CONTRACT DATA (Prepared Remarks)
+======================================================================
+SCAs signed: 26 (take-or-pay), >35% of revenue through 2030 (target ~50%); some extend to 2031
+3/4 of SCA revenue has defined pricing framework (majority floor & ceiling); 1/4 market-based
+RPO ~$150B (only defined-pricing SCAs, committed volume x MINIMUM price) = 1.13x FY26 revenue
+Customer financial commitments $32B (mostly cash deposits); BS cash deposits $12.7B; Q4 received $12.3B
+Deposits classified in FINANCING; unrestricted; returned in latter half of each term if min purchases met
+"Even at floor prices, margins meaningfully above any prior cycle peak margins" (prior peak FY18 GM 58.9%)
+FY27 output >75% committed (SCA + non-SCA); HBM CY27 vast majority contracted, significant price increase
+DIO 129 days (+9) - due to node EOL build-ahead + incentive comp in inventory; mgmt expects DIO to decline
+
+Capacity timeline: Singapore HBM pkg early CY27 | ID1 mid-CY27 | Tongluo mid-CY27 |
+                   ID2 late CY28 | Japan DRAM late CY28 | Singapore NAND fab late CY28
+
+======================================================================
+VALUATION SENSITIVITY (price $1,035.84 @2026-10-08; consensus FMP @2026-10-09)
+======================================================================
+EPS basis                                         EPS        PE
+FY27 consensus (24 analysts)                    $173.88     6.0x
+FQ1 FY27 guide x4                               $152.60     6.8x
+Q4 FY26 run-rate (x52/14)                       $124.13     8.3x
+FY26 actual (Non-GAAP)                           $75.52    13.7x
+SCA floor scenario (Rev $133B, GM 60%)           ~$52      19.9x
+5-yr avg GAAP EPS (FY22-26)                      $17.00    60.9x
+10-yr avg GAAP EPS (FY17-26)                     $11.40    90.9x
+Consensus implied Q2-Q4 FY27 avg EPS = $45.24 (+18.6% vs Q1 guide)
+Flat-ASP scenario (from Q1 guide, bits +2%/q): FY27 Rev ~$253B (+90%), EPS ~$157 (+108%);
+consensus only +10.6% above flat-ASP -> FY27 bar not heroic; hard comps arrive in FY28
+
+======================================================================
+SUPPLY CHAIN CROSS-CHECK (NVDA 10-Q Q2 FY27, period ended 2026-07-26)
+======================================================================
+                        Q1 FY27     Q2 FY27     QoQ
+Revenue                  81,615      96,221    +17.9%
+Data Center              75,246      89,023    +18.3% (YoY +117%)
+Accounts receivable      40,710      63,059    +54.9%   DSO 45.4d -> 59.6d
+Inventory                25,797      31,575    +22.4%
+  Raw materials           6,647      11,341    +70.6%
+  Work in process         9,949      13,377    +34.5%
+  Finished goods          9,201       6,857    -25.5%
+Supply & capacity commitments $119B -> $279B (+134%, "primarily memory and manufacturing")
+
+======================================================================
+FMP VERIFY (MU_FMP_Verify_2026Q4.json)
+======================================================================
+Revenue/COGS/GP/NI/EPS/CFO/Cash/Inventory/AR/Equity: match 8-K
+[DISCREPANCY] FMP Operating Income 44,318 vs 8-K 43,751 (FMP excludes other operating expense)
+[DISCREPANCY] FMP CapEx 17,165 vs 8-K gross PP&E 11,110 / net 10,774 -> FMP FCF 26,808 unreliable; use 8-K Adj. FCF 33,199

@@ -1,0 +1,312 @@
+================================================================================
+INTERACTIVE BROKERS GROUP, INC. (IBKR) — Q3 FY2026 8-K Earnings Press Release
+Data Source: 8-K EX-99.1 (Filed 2026-10-15), Historical 8-Ks (Q3'25–Q2'26),
+             Q2'26 10-Q (Filed 2026-08-06) & FY2025 10-K (Filed 2026-02-27)
+Currency: USD (In millions, except share, per share, and operational metrics)
+Fiscal Year End: December 31 (Standard Calendar Quarter, 13 Weeks / 90 Days)
+Stock Split Note: All prior period share and per share amounts reflect the 4-for-1
+                  forward stock split effected on June 17, 2025.
+Confidence Level: [确认] 全部核心指标与 8-K Headline 摘要、Consolidated 报表及
+                  Non-GAAP 调节表 100% 交叉验证一致（数学自洽性检验全部通过）
+================================================================================
+
+================================================================================
+1. HEADLINE ANCHORING & UP-C OWNERSHIP STRUCTURE (Q3-2026 vs Q3-2025)
+================================================================================
+- GAAP Net Revenues:           $1,914M ($1.91B) vs $1,655M ($1.66B) in Q3-25 (+15.6% YoY, +0.9% QoQ)
+- Adjusted Net Revenues:       $1,872M ($1.87B) vs $1,610M ($1.61B) in Q3-25 (+16.3% YoY, -0.6% QoQ)
+- GAAP Income Before Taxes:    $1,496M ($1.50B) vs $1,312M ($1.31B) in Q3-25 (+14.0% YoY, +2.7% QoQ)
+- Adjusted Income Before Tax:  $1,454M ($1.45B) vs $1,267M ($1.27B) in Q3-25 (+14.8% YoY, +0.8% QoQ)
+- Pre-Tax Profit Margin:       78% GAAP (78.16%) / 78% Adjusted (77.67%) — 连续第 8 个季度 >70%
+- Consolidated Net Income:     $1,348M vs $1,186M in Q3-25 (+13.7% YoY, +0.7% QoQ)
+  * Less: NI attrib. to NCI:   $1,034M vs $923M in Q3-25 (+12.0% YoY, +0.8% QoQ) [IBG Holdings LLC ~73.4%]
+  * NI available for common:   $314M (GAAP) / $305M (Adjusted) vs $263M (GAAP) / $253M (Adj) in Q3-25
+- GAAP Diluted EPS:            $0.69 vs $0.59 in Q3-25 (+16.9% YoY, 0.0% QoQ)
+- Adjusted Diluted EPS:        $0.67 vs $0.57 in Q3-25 (+17.5% YoY, -2.9% QoQ)
+- Quarterly Cash Dividend:     Raised +71.4% from $0.0875/sh ($0.35/yr) to $0.15/sh ($0.60/yr)
+- Total Consolidated Equity:   $23,251M ($23.3B) — Stockholders' Equity $6,215M + NCI $17,036M
+
+UP-C OWNERSHIP OF IBG LLC MEMBERSHIP INTERESTS (Period-End):
+                                  30-Sep-25      31-Dec-25      31-Mar-26      30-Jun-26      30-Sep-26
+IBG, Inc. (Public Class A)      445,405,584    445,612,825    445,616,326    450,671,113    453,172,548
+  IBG, Inc. Ownership %               26.3%          26.3%          26.3%          26.5%          26.6%
+NCI (IBG Holdings LLC)        1,250,737,416  1,250,737,416  1,250,737,416  1,250,737,416  1,248,237,849
+  Holdings Ownership %                73.7%          73.7%          73.7%          73.5%          73.4%
+Total IBG LLC Interests       1,696,143,000  1,696,350,241  1,696,353,742  1,701,408,529  1,701,410,397
+Total Diluted IBG LLC Shares* 1,698,611,170  1,698,841,116  1,699,274,742  1,703,592,701  1,703,067,690
+  *(Total IBG LLC Interests + Class A dilutive RSU shares = 100% Fully Diluted Economic Share Count)
+
+================================================================================
+2. CONSOLIDATED STATEMENTS OF INCOME (GAAP) — 5-QUARTER TREND & 9M / TTM
+================================================================================
+($ in millions, except share and per share data)
+                              Q3-2025   Q4-2025   Q1-2026   Q2-2026   Q3-2026      YoY%      QoQ%   9M-2025   9M-2026    TTM-Q3'26
+REVENUES
+Non-interest income:
+  Commissions                     537       582       613       673       602    +12.1%    -10.5%     1,567     1,888        2,470
+  Other fees and services          66        85        86        87        88    +33.3%     +1.1%       206       261          346
+  Other income                     85        10        66        79        70    -17.6%    -11.4%       192       215          225
+  Total non-interest income       688       677       765       839       760    +10.5%     -9.4%     1,965     2,364        3,041
+
+Net interest income:
+  Interest income               2,101     2,072     1,947     2,236     2,433    +15.8%     +8.8%     5,710     6,616        8,688
+  Interest expense             (1,134)   (1,106)   (1,043)   (1,179)   (1,279)   +12.8%     +8.5%    (3,113)   (3,501)      (4,607)
+  Total net interest income       967       966       904     1,057     1,154    +19.3%     +9.2%     2,597     3,115        4,081
+
+TOTAL NET REVENUES (GAAP)       1,655     1,643     1,669     1,896     1,914    +15.6%     +0.9%     4,562     5,479        7,122
+  [Memo: Gross Revenues*]       2,789     2,749     2,712     3,075     3,193    +14.5%     +3.8%     7,675     8,980       11,729
+  *Gross Revenues = Total non-interest income + Gross interest income (FMP Revenue definition)
+
+NON-INTEREST EXPENSES
+  Execution, clearing & dist.      92        91       106       142       134    +45.7%     -5.6%       329       382          473
+  Employee comp & benefits        156       153       167       182       167     +7.1%     -8.2%       473       516          669
+  Occupancy, D&A                   24        25        27        27        29    +20.8%     +7.4%        72        83          108
+  Communications                   11        11        12        11        11      0.0%      0.0%        32        34           45
+  General and administrative       62        62        68        68        78    +25.8%    +14.7%       185       214          276
+  Customer bad debt                (2)        1         1        10        (1)   -50.0%       N/M         0        10           11
+TOTAL NON-INTEREST EXPENSES       343       343       381       440       418    +21.9%     -5.0%     1,091     1,239        1,582
+
+INCOME BEFORE INCOME TAXES      1,312     1,300     1,288     1,456     1,496    +14.0%     +2.7%     3,471     4,240        5,540
+  Income tax expense*             126        99       117       118       148    +17.5%    +25.4%       315       383          482
+NET INCOME (CONSOLIDATED)       1,186     1,201     1,171     1,338     1,348    +13.7%     +0.7%     3,156     3,857        5,058
+  Less: NI attrib. to NCI         923       917       904     1,026     1,034    +12.0%     +0.8%     2,456     2,964        3,881
+NET INCOME AVAILABLE FOR COMMON   263       284       267       312       314    +19.4%     +0.6%       700       893        1,177
+  *(Q3-26 Tax breakdown per CFO: Operating company IBG LLC $88M + Public company IBG, Inc. $60M = $148M;
+    Public company effective tax rate = 16.0%)
+
+EARNINGS PER SHARE (GAAP, Class A):
+  Basic EPS                     $0.59     $0.64     $0.60     $0.70     $0.69    +16.9%     -1.4%     $1.59     $1.99        $2.63
+  Diluted EPS                   $0.59     $0.63     $0.59     $0.69     $0.69    +16.9%      0.0%     $1.58     $1.98        $2.60
+
+WEIGHTED AVERAGE COMMON SHARES (Class A):
+  Basic                   444,060,813 445,374,664 445,448,291 447,903,860 452,266,631  +1.85%  +0.97% 439,434,716 448,564,570
+  Diluted                 446,528,983 447,865,539 448,369,291 450,088,032 453,923,924  +1.66%  +0.85% 442,507,940 450,818,725
+
+================================================================================
+3. CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME — 5-QUARTER TREND
+================================================================================
+                              Q3-2025   Q4-2025   Q1-2026   Q2-2026   Q3-2026      YoY%      QoQ%   9M-2025   9M-2026
+NI available for common           263       284       267       312       314    +19.4%     +0.6%       700       893
+OCI: CTA, net of tax (Common)     (10)        4       (21)      (15)      (12)   +20.0%    -20.0%        97       (48)
+Comprehensive Inc. (Common)       253       288       246       297       302    +19.4%     +1.7%       797       845
+Comprehensive Diluted EPS       $0.57     $0.64     $0.55     $0.66     $0.67    +17.5%     +1.5%     $1.80     $1.87
+
+NI attrib. to NCI                 923       917       904     1,026     1,034    +12.0%     +0.8%     2,456     2,964
+OCI: CTA (NCI)                    (28)       12       (58)      (42)      (32)   +14.3%    -23.8%       278      (132)
+Comprehensive Inc. (NCI)          895       929       846       984     1,002    +12.0%     +1.8%     2,734     2,832
+Total Comprehensive Income      1,148     1,217     1,092     1,281     1,304    +13.6%     +1.8%     3,531     3,677
+
+GLOBAL Currency Basket Impact:
+  GLOBAL USD value change      -0.25%    -0.07%    -0.30%    -0.21%    -0.08%
+  Other Income FX gain/(loss)      +4       -23       +26       +21       +40
+  Total OCI FX gain/(loss)        -37       +16       -79       -57       -44
+  Net Comp. Earnings impact       -33        -7       -53       -36        -4
+
+================================================================================
+4. NON-GAAP RECONCILIATION — 5-QUARTER TREND & 9M / TTM
+================================================================================
+                              Q3-2025   Q4-2025   Q1-2026   Q2-2026   Q3-2026      YoY%      QoQ%   9M-2025   9M-2026    TTM-Q3'26
+A. ADJUSTED NET REVENUES ($M)
+Net revenues - GAAP             1,655     1,643     1,669     1,896     1,914    +15.6%     +0.9%     4,562     5,479        7,122
+  Currency div. strategy, net      (4)       23       (26)      (21)      (40)      N/M    +90.5%       (19)      (87)         (64)
+  Mark-to-market on invest.       (41)        1        37         8        (3)   -92.7%       N/M       (57)       42           43
+  Remeasurement of TRA liab.        0         3         0         0         0       N/A       N/A         0         0            3
+  Total Non-GAAP adjustments*     (45)       27        11       (13)      (42)    -6.7%   +223.1%       (76)      (44)         (17)
+Adjusted Net Revenues           1,610     1,670     1,680     1,883     1,872    +16.3%     -0.6%     4,486     5,435        7,105
+
+B. ADJUSTED INCOME BEFORE INCOME TAXES ($M)
+Income before taxes - GAAP      1,312     1,300     1,288     1,456     1,496    +14.0%     +2.7%     3,471     4,240        5,540
+  Total Non-GAAP adjustments*     (45)       27        11       (13)      (42)    -6.7%   +223.1%       (76)      (44)         (17)
+Adjusted Income Before Taxes    1,267     1,327     1,299     1,443     1,454    +14.8%     +0.8%     3,395     4,196        5,523
+  GAAP Pre-Tax Margin (reported)  79%       79%       77%       77%       78%    -100bp    +100bp       76%       77%        77.8%
+  GAAP Pre-Tax Margin (exact)  79.27%    79.12%    77.17%    76.79%    78.16%    -111bp    +137bp    76.09%    77.39%       77.79%
+  Adj. Pre-Tax Margin (reported)  79%       79%       77%       77%       78%    -100bp    +100bp       76%       77%        77.7%
+  Adj. Pre-Tax Margin (exact)  78.70%    79.46%    77.32%    76.63%    77.67%    -103bp    +104bp    75.68%    77.20%       77.73%
+
+C. ADJUSTED NET INCOME AVAILABLE FOR COMMON STOCKHOLDERS ($M)
+NI avail. for common - GAAP       263       284       267       312       314    +19.4%     +0.6%       700       893        1,177
+  Currency div. strategy (IBG)     (1)        6        (7)       (6)      (11)      N/M    +83.3%        (5)      (23)         (17)
+  Mark-to-market on inv (IBG)     (11)        0        10         2        (1)   -90.9%       N/M       (15)       11           11
+  Remeasurement of TRA liab.        0         3         0         0         0       N/A       N/A         0         0            3
+  Income tax effect of adj.         3        (1)       (1)        1         2    -33.3%   +100.0%         5         2            1
+  Remeasurement of DTA              0        (3)        0         0         0       N/A       N/A         0         0           (3)
+  Total Non-GAAP adjustments*      (9)        5         2        (3)       (9)     0.0%   +200.0%       (15)      (10)          (5)
+Adjusted NI Avail. for Common*    253       289       269       310       305    +20.6%     -1.6%       684       883        1,173
+
+D. ADJUSTED DILUTED EPS ($)
+Diluted EPS - GAAP              $0.59     $0.63     $0.59     $0.69     $0.69    +16.9%      0.0%     $1.58     $1.98        $2.60
+  Currency div. strategy        (0.00)     0.01     (0.02)    (0.02)    (0.02)      N/M      0.0%     (0.01)    (0.05)       (0.04)
+  Mark-to-market on invest.     (0.02)     0.00      0.02      0.00     (0.00)      N/M       N/M     (0.03)     0.03         0.03
+  Remeasurement of TRA / DTA     0.00      0.00      0.00      0.00      0.00       N/A       N/A      0.00      0.00         0.00
+  Income tax effect              0.01     (0.00)    (0.00)     0.00      0.01      0.0%       N/M      0.02      0.00         0.00
+  Total Non-GAAP adjustments*   (0.02)     0.01      0.00     (0.01)    (0.02)     0.0%   +100.0%     (0.03)    (0.02)       (0.01)
+Adjusted Diluted EPS*           $0.57     $0.65     $0.60     $0.69     $0.67    +17.5%     -2.9%     $1.55     $1.96        $2.61
+  *(Amounts may not add exactly due to rounding in 8-K tables; e.g., Q3-26 pre-tax adj (-40) + (-3) = -42.something rounded to -42)
+
+================================================================================
+5. NET INTEREST MARGIN (NIM) & EARNING ASSETS / BALANCES — 5-QUARTER TREND
+================================================================================
+($ in millions, except % yields)
+                              Q3-2025   Q4-2025   Q1-2026   Q2-2026   Q3-2026      YoY%      QoQ%   9M-2025   9M-2026
+AVERAGE INTEREST-EARNING ASSETS
+  Segregated cash & securities 81,906    81,045    84,052    97,647    95,092    +16.1%     -2.6%    75,934    92,344
+  Customer margin loans        70,805    83,637    89,206    96,596   104,032    +46.9%     +7.7%    65,380    96,654
+  Securities borrowed           9,037    10,164     8,943     8,947    12,290    +36.0%    +37.4%     6,995    10,075
+  Other int.-earning assets    16,037    16,302    17,036    18,991    19,468    +21.4%     +2.5%    14,784    18,503
+  FDIC sweeps (off-BS)          5,962     6,227     6,298     6,434     6,364     +6.7%     -1.1%     5,329     6,366
+Total Avg Int.-Earning Assets 183,747   197,375   205,535   228,615   237,246    +29.1%     +3.8%   168,422   223,942
+
+AVERAGE INTEREST-BEARING LIABILITIES
+  Customer credit balances    141,763   151,033   157,352   171,674   176,566    +24.5%     +2.8%   130,262   168,637
+  Securities loaned            20,691    23,822    25,568    33,222    36,203    +75.0%     +9.0%    18,007    31,710
+  Other int.-bearing liab.        361       201       194       512       376     +4.2%    -26.6%       160       361
+Total Avg Int.-Bearing Liab.  162,815   175,056   183,114   205,408   213,145    +30.9%     +3.8%   148,429   200,708
+
+NET INTEREST INCOME (NIM TABLE BASIS, $M)*
+  Segregated cash & sec., net     786       724       683       809       815     +3.7%     +0.7%     2,205     2,307
+  Customer margin loans           821       925       905       988     1,114    +35.7%    +12.8%     2,305     3,007
+  Securities borrowed/loaned      133        84        33        44        65    -51.1%    +47.7%       204       142
+  Customer credit balances       (945)     (927)     (864)     (956)   (1,028)    +8.8%     +7.5%    (2,619)   (2,848)
+  Other net interest income       204       201       196       215       225    +10.3%     +4.7%       559       636
+Total NII (NIM Table Basis)*      999     1,007       953     1,100     1,191    +19.2%     +8.3%     2,654     3,244
+  *Reconciliation to GAAP NII: NIM Table NII includes interest-like income reported in "Other fees and services"
+   ($10M Q3'25, $11M Q4'25, $11M Q1'26, $11M Q2'26, $11M Q3'26) and "Other income" ($22M Q3'25, $30M Q4'25,
+   $38M Q1'26, $32M Q2'26, $26M Q3'26). Subtracting ($11M + $26M = $37M) from $1,191M = $1,154M GAAP NII.
+
+ALL-ENCOMPASSING SECURITIES LENDING NET INTEREST INCOME (NIM Footnote 3):
+  Reported Sec. Lending NII       133        84        33        44        65    -51.1%    +47.7%       204       142
+  Total Sec. Lending NII (incl.   314       N/A       269       343       427    +36.0%    +24.5%       751     1,039
+   cash collateral interest)
+
+NET INTEREST MARGIN & ANNUALIZED YIELDS (%):
+  Net Interest Margin (NIM)     2.16%     2.02%     1.88%     1.93%     1.99%     -17bp      +6bp     2.11%     1.94%
+  Yield: Segregated Cash & Sec  3.81%     3.54%     3.30%     3.32%     3.40%     -41bp      +8bp     3.88%     3.34%
+  Yield: Customer Margin Loans  4.60%     4.39%     4.11%     4.10%     4.25%     -35bp     +15bp     4.71%     4.16%
+  Rate Paid: Customer Credits   2.64%     2.44%     2.23%     2.23%     2.31%     -33bp      +8bp     2.69%     2.26%
+  Net Spread (Margin - Credits) 1.96%     1.95%     1.88%     1.87%     1.94%      -2bp      +7bp     2.02%     1.90%
+
+NII INTEREST RATE SENSITIVITY (Annualized Impact, Disclosed by CFO / 10-Q):
+  Starting Effective Fed Funds  4.09%     3.64%     3.64%     3.64%     3.88%     -21bp     +24bp
+  USD Benchmark ±25 bps        ±$77M     ±$77M     ±$80M     ±$81M     ±$83M     +7.8%     +2.5%
+  Non-USD Benchmark ±25 bps    ±$35M     ±$31M     ±$35M     ±$38M     ±$35M      0.0%     -7.9%
+  Global All-In ±25 bps        ±$112M    ±$108M    ±$115M    ±$119M    ±$118M     +5.4%     -0.8%
+  Global All-In ±100 bps (4x)  ±$448M    ±$432M    ±$460M    ±$476M    ±$472M     +5.4%     -0.8%
+  Fully Rate-Sensitive Credits $25.0B       N/A       N/A       N/A    $27.8B    +11.2%       N/A
+
+================================================================================
+6. OPERATING DATA & BROKERAGE KPIS — 5-QUARTER TREND
+================================================================================
+                              Q3-2025   Q4-2025   Q1-2026   Q2-2026   Q3-2026      YoY%      QoQ%
+CUSTOMER ACCOUNT & BALANCE METRICS (Period-End):
+  Total Accounts (thousands)    4,127     4,399     4,754     5,185     5,576    +35.1%     +7.5%
+  Net New Accounts Added (K)      261       272       355       431       391    +49.8%     -9.3%
+  Customer Equity ($B)         $757.5    $779.9    $789.4    $930.3    $964.7    +27.4%     +3.7%
+  Customer Credits ($B, HL)    $154.8    $160.1    $168.8    $182.4    $186.2    +20.3%     +2.1%
+  Customer Margin Loans ($B,HL) $77.3     $90.2     $86.0    $108.5    $105.2    +36.1%     -3.0%
+  Margin Loans / Cust. Equity   10.2%     11.6%     10.9%     11.7%     10.9%     +70bp     -76bp
+
+TRADING ACTIVITY & MONETIZATION:
+  Total Customer DARTs (K)      3,616     4,043     4,368     4,824     4,273    +18.2%    -11.4%
+  Cleared Avg DARTs/Acct (Ann.)   195       203       205       207       168    -13.8%    -18.8%
+  Commission / Cleared Order    $2.70     $2.64     $2.69     $2.64     $2.59     -4.1%     -1.9%
+
+EXECUTED ORDER VOLUMES (in thousands):
+  Customer Orders             229,635   254,690   266,419   299,110   273,486    +19.1%     -8.6%
+  Principal Orders             30,659    34,548    42,010    45,070    37,616    +22.7%    -16.5%
+  Total Executed Orders       260,294   289,238   308,429   344,180   311,102    +19.5%     -9.6%
+
+CONTRACT & SHARE VOLUMES (in thousands):
+  Customer Options (contracts)418,389   452,869   428,653   446,906   415,215     -0.8%     -7.1%
+  Customer Futures (contracts) 51,936    62,884    73,705    65,337    58,677    +13.0%    -10.2%
+  Customer Stocks (shares) 118,307,826 111,109,596 115,790,614 108,174,094 90,219,440 -23.7% -16.6%
+  Total Options (contracts)   428,524   462,656   440,997   459,831   426,182     -0.5%     -7.3%
+  Total Futures (contracts)    52,233    63,258    74,257    65,909    59,134    +13.2%    -10.3%
+  Total Stocks (shares)   119,250,686 112,072,352 116,935,449 109,464,979 91,432,625 -23.3% -16.5%
+
+================================================================================
+7. CONDENSED CONSOLIDATED STATEMENTS OF FINANCIAL CONDITION — 5-QUARTER TREND
+================================================================================
+($ in millions)
+                            30-Sep-25 31-Dec-25 31-Mar-26 30-Jun-26 30-Sep-26      YoY%      QoQ%
+ASSETS
+  Cash and cash equivalents     5,128     4,963     5,085     7,711     5,935    +15.7%    -23.0%
+  Cash - segregated for reg.   48,784    50,332    53,414    56,594    58,695    +20.3%     +3.7%
+  Securities - seg. for reg.   38,691    26,521    41,889    39,604    38,376     -0.8%     -3.1%
+  Securities borrowed          11,568    11,589    10,798    10,006    12,086     +4.5%    +20.8%
+  Sec. purchased to resell      8,524     7,117     9,948    13,627    10,005    +17.4%    -26.6%
+  Financial inst. owned, FV     3,127     4,982     3,452     3,317     4,896    +56.6%    +47.6%
+  Receivables from customers*  77,588    90,475    86,544   108,939   105,592    +36.1%     -3.1%
+  Receivables from B/D & clr.   4,773     5,161     5,405     5,120     5,012     +5.0%     -2.1%
+  Other assets                  2,039     2,100     2,214     2,391     2,638    +29.4%    +10.3%
+TOTAL ASSETS                  200,222   203,240   218,749   247,309   243,235    +21.5%     -1.6%
+  *(Net of Allowance for Credit Losses: $22M at Sep'25, $24M at Dec'25, $25M at Mar'26, $34M at Jun'26)
+
+LIABILITIES AND EQUITY
+Liabilities:
+  Short-term borrowings            10        19        12        13        18    +80.0%    +38.5%
+  Securities loaned            27,031    24,751    32,016    45,410    35,212    +30.3%    -22.5%
+  Sec. sold under repo            894         0         0         0         0   -100.0%       N/A
+  Fin. inst. sold, not purch.     499       740       514       509       756    +51.5%    +48.5%
+  Other payables:
+    Customers                 149,442   154,336   162,959   176,779   180,451    +20.7%     +2.1%
+    Brokers, dealers & clr.     1,541     1,566       664       819     1,890    +22.6%   +130.8%
+    Other payables              1,325     1,356     1,324     1,529     1,657    +25.1%     +8.4%
+  Total other payables        152,308   157,258   164,947   179,127   183,998    +20.8%     +2.7%
+TOTAL LIABILITIES             180,742   182,768   197,489   225,059   219,984    +21.7%     -2.3%
+
+Equity:
+  Stockholders' equity (IBG)    5,106     5,363     5,585     5,904     6,215    +21.7%     +5.3%
+  Noncontrolling interests     14,374    15,109    15,675    16,346    17,036    +18.5%     +4.2%
+TOTAL EQUITY                   19,480    20,472    21,260    22,250    23,251    +19.4%     +4.5%
+TOTAL LIABILITIES & EQUITY    200,222   203,240   218,749   247,309   243,235    +21.5%     -1.6%
+
+================================================================================
+8. CASH FLOWS & CAPEX SUMMARY (From 10-Q / 10-K & FMP; Q3'26 8-K Omits CF Table)
+================================================================================
+Note: IBKR's 8-K Earnings Releases do not include a Statement of Cash Flows; full Cash Flow
+      Statements are published in the subsequent 10-Q. Below are the verified quarterly CF
+      metrics from Q1'25–Q2'26 10-Q/10-K filings (and Q3'26 D&A from 8-K IS):
+($ in millions)
+                              Q1-2025   Q2-2025   Q3-2025   Q4-2025   Q1-2026   Q2-2026   Q3-2026
+Operating Cash Flow (OCF)*      2,584     7,139     4,479     1,609     3,611     6,216  [待10-Q]
+Capital Expenditures (CapEx)      (16)      (14)      (15)      (22)      (26)      (18) [待10-Q]
+Free Cash Flow (OCF - CapEx)    2,568     7,125     4,464     1,587     3,585     6,198  [待10-Q]
+Employee Stock Plan Comp (SBC)     31        28        31        28        33        32  [~32 估]
+Occupancy, D&A (8-K IS)            24        24        24        25        27        27        29
+Dividends Paid (Class A)          (27)      (35)      (36)      (36)      (36)      (39)  [~40 估]
+  *Note per FY25 10-K p.51: Broker-dealer GAAP OCF is dominated by working capital swings in
+   segregated customer cash, customer payables, securities loaned, and customer margin loans.
+
+================================================================================
+9. RULE 15 BROKER-DEALER SPECIFIC METRICS & KEY RATIOS (Q3-2026)
+================================================================================
+1. PROFITABILITY & OPERATING EFFICIENCY:
+   - GAAP Pre-Tax Margin:                 78.16% (Reported: 78%) vs 76.79% Q2'26, 79.27% Q3'25
+   - Adjusted Pre-Tax Margin:             77.67% (Reported: 78%) vs 76.63% Q2'26, 78.70% Q3'25
+   - Efficiency Ratio (GAAP):             21.84% ($418M / $1,914M) — 远优于金融业 <55% 优秀线
+   - Efficiency Ratio (Adjusted):         22.33% ($418M / $1,872M) vs 23.37% Q2'26, 21.30% Q3'25
+   - Gross Transactional Profit Margin:   82.4% ($602M Comm. - $106M Excl. $28M Market Data = $496M / $602M; CFO cited 83%)
+   - Comp & Benefits / Adj. Net Revenue:  8.92% ($167M / $1,872M; CFO cited 9%)
+   - Headcount (Period-End):              3,290 FTEs (Annualized Adj. Net Rev / Employee = $2.28M)
+   - Fee Income Ratio (Non-NII / GAAP Rev): 39.71% ($760M / $1,914M; Excl. Other Income = 36.05%)
+
+2. RETURN ON EQUITY & TANGIBLE BOOK VALUE (Rule 15.3 / 15.4):
+   - Goodwill & Intangibles:              $0M Goodwill (TBV = Book Value; ROTCE = ROE)
+   - Book Value / Tangible BV per Share:  $13.71 (Class A: $6,215M / 453.17M shs) | $13.67 (100% IBG LLC: $23,251M / 1,701.41M shs)
+   - Class A ROE / ROTCE (Q3 Ann. GAAP):  20.73% ($1,256M / $6,059.5M avg equity)
+   - Class A ROE / ROTCE (Q3 Ann. Adj.):  20.13% ($1,220M / $6,059.5M avg equity)
+   - Class A ROE / ROTCE (TTM GAAP/Adj):  20.79% GAAP ($1,177M / $5,660.5M) | 20.72% Adjusted ($1,173M / $5,660.5M)
+   - Consolidated ROE / ROTCE (Q3 Ann.):  23.70% ($5,392M / $22,750.5M avg total equity; TTM: 23.67%)
+
+3. CREDIT QUALITY & MARGIN LOAN RISK (Rule 15.1 / 15.1b):
+   - Customer Bad Debt (PCL on IS):       $(1)M in Q3'26 (net recovery!) vs $10M Q2'26, $1M Q1'26, $1M Q4'25, $(2)M Q3'25
+   - Allowance for Credit Losses (ACL):   $22M (Q3'25) → $24M (Q4'25) → $25M (Q1'26) → $34M (Q2'26) [Q3'26 待 10-Q]
+   - ACL / Customer Receivables Ratio:    0.028% (Q3'25), 0.027% (Q4'25), 0.029% (Q1'26), 0.031% (Q2'26) (~3 bps, 实时自动强平机制)
+
+4. CAPITAL ADEQUACY & LIQUIDITY (Rule 15.3):
+   - Aggregate Excess Regulatory Capital: $14,193M ($14.2B) at Q2'26 (Net Capital $17,790M vs Requirement $3,597M)
+                                          vs $13.9B at Q1'26, $14.1B at Q4'25, $13.7B at Q3'25
+   - Long-Term Debt:                      $0M (Short-term operating borrowings only $18M; Debt / Equity = 0.08%)
+================================================================================
+END OF STATEMENTS
+================================================================================

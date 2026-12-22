@@ -1,0 +1,241 @@
+######################################################################
+# CIRCLE INTERNET GROUP (CRCL) — Q2 FY2026 Earnings Press Release
+# Period: Three Months Ended June 30, 2026
+# Fiscal Year: Calendar (Jan 1 – Dec 31, 2026)
+# Source: 8-K EX-99.1 filed 2026-08-05; 10-Q filed 2026-08-05
+# Currency: USD (8-K/10-Q 原文 In thousands；本文件换算为 In millions，保留 1 位小数；EPS 为每股美元)
+# FMP cross-check (2026-09-25): Revenue / NI / EPS / Diluted Shares / D&A / CFO / Cash / Goodwill / Intangibles / Equity 一致 [确认]
+#   差异说明: FMP "COGS $576M / GP $125M / OI $46M" 为 FMP 自定义归类，非公司口径（公司无 COGS/毛利行）；
+#             FMP "FCF = CFO + CapEx = $533M" 符号有误，正确为 517.4 − 21.2 = 496.2；
+#             FMP AR $351M 与 BS "Accounts receivable, net" $105.4M 不一致，以 10-Q 为准。
+######################################################################
+
+======================================================================
+HIGHLIGHTS (Q2 FY2026)  [确认: 8-K headline]
+======================================================================
+• USDC in circulation (EoP): $73.3B, +19% YoY, −4.8% QoQ (Q1: $77.0B)
+• USDC in circulation (Avg): $76.5B, +25% YoY（历史新高）
+• Reserve Return Rate: 3.48%（−66bp YoY）
+• Total Revenue and Reserve Income: $701.3M, +6.6% YoY（一致预期约 $712M，miss）
+  - Reserve Income: $667.7M, +5.3% | Other Revenue: $33.6M, +41.1%
+• RLDC (Revenue Less Distribution Costs): $288.8M, +15.0% YoY | RLDC Margin 41.2%（+302bp）
+• Net Income (cont. ops): $48.2M（Q2'25: −$482.1M，含 IPO 一次性 SBC $423.8M）
+• Diluted EPS: $0.18 | Basic EPS: $0.19
+• Adjusted EBITDA (New Def.): $143.5M, +7.9% YoY | Adj. EBITDA / RLDC 49.7%（−329bp）
+• Adjusted OpEx: $146.4M, +22.6% YoY
+• ARC Token presale: 807.5M tokens × $0.30 = $242.2M（Q2 收到 $222.0M），全额计入递延收入（Other current liabilities）
+  附条件退款：若 2028-05-08 前未完成 PoS 迁移或未交付代币等
+
+Guidance（FY2026，8-K 原表）:
+  Key Indicator                     Previous        Revised
+  USDC in Circulation (multi-year)  40% CAGR        40% CAGR
+  Other Revenue                     $150–170M       $310–330M（含 ARC 预售确认约 $180M；Call）
+  RLDC Margin                       38–40%          41.7–43.7%（剔除 ARC 后约为原区间中值；Call）
+  Adjusted Operating Expenses       $570–585M       $570–585M（Call：预计落在上沿）
+
+======================================================================
+INCOME STATEMENT — GAAP (Three Months Ended June 30)
+======================================================================
+                                              Q2 FY2026   Q2 FY2025    YoY %
+REVENUE AND RESERVE INCOME
+  Reserve income                                 667.7       634.3      +5.3%
+  Other revenue                                   33.6        23.8     +41.1%
+Total revenue and reserve income                 701.3       658.1      +6.6%
+
+DISTRIBUTION, TRANSACTION AND OTHER COSTS
+  Distribution and transaction costs             410.4       406.5      +1.0%
+    其中 Coinbase（10-Q Note）                   324.6       332.3      −2.3%
+  Other costs                                      2.1         0.5        n.m.
+Total distribution, transaction & other costs    412.5       406.9      +1.4%
+RLDC（计算）                                      288.8       251.1     +15.0%
+
+OPERATING EXPENSES
+  Compensation expenses                          134.0       503.4     −73.4%
+  General and administrative                      66.3        43.1     +53.6%
+  Depreciation and amortization                   29.9        14.2    +110.4%
+  IT infrastructure costs                         16.4         8.8     +86.8%
+  Marketing expenses                               8.7         7.9      +9.4%
+  Digital assets losses (gains)                   (0.7)       (0.7)       —
+Total operating expenses                         254.5       576.7     −55.9%
+
+Operating income (loss) from cont. ops            34.4      (325.6)       n.m.
+Other income (expense), net                       17.9      (160.4)       n.m.
+Pre-tax income (loss) from cont. ops              52.3      (486.0)       n.m.
+Income tax expense (benefit)                       4.1        (3.9)       n.m.
+Net income (loss) from cont. ops                  48.2      (482.1)       n.m.
+  Less: NCI                                       (0.0)         —
+Net income attributable to common                 48.2      (482.1)       n.m.
+
+EPS — Basic                                      $0.19      $(4.48)
+EPS — Diluted                                    $0.18      $(4.48)
+Weighted avg shares — Basic (M)                  248.2       107.5
+Weighted avg shares — Diluted (M)                268.6       107.5   （Q2'25 IPO 当季，股数不可比）
+
+Key Ratios（计算）:
+  RLDC Margin                                    41.2%       38.2%
+  Net Reserve Margin (RI − Dist)/RI              38.5%       35.9%
+  Distribution cost / Reserve income             61.5%       64.1%
+  Coinbase cost / Reserve income                 48.6%       52.4%
+  Operating margin (OI / Revenue)                 4.9%         n.m.
+  OI / RLDC                                      11.9%         n.m.
+  Effective tax rate                              7.8%         n.m.
+  SBC / Revenue                                   7.6%         n.m.
+
+======================================================================
+INCOME STATEMENT — SIX MONTHS ENDED JUNE 30
+======================================================================
+                                              H1 FY2026   H1 FY2025    YoY %
+  Reserve income                               1,320.2     1,192.2     +10.7%
+  Other revenue                                   75.2        44.5     +69.1%
+Total revenue and reserve income               1,395.4     1,236.7     +12.8%
+Total distribution, transaction & other costs    819.3       754.6      +8.6%
+Total operating expenses                         496.8       714.7     −30.5%
+Operating income (loss)                           79.4      (232.6)       n.m.
+Other income (expense), net                       29.6      (163.5)       n.m.
+Net income (loss) from cont. ops                 103.5      (417.3)       n.m.
+EPS — Diluted                                    $0.39      $(5.04)
+
+======================================================================
+QUARTERLY TREND（8-K Quarterly Results 表 + 10-Q/10-K 推算；$M）
+======================================================================
+                        Q2'25    Q3'25    Q4'25    Q1'26    Q2'26
+Reserve income            634      711      733      653      668
+Other revenue              24       29       37       42       34
+Total rev & RI            658      740      770      694      701
+  YoY %                  +53%     +66%     +77%     +20%    +6.6%
+Total DTOC                407      448      461      407      412
+RLDC                      251      292      309      287      289
+RLDC Margin               38%      39%      40%      41%      41%
+Adj. OpEx               119.4    122.7    132.8    135.7    146.4
+Adj. EBITDA (new)       133.0    171.5    175.9    151.4    143.5
+  YoY %                   n/a     +78%      n/a     +24%    +7.9%
+Operating income       (325.6)    81.0     55.2     45.0     34.4
+Net income (cont.)     (482.1)   214.4    133.4     55.2     48.2
+Diluted EPS            (4.48)    0.64     0.43     0.21     0.18
+D&A                      14.2     23.0     25.5     26.8     29.9
+SBC                     435.0     59.1     59.4     51.8     53.6
+USDC EoP ($B)            61.6     73.7     75.3     77.0     73.3
+Reserve Return Rate      4.1%     4.2%     3.8%     3.5%     3.5%
+
+注: Q4'25 OI = FY25 (−96.4) − 9M'25 (−151.6)；Q3'25 NI 含 FV 收益 $56.2M 与税收收益 $61.3M。
+
+======================================================================
+NON-GAAP RECONCILIATION — Adjusted EBITDA（Q2 FY2026，8-K）
+======================================================================
+Net income from cont. ops                          48.2
++ D&A                                              29.9
++ Interest expense                                  0.1
+− Interest income（公司自有现金，不含储备收入）   (14.5)
++ Income tax expense                                4.1
++ Stock-based compensation                         53.6
++ Legal expenses（FT Partners 等）                 10.3
+− Digital assets / strategic investment gains      (3.7)
++ Impairment on strategic investments               0.1
++ Acquisition-related costs                         1.9
++ FV change: convertible/warrant/embedded/UST       1.9
++ Charitable contribution (Circle Foundation)       5.4
+− FX gains                                         (1.5)
+= Adjusted EBITDA (Prior Definition)              135.8
++ SBC-related payroll tax                           7.6
+= Adjusted EBITDA (New Definition)                143.5
+
+Adjusted OpEx 调节: OpEx 254.5 − SBC&payroll 61.2 − D&A 29.9 + digital 0.7 − charity 5.4 − legal 10.3 − acq 1.9 = 146.4
+
+======================================================================
+BALANCE SHEET (June 30, 2026 vs Dec 31, 2025)
+======================================================================
+                                                  Jun 30, 2026   Dec 31, 2025
+ASSETS
+  Cash and cash equivalents                          1,730.1        1,526.0
+  Cash segregated for corporate-held stablecoins       889.3          823.0
+  Cash segregated for benefit of stablecoin holders 73,161.2       75,067.9
+  Accounts receivable, net                             105.4           62.9
+  Prepaid expenses and other current assets            283.6          321.7
+Total current assets                                76,169.6       77,801.5
+  Restricted cash                                       12.8            2.8
+  Investments                                          103.8           84.3
+  Fixed assets, net                                     22.2           22.8
+  Digital assets                                       106.5           86.5
+  Goodwill                                             265.7          265.7
+  Intangible assets, net                               446.6          411.1
+  Deferred tax assets, net                              11.4           11.1
+  Other non-current assets                              26.9           27.4
+Total assets                                        77,165.5       78,713.2
+
+LIABILITIES
+  Deposits from stablecoin holders                  72,927.5       74,912.6
+  Accounts payable and accrued expenses                418.6          360.6
+  Convertible debt, net                                  —             36.8   （已转股 $39.4M）
+  Other current liabilities                            256.0           18.4   （含 ARC 递延收入 $242.2M）
+Total current liabilities                           73,602.2       75,328.4
+  Deferred tax liabilities, net                         28.5           28.7
+  Other non-current liabilities                         24.8           25.3
+Total liabilities                                   73,655.5       75,382.4
+
+EQUITY
+  Common stock (A+B)                                     0.0            0.0
+  Treasury stock                                        (2.6)          (2.7)
+  Additional paid-in capital                         4,694.0        4,610.2
+  Accumulated deficit                               (1,189.2)      (1,292.7)
+  AOCI                                                   6.4           14.5
+Total equity attributable to common                  3,508.6        3,329.3
+  NCI                                                    1.4            1.4
+Total stockholders' equity                           3,510.0        3,330.8
+Total liabilities & equity                          77,165.5       78,713.2
+
+Shares outstanding (M): Class A 233.5 + Class B 19.2 = 252.7（Dec-25: 223.6 + 18.7 = 242.3，+4.3%）
+
+BS Key Metrics（计算）:
+  储备覆盖: 隔离储备现金 73,161.2 − 持有人存款 72,927.5 = +233.7（覆盖率 100.32%）
+  公司可用现金（Cash + 自持稳定币对应现金）: 2,619.4 | 有息负债: 0
+  Goodwill + Intangibles / Equity: 712.3 / 3,510.0 = 20.3%
+  AR / Quarterly Revenue: 15.0%（Q4'25: 8.2%）
+  USDC 储备构成（10-Q MD&A）: Circle Reserve Fund $61,917M（84%，Q2 平均收益 3.57%）+ 银行现金 $11,428M（2.98%）；FDIC 保额合计仅 $1.8M
+
+======================================================================
+CASH FLOW STATEMENT（10-Q；Q2 单季 = H1 − Q1）
+======================================================================
+                                               H1 FY2026  Q1 FY2026  Q2 FY2026  H1 FY2025
+Net income from cont. ops                         103.5       55.2       48.2     (417.3)
+D&A                                                56.7       26.8       29.9       28.1
+Stock-based compensation                          105.4       51.8       53.6      447.7
+Change in FV (convertible/warrant/embedded)         6.7                             170.1
+Other current liabilities（含 ARC 预售）          216.1       (5.6)     221.7       (4.3)
+Accounts receivable                               (24.5)                             (8.6)
+Net cash from operating activities                538.5       21.1      517.4      303.7
+  其中 ARC 预售现金                                222.0         —       222.0         —
+  核心 OCF（剔除 ARC）                             316.5       21.1      295.4      303.7
+Capitalization of software development           (35.8)     (15.6)     (20.2)     (24.9)
+Purchase of long-lived assets                     (10.4)      (9.4)      (1.0)      (7.4)
+CapEx 合计                                         (46.2)     (25.0)     (21.2)     (32.3)
+FCF（OCF − CapEx）                                 492.3       (3.9)     496.2      271.4
+FCF（剔除 ARC）                                    270.3       (3.9)     274.2      271.4
+Net cash used in investing                        (57.2)     (35.2)     (22.0)     (46.1)
+Net changes in deposits held for stablecoin holders (2,011.5) 1,856.3  (3,867.8)  17,339.5
+RSU withholding tax payments                     (149.5)     (80.2)     (69.3)     (121.8)
+Proceeds from stock options                        41.6       14.4       27.2        6.8
+Net cash from financing                        (2,115.2)   1,791.3   (3,906.5)  17,797.1
+
+历史 OCF 推算: Q1'25 56.6 | Q2'25 247.1 | Q3'25 −10.7（9M'25 293.0 − H1 303.7）| Q4'25 ≈249（FY25 542 − 293.0）
+历史 CapEx: Q1'25 17.5 | Q2'25 14.7 | Q3'25 19.7 | Q4'25 16.6 | Q1'26 25.0 | Q2'26 21.2
+
+======================================================================
+INTEREST RATE SENSITIVITY（10-Q Item 3；假设 USDC 流通量维持 2026-06-30 水平，12 个月影响，$M）
+======================================================================
+Change from avg yield 3.49% (Jun-26)   Reserve income   Dist & txn costs   Net (RLDC)
+  +200 bps                                 +1,475            +720            +755
+  +100 bps                                   +737            +360            +377
+  −100 bps                                   −737            −360            −377
+  −200 bps                                 −1,475            −720            −755
+
+======================================================================
+OPERATING METRICS（8-K）
+======================================================================
+USDC on Platform (EoP)                 $12.4B (+106%)
+USDC on Platform (daily wtd avg %)     19.5% (+1,204bp; Q2'25 7.4%)
+USDC Minted / Redeemed                 $83B (+97%) / $87B (+113%)
+Stablecoin market share (EoP)          27% (−66bp)
+Meaningful wallets                     7.0M (+24%)
+USDC onchain tx volume                 $14.8T (+151%)
+CPN annualized TPV (T30D)              $14.7B（Q2 末）→ $23B（7/31，Call）
+Coinbase 平台 USDC 占比（EoP, Call）   30%（其中 Hyperliquid 约 6%）

@@ -1,0 +1,256 @@
+JPMORGAN CHASE & CO. (JPM) — Q3 FY2026 8-K STATEMENTS / BANK SPECIALTY WORKPAPER
+Period ended: 2026-09-30
+Release date: 2026-10-13
+Currency: USD in millions, except per-share data, ratios and where otherwise noted
+Primary source: 8-K Exhibit 99.2 earnings release financial supplement
+Supplemental sources: Q2 FY2026 10-Q (2026-08-06); Q3 FY2026 earnings call transcript
+Extraction status: [确认] unless otherwise marked
+
+IMPORTANT BASIS NOTES
+- “Reported” revenue follows U.S. GAAP; “Managed” revenue includes fully taxable-equivalent (FTE) adjustments.
+- JPM does not present a manufacturing-style gross profit or quarterly cash-flow statement in this 8-K supplement.
+- “Net yield on average interest-earning assets” is JPM’s disclosed closest analogue to NIM; it is not relabeled as a separately disclosed “NIM.”
+- Q3 2026 Form 10-Q was not yet present locally. Q3 portfolio-level CECL assumptions and detailed CRE/NBFI/leveraged-loan notes are therefore unavailable; latest note detail is from Q2 2026 10-Q and is explicitly dated.
+
+================================================================================
+1) HEADLINE ANCHOR / CONSOLIDATED INCOME STATEMENT
+================================================================================
+
+Metric                                      3Q26      2Q26      1Q26      4Q25      3Q25
+Reported total net revenue                 50,172     57,347     49,836     45,798     46,427
+FTE adjustment                                735        675        700        969        693
+Managed total net revenue                  50,907     58,022     50,536     46,767     47,120
+Noninterest revenue, reported              23,136     31,836     24,470     20,803     22,461
+Net interest income (NII), reported        27,036     25,511     25,366     24,995     23,966
+NII, managed                               27,145     25,622     25,479     25,108     24,071
+NII excluding Markets                      24,726     23,677     23,280     23,857     23,391
+Noninterest expense                        27,295     27,316     26,850     23,983     24,281
+Pre-provision profit, managed              23,612     30,706     23,686     22,784     22,839
+Provision for credit losses (PCL)           2,743      2,515      2,507      4,655      3,403
+Income before income tax                   20,134     27,516     20,479     17,160     18,743
+Income tax expense                          4,829      6,361      3,985      4,135      4,350
+Net income                                 15,305     21,155     16,494     13,025     14,393
+Diluted EPS ($)                              5.57       7.70       5.94       4.63       5.07
+Diluted average shares                    2,683.0    2,694.2    2,720.2    2,740.5    2,767.6
+Effective tax rate (%)                       24.0       23.1       19.5       24.1       23.2
+
+Headline cross-check:
+- Earnings-call prepared remarks: net income $15.3B, EPS $5.57, managed revenue $50.9B.
+- EPS × diluted shares = $14.94B, versus $15.31B total net income; 2.4% difference is explained primarily by preferred dividends/common-income attribution and rounding. [通过]
+- Reported revenue $50.172B + FTE $0.735B = managed revenue $50.907B. [通过]
+- FMP verification: net income $15.305B and diluted EPS $5.57 match exactly; FMP “revenue” $76.192B and COGS/gross-profit fields are not usable for a bank because FMP grosses up interest expense. [口径差异]
+
+================================================================================
+2) BANK PROFITABILITY / CAPITAL / EFFICIENCY
+================================================================================
+
+Metric                                      3Q26      2Q26      1Q26      4Q25      3Q25
+Net yield on interest-earning assets (%)     2.48       2.40       2.50       2.54       2.45
+Net yield ex-Markets (%)                     3.70       3.65       3.72       3.76       3.73
+Overhead ratio, managed (%)                    54         47         53         51         52
+ROE (%)                                        17         24         19         15         17
+ROTCE (%)                                      20         29         23         18         20
+CET1 ratio, standardized (%)                 13.9       14.2       14.3       14.6       14.8
+SLR (%)                                        5.5        5.5        5.6        5.8        5.8
+CET1 capital                                304,142    302,619    291,152    288,469    287,297
+Standardized RWA                          2,183,531  2,132,428  2,039,324  1,981,692  1,935,868
+
+Efficiency check (3Q26): $27,295 / $50,907 = 53.62%, rounds to disclosed 54%.
+Interest-rate sensitivity / Earnings-at-Risk (3Q26, instantaneous parallel shock):
+  +100 bps: +$1.4B NII; -100 bps: -$2.2B NII.
+
+================================================================================
+3) CONSOLIDATED BALANCE SHEET
+================================================================================
+
+Metric (period-end)                         3Q26       2Q26       1Q26       4Q25       3Q25
+Total assets                             5,091,545  5,015,069  4,900,475  4,424,900  4,560,205
+Consumer loans ex-card                     393,102    391,743    391,660    402,258    393,084
+Credit card loans                          252,697    249,876    239,123    247,797    235,475
+Wholesale loans                            938,842    900,843    872,737    843,374    806,687
+Total loans                              1,584,641  1,542,462  1,503,520  1,493,429  1,435,246
+Allowance for loan losses                   26,272     26,152     25,928     25,765     25,735
+Total deposits                           2,780,793  2,713,700  2,675,520  2,559,320  2,548,476
+  U.S. noninterest-bearing                  636,070    625,874    595,424    583,342    589,105
+  U.S. interest-bearing                   1,535,474  1,500,791  1,508,682  1,452,729  1,433,404
+  Non-U.S. noninterest-bearing               39,945     42,044     43,775     37,057     34,255
+  Non-U.S. interest-bearing                 569,304    544,991    527,639    486,192    491,712
+Long-term debt                              460,160    460,523    448,764    435,206    427,203
+Common stockholders’ equity                 351,328    353,558    343,993    342,393    340,167
+Total stockholders’ equity                  372,368    374,598    364,038    362,438    360,212
+Loans-to-deposits ratio (%)                      57         57         56         58         56
+
+Average balances:
+Average loans                             1,559,085  1,521,295  1,486,145  1,461,079  1,417,466
+Average interest-bearing deposits         2,078,869  2,047,761  1,991,590  1,949,049  1,913,958
+Average noninterest-bearing deposits        655,098    637,817    611,294    615,559    610,601
+
+================================================================================
+4) CREDIT QUALITY — PCL / NCO / ACL (5-QUARTER TREND)
+================================================================================
+
+Metric                                      3Q26      2Q26      1Q26      4Q25      3Q25
+PCL                                         2,743      2,515      2,507      4,655      3,403
+Net charge-offs (NCO)                       2,204      2,366      2,316      2,514      2,593
+Reserve build = PCL - NCO                      539        149        191      2,141        810
+Total ACL                                  31,929     31,366     31,097     30,942     28,804
+ACL / total retained loans (%)               1.75       1.79       1.82       1.83       1.88
+ACL / retained nonaccrual loans (%)            326        326        311        311        296
+ACL / annualized NCO (years)                  3.62       3.31       3.36       3.08       2.78
+Firmwide NCO rate (%)                         0.59       0.66       0.67       0.72       0.76
+Total nonaccrual loans                       9,366      9,364      9,583      9,857     10,106
+Nonaccrual loans / total loans (%)            0.59       0.61       0.64       0.66       0.70
+
+Interpretation:
+- Every displayed quarter is a reserve build, not a reserve release. Q3 build of $539M reduced, rather than boosted, current EPS.
+- ACL coverage years improved to 3.62x years because NCO fell, while ACL rose 11% YoY.
+- Reserve ratio declined to 1.75% from 1.88% YoY, but NCO and nonaccrual ratios also improved; this is not the “reserve ratio down + NCO up” warning combination.
+
+================================================================================
+5) ACL BY PORTFOLIO / CARD QUALITY
+================================================================================
+
+Allowance for loan losses                  3Q26      2Q26      1Q26      4Q25      3Q25
+Consumer ex-card                            1,800      1,796      1,789      1,920      1,903
+Credit card                                15,560     15,561     15,559     15,557     15,554
+Wholesale                                   8,912      8,795      8,580      8,288      8,278
+Total allowance for loan losses            26,272     26,152     25,928     25,765     25,735
+Lending-related commitments                 5,610      5,151      5,091      5,071      2,964
+Investment securities                          47         63         78        106        105
+Total ACL                                  31,929     31,366     31,097     30,942     28,804
+
+Portfolio reserve ratios (%)               3Q26      2Q26      1Q26      4Q25      3Q25
+Consumer ex-card ACL / retained loans        0.49       0.49       0.49       0.52       0.51
+Card ACL / card retained loans               6.16       6.23       6.51       6.28       6.61
+Wholesale ACL / wholesale retained loans     1.02       1.04       1.05       1.05       1.08
+
+Card Services / consumer credit            3Q26      2Q26      1Q26      4Q25      3Q25
+Card loans, period-end                    252,684    249,816    239,065    247,753    235,491
+Card NCO                                    1,833      2,025      2,044      1,897      1,860
+Card NCO rate (%)                            2.91       3.34       3.47       3.14       3.15
+Card 30+ day delinquency (%)                 1.97       1.91       2.17       2.16       2.14
+Card 90+ day delinquency (%)                 0.96       1.00       1.15       1.10       1.07
+Card sales volume ($B)                     376.0      373.1      337.6      359.7      344.4
+Card net revenue rate (%)                   10.76      10.37      10.78       9.86      10.03
+Card net yield on average loans (%)         10.67      10.39      10.85      10.40      10.28
+
+Q3 2026 ACL category limitation:
+- The supplement discloses consumer ex-card, card and wholesale ACL, but not standalone Q3 CRE/C&I/auto/home-lending ACL ratios. Do not infer them.
+
+================================================================================
+6) CRE / NBFI / LEVERAGED-LENDING RISK WORKPAPER
+================================================================================
+
+Q3 release data:
+- Commercial Real Estate Banking loans: $148.740B at 2026-09-30, +1% QoQ / +2% YoY.
+- Commercial Real Estate Banking revenue: $951M, +6% QoQ / +6% YoY.
+- CIB nonaccrual loans: $4.966B, -8% YoY; CIB NCO rate: 0.14% vs 0.43% YoY.
+
+Latest detailed note data (Q2 2026 10-Q, dated 2026-06-30):
+- CRE/real-estate-secured retained loans: $166.212B; criticized $10.339B (6.22%) vs 6.37% at 2025-12-31; criticized nonaccrual $1.523B (0.92%) vs 1.01%.
+- Broad Real Estate wholesale credit exposure: $230.417B; criticized performing $10.768B and criticized nonperforming $1.471B.
+- NBFI proxy — Asset Managers credit exposure: $176.789B vs $152.848B at 2025-12-31 (+15.7%); criticized performing $529M and criticized nonperforming $11M. The filing does not provide a standalone “NBFI ACL” number.
+- Leveraged-loan proxy only — C&I retained loans: $190.526B; criticized performing $14.195B plus criticized nonaccrual $2.120B = $16.315B, or 8.56%, vs 8.37% at 2025-12-31. The filing does not disclose a standalone leveraged-loan balance in the extracted table; C&I is broader and must not be equated with leveraged loans.
+- Management on the Q3 call said credit terms had become “a little bit loose,” citing too much leverage, weak covenants and priming of good assets, and said JPM was tightening somewhat.
+
+CECL macro assumptions (latest available Q2 2026 10-Q):
+- U.S. unemployment: 4Q26 4.2%, 2Q27 4.1%, 4Q27 4.1%.
+- U.S. real GDP YoY: 4Q26 1.7%, 2Q27 1.9%, 4Q27 2.0%.
+- Downside-scenario weighting was not present in the extracted local table; [缺失，不推算].
+- External actual check at 2026-10-24: September unemployment 4.2% (BLS), equal to JPM’s 4Q26 base assumption; latest Q2 real GDP was +2.2% SAAR (BEA), which is not directly comparable to JPM’s YoY assumption.
+
+================================================================================
+7) SEGMENTS
+================================================================================
+
+Managed revenue                             3Q26      2Q26      1Q26      4Q25      3Q25
+Consumer & Community Banking               21,171     20,272     19,568     19,396     19,473
+Commercial & Investment Bank               22,734     24,853     23,379     19,375     19,878
+Asset & Wealth Management                    6,909      6,851      6,374      6,516      6,066
+Corporate                                       93      6,046      1,215      1,480      1,703
+
+Net income                                  3Q26      2Q26      1Q26      4Q25      3Q25
+Consumer & Community Banking                5,670      5,311      4,976      3,642      5,009
+Commercial & Investment Bank                8,247      9,678      9,044      7,268      6,901
+Asset & Wealth Management                    1,843      1,957      1,775      1,808      1,658
+Corporate                                    (455)     4,209        699        307        825
+
+Selected Q3 YoY:
+- CCB revenue +9%; CIB +14%; AWM +14%.
+- Investment banking fees +14%; Fixed Income Markets -4%; Equity Markets +49%.
+- AUM $5.210T, +13%; total client assets $7.895T, +15%.
+- Debit and credit card sales volume $539.5B, +10%.
+
+================================================================================
+8) CAPITAL RETURN / PER-SHARE / VALUATION ANCHOR
+================================================================================
+
+Metric                                      3Q26      2Q26      1Q26      4Q25      3Q25
+Market capitalization                     878,555    870,104    788,205    868,793    858,683
+Common shares, period-end                  2,655.6    2,658.2    2,679.5    2,696.2    2,722.2
+Book value/share ($)                        132.30     133.01     128.38     126.99     124.96
+TBV/share ($)                               112.64     113.35     108.87     107.56     105.70
+Dividend/share ($)                            1.65       1.50       1.50       1.50       1.50
+Shares repurchased                            3.1       21.7       27.5       26.7       28.0
+Aggregate repurchases                       1,057      6,703      8,328      8,262      8,315
+
+Derived at 2026-09-30:
+- Implied share price = $878.555B / 2.6556B = $330.84.
+- P/TBV = $330.84 / $112.64 = 2.94x.
+- Annualized Q3 dividend yield = $6.60 / $330.84 = 2.00%.
+- Q3 annualized gross buyback yield = ($1.057B × 4) / $878.555B = 0.48%.
+- Gross shareholder yield proxy = 2.48%, before employee issuance and timing effects.
+
+================================================================================
+9) GUIDANCE / EARNINGS CALL FACTS
+================================================================================
+
+- Q4 2026 NII ex-Markets: approximately $25.5B.
+- Q4 2026 total NII: approximately $28.0B.
+- Implied FY2026 NII ex-Markets: approximately $97.2B.
+- Implied FY2026 total NII: approximately $106.2B.
+- Preliminary 2027 NII ex-Markets central case: approximately $107B; management attributed roughly one quarter of the ~$5B growth from Q4 annualized run-rate to the forward rate curve, with the remainder from balance-sheet growth/mix.
+- Q4 2026 expense: approximately $27.5B; implied FY2026 expense approximately $109.0B.
+- Card NCO rate guidance: approximately 3.2%.
+- Preliminary 2027 expense consensus around $114B was described by management as “not too far” from its early internal view, but no formal 2027 expense guidance was issued.
+- Transcript inconsistency: one Q&A line says Q4 NII ex-Markets “27.5,” but $25.5B annualizes to the stated ~$102B run-rate and matches prepared remarks. $25.5B is therefore retained; the conflicting transcript line is treated as transcription error.
+
+================================================================================
+10) CASH FLOW STATEMENT STATUS
+================================================================================
+
+Q3 standalone cash-flow statement: N/A in the 8-K earnings supplement.
+- The supplement provides income statement, balance sheet, average-balance/yield, capital and credit tables.
+- Historical 10-Q cash flows are year-to-date and are not substituted as a Q3 standalone cash-flow statement.
+- No CFO/FCF conclusion is made for this bank analysis.
+
+================================================================================
+11) EXTERNAL CONSENSUS / MARKET DATA (NOT COMPANY-FILED)
+================================================================================
+
+- FactSet/MarketWatch consensus: GAAP EPS $5.93 vs actual $5.57.
+- StockStory consensus: reported NII $26.85B vs actual $27.04B; revenue $51.68B vs reported actual $50.17B.
+- Benzinga consensus on managed revenue: $51.259B vs managed actual $50.907B; adjusted EPS $5.90 vs media-adjusted actual $5.75.
+- 2026-10-13 close: $331.43, -0.86% from $334.30 pre-release close; intraday $331.17–$344.36.
+
+Source links:
+- https://www.marketwatch.com/livecoverage/banks-jpmorgan-goldman-wellsfargo-citigroup-earnings/card/jpmorgan-earnings-lag-consensus-as-wells-fargo-s-narrowly-beat-yrxMmMi0inDejipzoE3d
+- https://stockstory.org/us/stocks/nyse/jpm/news/earnings/jpmorgan-chase-nysejpm-misses-q3-2026-sales-expectations
+- https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62353255/jpmorgan-analysts-boost-their-forecasts-after-q3-results
+- https://exa.ai/library/markets/stock/JPM?date=2026-10-13&view=daily
+
+================================================================================
+12) FMP VERIFICATION
+================================================================================
+
+Saved JSON:
+../log/JPM_FMP_Verify_2026Q3.json
+
+Verified:
+- Period 2026-09-30; filing date 2026-10-13.
+- Net income $15.305B and diluted EPS $5.57 agree with the 8-K.
+- EPS × diluted shares cross-check difference 2.4%, within tolerance.
+
+Not usable for bank interpretation:
+- FMP revenue $76.192B equals a grossed-up presentation and does not match JPM’s reported net revenue $50.172B or managed revenue $50.907B.
+- FMP COGS, gross profit, operating income, CFO, CapEx and FCF fields do not map cleanly to JPM’s bank reporting model.

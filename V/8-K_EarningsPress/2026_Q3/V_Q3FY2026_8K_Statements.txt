@@ -1,0 +1,230 @@
+================================================================================
+VISA INC (V) — Q3 FY2026 8-K STATEMENTS
+================================================================================
+Source: 8-K EX-99.1, Release Date 2026-07-28
+Fiscal Quarter Ended: June 30, 2026
+Currency: USD (In millions, except per share data)
+================================================================================
+
+================================================================================
+INCOME STATEMENT (GAAP) — Consolidated Statements of Operations
+================================================================================
+                                    Q3 FY2026    Q3 FY2025    YoY%     9M FY2026   9M FY2025
+Net Revenue                          11,633       10,172      +14.4%    33,764      29,276
+  Service revenue                     4,922        4,318      +14.0%
+  Data processing revenue             6,042        5,164      +17.0%
+  International transaction rev       3,853        3,635      +6.0%
+  Other revenue                       1,496        1,032      +45.0%
+  Client incentives                  (4,680)      (3,966)     +18.0%
+
+Operating Expenses:
+  Personnel                           2,458        1,749      +40.5%    6,063       5,219
+  Marketing                             649          421      +54.2%    1,604       1,108
+  Network and processing                280          224      +25.0%      773         655
+  Professional fees                     246          187      +31.6%      692         503
+  Depreciation & amortization           367          317      +15.8%    1,026         904
+  General & administrative              503          482      +4.4%     1,468       1,382
+  Litigation provision                  253          615      -58.9%    1,290       1,659
+Total Operating Expenses              4,756        3,995      +19.0%   12,916      11,430
+
+Operating Income                      6,877        6,177      +11.3%   20,848      17,846
+
+Non-operating Income (Expense):
+  Interest expense                     (194)         (39)    +397.4%     (566)       (379)
+  Investment income & other             150          195      -23.1%      451         504
+Total Non-operating                     (44)         156        —        (115)        125
+
+Income before income taxes            6,833        6,333      +7.9%    20,733      17,971
+Income tax provision                  1,205        1,061      +13.6%    3,231       3,003
+Effective Tax Rate                    17.6%        16.7%      +1pp      15.6%       16.7%
+
+Net Income                            5,628        5,272      +6.8%    17,502      14,968
+
+Diluted EPS (Class A)                 $2.97        $2.69     +10.4%    $9.14       $7.59
+Diluted Shares (Class A)              1,898        1,959      -3.1%    1,916       1,973
+
+GAAP OPM                              59.1%        60.7%     -1.6pp
+GAAP Net Margin                       48.4%        51.8%     -3.4pp
+
+================================================================================
+INCOME STATEMENT (NON-GAAP)
+================================================================================
+                                    Q3 FY2026    Q3 FY2025    YoY%
+Non-GAAP Operating Expenses           3,878        3,307      +17.3%
+Non-GAAP Non-operating                  (35)         191
+Non-GAAP Tax Rate                     18.4%        17.3%      +1.1pp
+Non-GAAP Net Income                   6,296        5,834      +7.9%
+Non-GAAP EPS                          $3.32        $2.98     +11.4%
+
+Non-GAAP OPM                          66.7%        67.5%     -0.8pp
+Non-GAAP Net Margin                   54.1%        57.4%     -3.3pp
+
+GAAP-to-Non-GAAP Adjustments (Q3 FY2026):
+  Severance costs                                  ($563)M
+  Litigation provision (MDL)                       ($237)M
+  Amortization of acquired intangibles              ($64)M
+  Acquisition-related costs                         ($14)M
+  Equity investment losses (non-op)                   $9M
+  Deferred tax benefit                               $18M
+  Total NI impact (after tax)                      +$668M
+
+================================================================================
+QUARTERLY TREND — Income Statement (5 Quarters)
+================================================================================
+                        Q3'26     Q2'26     Q1'26     Q4'25     Q3'25
+Net Revenue            11,633    11,230    10,901    10,724    10,172
+Personnel               2,458     1,841     1,764     1,742     1,749
+Marketing                 649       545       410       576       421
+Network & processing      280       260       233       239       224
+Professional fees         246       238       208       256       187
+D&A                       367       333       326       316       317
+G&A                       503       450       515       544       482
+Litigation provision      253       329       708       903       615
+Total OpEx              4,756     3,996     4,164     4,576     3,995
+Operating Income        6,877     7,234     6,737     6,148     6,177
+Interest expense         (194)     (178)     (194)     (210)      (39)
+Invest income & other     150       118       183       285       195
+Non-op total              (44)      (60)      (11)       75       156
+Pre-tax income          6,833     7,174     6,726     6,223     6,333
+Tax provision           1,205     1,153       873     1,133     1,061
+Net Income              5,628     6,021     5,853     5,090     5,272
+  QoQ Change              -7%       +3%      +15%       -3%
+
+================================================================================
+BALANCE SHEET — Consolidated (Unaudited)
+================================================================================
+                                    Jun 30, 2026    Sep 30, 2025
+ASSETS
+Cash and cash equivalents               12,359          17,164
+Restricted cash (litigation escrow)        888           2,990
+Investment securities (current)          1,433           1,833
+Settlement receivable                    2,400           4,191
+Accounts receivable                      3,527           3,126
+Customer collateral                      4,310           3,625
+Current portion client incentives        2,523           2,158
+Prepaid & other current assets           3,562           2,679
+Total Current Assets                    31,002          37,766
+
+Investment securities (non-current)        150             999
+Client incentives (non-current)          5,884           5,157
+PP&E, net                                4,858           4,236
+Goodwill                                20,825          19,879
+Intangible assets, net                  27,532          27,646
+Other assets                             4,339           3,944
+Total Assets                            94,590          99,627
+
+LIABILITIES
+Accounts payable                           553             555
+Settlement payable                       3,277           4,568
+Customer collateral                      4,310           3,625
+Accrued compensation & benefits          2,219           1,863
+Client incentives (current)             11,429          10,369
+Accrued liabilities                      5,409           5,466
+Current maturities of debt              2,996           5,569
+Accrued litigation                       1,274           3,033
+Total Current Liabilities               31,467          35,048
+
+Long-term debt                          20,862          19,602
+Deferred tax liabilities                 5,219           5,549
+Other liabilities                        1,864           1,519
+Total Liabilities                       59,412          61,718
+
+EQUITY
+Preferred stock                            514             745
+Additional paid-in capital              22,168          21,934
+Accumulated income                      12,753          15,106
+Accumulated other comprehensive I/L       (146)            248
+Total Equity                            35,178          37,909
+
+Total Liabilities & Equity             94,590          99,627
+
+================================================================================
+CASH FLOW — Consolidated (9 Months Ended June 30)
+================================================================================
+                                        9M FY2026    9M FY2025
+OPERATING ACTIVITIES
+Net income                                17,502       14,968
+  Client incentives (add-back)            13,194       11,503
+  Share-based compensation                   728          706
+  Depreciation & amortization              1,026          904
+  Deferred income taxes                     (638)         347
+  VE territory covered losses               (108)         (22)
+  Equity investment (gains)/losses            31          133
+  Other                                       16           70
+  Settlement receivable                    1,761         (211)
+  Accounts receivable                       (368)        (334)
+  Client incentives (paid)               (13,121)     (11,253)
+  Other assets                              (832)         (18)
+  Accounts payable                           (28)         (14)
+  Settlement payable                      (1,436)         619
+  Accrued & other liabilities                373       (1,199)
+  Accrued litigation                      (1,758)         622
+Net Cash from Operations                  16,342       16,821
+
+INVESTING ACTIVITIES
+Purchases of PP&E and technology          (1,178)      (1,093)
+Purchases of investment securities           (50)           —
+Proceeds from maturities/sales of inv     1,280        2,468
+Acquisitions, net                           (705)        (887)
+Purchases of other investments               (97)         (41)
+Other investing activities                    (5)         (43)
+Net Cash from Investing                     (755)         404
+
+FINANCING ACTIVITIES
+Repurchases of Class A stock            (16,430)     (13,389)
+Repayments of senior notes               (5,565)           —
+Dividends paid                           (3,852)      (3,488)
+Proceeds from issuance of senior notes    2,995        3,924
+Net commercial paper                      1,496            —
+Proceeds from equity plans                  204          341
+Taxes paid on equity plans                 (272)        (254)
+Other financing                            (116)         (97)
+Net Cash from Financing                 (21,540)     (12,963)
+
+FX Effect                                  (266)         416
+Net Change in Cash                       (6,219)       4,678
+Beginning Cash                           24,987       19,763
+Ending Cash (incl restricted)            18,768       24,441
+
+Supplemental:
+  Cash paid for income taxes (net)        4,887        3,587
+  Interest payments on debt                 600          539
+
+================================================================================
+KEY METRICS & RATIOS
+================================================================================
+Business Drivers (Q3 FY2026, YoY, Constant Dollars):
+  Payments Volume                         +10%
+  Cross-border Volume excl Intra-Europe   +12%
+  Cross-border Volume Total               +13%
+  Processed Transactions                  +10% (71.7 billion)
+
+Revenue Growth Engines:
+  Consumer Payments: driven by volume, cross-border, transactions
+  Commercial & Money Movement: +17% YoY (CC)
+  Value Added Services: +34% YoY (CC), $3.8B
+
+Profitability (Non-GAAP):
+  Operating Margin                        66.7% (vs 67.5% YoY)
+  Net Margin                              54.1% (vs 57.4% YoY)
+  Effective Tax Rate                      18.4% (vs 17.3% YoY)
+
+Capital Returns (Q3 FY2026):
+  Share repurchases                       $4.9B (14.5M shares @ $330.71 avg)
+  Dividends                               ~$1.3B ($0.670/share/quarter)
+  Total shareholder return (Q3)           ~$6.2B
+  Remaining buyback authorization         $28.4B
+
+Debt & Liquidity:
+  Total Debt (current + LT)              $23,858M
+  Cash + Investments                      $13,942M
+  Net Debt                                ~$9,916M
+
+Valuation Data Points:
+  Diluted Shares (Class A)                1,898M (Q3 FY2026)
+  Non-GAAP EPS (TTM est)                  $3.32+$3.14+$3.03+$2.65 ≈ $12.14
+  Annualized Q3 Non-GAAP EPS              $3.32 × 4 = $13.28
+
+================================================================================
+END OF STATEMENTS
+================================================================================

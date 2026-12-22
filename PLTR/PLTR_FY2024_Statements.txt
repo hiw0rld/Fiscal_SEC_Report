@@ -1,0 +1,134 @@
+==================================================================================
+PLTR — FY2024 Financial Statements
+==================================================================================
+Currency: USD (In thousands, except per share data)
+Fiscal Year End: December 31
+Data Sources: 10-K
+
+==================================================================================
+Income Statement (GAAP)                                    FY2024        FY2023
+==================================================================================
+Revenue                                                   2,865,507     2,225,012
+  - Product Revenue                                               —             —
+  - Service Revenue                                               —             —
+Cost of Revenue (Total)                                     565,990       431,105
+Gross Profit                                              2,299,517     1,793,907
+  Gross Margin %                                              80.3%         80.6%
+  Sales & Marketing                                         887,755       744,992
+  R&D                                                       507,878       404,624
+  General & Administrative                                  593,481       524,325
+  Restructuring & Other Charges                                   —             —
+  Total Operating Expenses                                1,989,114     1,673,941
+Operating Income (EBIT)                                     310,403       119,966
+  Operating Margin %                                          10.8%          5.4%
+  Interest Income                                           196,792       132,572
+  Other Income (Expense), Net                               -18,022       -15,447
+Income Before Tax (EBT)                                     489,173       237,091
+Income Tax Expense                                           21,255        19,716
+  Effective Tax Rate                                           4.3%          8.3%
+Net Income                                                  467,918       217,375
+  Less: NCI                                                   5,728         7,550
+Net Income Attributable to Common Stockholders              462,190       209,825
+  Net Margin %                                                16.3%          9.8%
+Diluted EPS                                                   $0.19         $0.09
+Basic EPS                                                     $0.21         $0.10
+Diluted Shares Outstanding                                2,450,818     2,297,927
+Basic Shares Outstanding                                  2,250,163     2,147,446
+
+--- EBITDA (from GAAP) ---
+EBITDA (GAAP OI + D&A)                                     341,990       153,320
+  EBITDA Margin %                                             11.9%          6.9%
+
+==================================================================================
+Balance Sheet (GAAP)                                       FY2024        FY2023
+==================================================================================
+--- Assets ---
+Total Assets                                              6,340,884     4,522,425
+  Cash & Cash Equivalents                                 2,098,524       831,047
+  Marketable Securities                                   3,131,463     2,843,132
+  Accounts Receivable, Net                                  575,048       364,784
+  Prepaid Expenses & Other Current Assets                   129,254        99,655
+  Total Current Assets                                    5,934,289     4,138,618
+  Net PP&E                                                   39,638        47,758
+  Operating Lease Right-of-Use Assets                       200,740       182,863
+  Other Assets                                              166,217       153,186
+  Goodwill                                                        —             —
+  Intangible Assets, Net                                          —             —
+
+--- Liabilities ---
+Total Liabilities                                         1,246,477       961,460
+  Accounts Payable                                              103        12,122
+  Accrued Liabilities                                       427,046       222,991
+  Deferred Revenue (Current)                                259,624       246,901
+  Customer Deposits (Current)                               265,252       209,828
+  Operating Lease Liabilities (Current)                      43,993        54,176
+  Total Current Liabilities                                 996,018       746,018
+  Deferred Revenue (Non-Current)                             39,885        28,047
+  Customer Deposits (Non-Current)                             1,663         1,477
+  Operating Lease Liabilities (Non-Current)                 195,226       175,216
+  Other Non-Current Liabilities                              13,685        10,702
+  Long-Term Debt                                                  —             —
+
+--- Shareholders' Equity ---
+Total Equity                                              5,094,407     3,560,965
+  Palantir's Stockholders' Equity                         5,003,275     3,475,561
+  Noncontrolling Interests                                   91,132        85,404
+  Common Stock                                                2,339         2,200
+  Additional Paid-in Capital (APIC)                      10,193,970     9,122,173
+  Accumulated Other Comprehensive Income (Loss)              -5,611           801
+  Accumulated Deficit                                    -5,187,423    -5,649,613
+
+--- Supplemental ---
+Total Debt (Book Value)                                           0             0
+  Net Debt                                               -2,098,524      -831,047
+Working Capital                                           4,938,271     3,392,600
+Book Value per Share                                          $2.22         $1.62
+Tangible Book Value                                       5,094,407     3,560,965
+
+==================================================================================
+Cash Flow Statement (GAAP)                                 FY2024        FY2023
+==================================================================================
+--- Operating Activities ---
+Cash from Operations (CFO)                                1,153,865       712,183
+  Net Income                                                467,918       217,375
+  Depreciation & Amortization                                31,587        33,354
+  Stock-Based Compensation                                  691,638       475,903
+  Changes in Operating Assets & Liabilities:
+    (net details in 10-K)
+
+--- Investing Activities ---
+Cash from Investing (CFI)                                  -340,655    -2,711,180
+  Capital Expenditures (CapEx)                              -12,634       -15,114
+  Purchases of Marketable Securities                     -5,403,913    -5,651,420
+  Proceeds from Sales/Redemption of Marketable Securities 5,073,507     2,889,268
+  Other Investing                                            -5,615        51,072
+
+--- Financing Activities ---
+Cash from Financing (CFF)                                   463,364       218,839
+  Proceeds from Exercise of Stock Options                   745,396       218,238
+  Repurchases of Common Stock                               -64,196             —
+  Taxes Related to Net Share Settlement                    -218,280             —
+  Other                                                         444           601
+
+--- Supplemental ---
+Free Cash Flow (CFO - CapEx)                              1,141,231       697,069
+  FCF Margin %                                                39.8%         31.3%
+Effect of Foreign Exchange                                   -6,745         2,930
+Net Change in Cash                                        1,269,829    -1,777,228
+Cash at Beginning of Period                                 850,107     2,627,335
+Cash at End of Period                                     2,119,936       850,107
+Cash Paid for Income Taxes                                   16,179        13,515
+CapEx as % of Revenue                                         0.4%
+
+==================================================================================
+Key Ratios (FY2024)
+==================================================================================
+  GAAP Gross Margin %              80.3%
+  GAAP Operating Margin %          10.8%
+  GAAP Net Margin %                16.3%
+  EBITDA Margin %                  11.9%
+  FCF Margin %                     39.8%
+  ROE                              10.8%  (NI / avg Equity)
+  ROA                              8.6%   (NI / avg Total Assets)
+  Net Debt / Equity                -0.41x
+  CapEx as % of Revenue            0.4%

@@ -1,0 +1,145 @@
+==================================================================================
+AVGO — FY2024 Financial Statements
+==================================================================================
+Currency: USD (In millions, except per share data)
+Data Sources: 10-K, 8-K Earnings Press Release
+
+==================================================================================
+Income Statement (GAAP)                                    FY2024        FY2023
+==================================================================================
+Revenue (Total Net Revenue)                                   51,574        35,819
+  - Product Revenue                                           30,359        27,891
+  - Service Revenue                                           21,215         7,928
+Cost of Revenue (Total)                                       19,065        11,129
+Gross Profit                                                  32,509        24,690
+  Gross Margin %                                               63.0%         68.9%
+  R&D                                                          9,310         5,253
+  SG&A                                                         4,959         1,592
+  Restructuring & Other Charges                                1,533           244
+  Total Operating Expenses                                    19,046         8,483
+Operating Income (EBIT)                                       13,463        16,207
+  Operating Margin %                                           26.1%         45.2%
+  Interest Expense                                            -3,953        -1,622
+  Other Income (Expense), Net                                    406           512
+Income Before Tax (EBT)                                        9,916        15,097
+Income Tax Expense                                             3,748         1,015
+  Effective Tax Rate                                           37.8%          6.7%
+Net Income, GAAP                                               5,895        14,082
+  Net Margin %                                                 11.4%         39.3%
+Diluted EPS                                                    $1.23         $3.30
+Basic EPS                                                      $1.27         $3.39
+Diluted Shares Outstanding                                     4,778         4,272
+Basic Shares Outstanding                                       4,624         4,149
+
+==================================================================================
+Income Statement (Non-GAAP)                                FY2024        FY2023
+==================================================================================
+Non-GAAP Gross Margin                                         39,459        26,757
+  Non-GAAP Gross Margin %                                      76.5%         74.7%
+Non-GAAP Operating Income                                     30,736        22,125
+  Non-GAAP Operating Margin %                                  59.6%         61.8%
+Non-GAAP Net Income                                           23,733        18,378
+Non-GAAP Diluted EPS                                           $4.87         $4.22
+Adjusted EBITDA                                               31,897        23,213
+  Adjusted EBITDA Margin %                                     61.8%         64.8%
+Free Cash Flow                                                19,414        17,633
+
+--- Non-GAAP Adjustments (add-backs) ---
+  Amortization of Acquired Intangibles                         9,267         3,247
+  Stock-Based Compensation (SBC)                               5,670         2,171
+  Restructuring & Other Charges                                1,787           248
+  Acquisition-Related Costs                                      549           252
+
+--- EBITDA (from GAAP) ---
+EBITDA (GAAP OI + all D&A)                                    23,473        20,042
+  EBITDA Margin %                                              45.5%         56.0%
+
+==================================================================================
+Balance Sheet (GAAP)                                       FY2024        FY2023
+==================================================================================
+--- Assets ---
+Total Assets                                                 165,645        72,861
+  Cash & Cash Equivalents                                      9,348        14,189
+  Accounts Receivable, Net                                     4,416         3,154
+  Inventories                                                  1,760         1,898
+  Prepaid Expenses                                                 —             —
+  Other Current Assets                                         4,071         1,606
+  Total Current Assets                                        19,595        20,847
+  Net PP&E                                                     2,521         2,154
+  Goodwill                                                    97,873        43,653
+  Intangible Assets, Net                                      40,583         3,867
+  Other Long-Term Assets                                       5,073         2,340
+
+--- Liabilities ---
+Total Liabilities                                             97,967        48,873
+  Accounts Payable                                             1,662         1,210
+  Accrued Expenses                                             1,971           935
+  Current Portion of LT Debt                                   1,271         1,608
+  Other Current Liabilities                                   11,793         3,652
+  Total Current Liabilities                                   16,697         7,405
+  Long-Term Debt                                              66,295        37,621
+  Other Long-Term Liabilities                                 14,975         3,847
+
+--- Shareholders' Equity ---
+Total Stockholders' Equity                                    67,678        23,988
+  Additional Paid-in Capital (APIC)                           67,466        21,095
+  Retained Earnings                                                —         2,682
+  Treasury Stock                                                   —             —
+  AOCI                                                           207           207
+
+--- Supplemental ---
+Total Debt (Book Value)                                       67,566        39,229
+  Net Debt                                                    58,218        25,040
+Working Capital                                                2,898        13,442
+Book Value per Share                                          $14.64         $5.78
+Tangible Book Value                                          -70,778       -23,532
+
+==================================================================================
+Cash Flow Statement (GAAP)                                 FY2024        FY2023
+==================================================================================
+--- Operating Activities ---
+Cash from Operations (CFO)                                    19,962        18,085
+  Depreciation                                                   593           502
+  Amortization of Intangibles                                  9,417         3,333
+  Stock-Based Compensation                                     5,741         2,171
+  Deferred Income Tax                                          1,965          -501
+
+--- Investing Activities ---
+Cash from Investing (CFI)                                    -23,070          -689
+  Capital Expenditures (CapEx)                                  -548          -452
+  Acquisitions                                               -25,978           -53
+  Divestitures / Sale of Business                              3,485             —
+  Purchase of Investments                                       -175          -346
+  Sale/Maturity of Investments                                   156           228
+
+--- Financing Activities ---
+Cash from Financing (CFF)                                     -1,733       -15,623
+  Long-Term Debt Issued                                       39,954             —
+  Long-Term Debt Repaid                                      -19,608          -403
+  Common Stock Issued                                            190           122
+  Common Stock Repurchased                                    -7,176        -5,824
+  Dividends Paid                                              -9,814        -7,645
+
+--- Supplemental ---
+Free Cash Flow (CFO - CapEx)                                  19,414        17,633
+  FCF Margin %                                                 37.6%         49.2%
+Net Change in Cash                                            -4,841         1,773
+Cash at Beginning of Period                                   14,189        12,416
+Cash at End of Period                                          9,348        14,189
+CapEx as % of Revenue                                           1.1%
+
+==================================================================================
+Key Ratios (FY2024)
+==================================================================================
+  GAAP Gross Margin %              63.0%
+  GAAP Operating Margin %          26.1%
+  GAAP Net Margin %                11.4%
+  EBITDA Margin %                  45.5%
+  FCF Margin %                     37.6%
+  Non-GAAP Operating Margin %      59.6%
+  Adjusted EBITDA Margin %         61.8%
+  ROE                              12.9%
+  ROA                              4.9%
+  Total Debt / Equity              1.00x
+  Net Debt / Equity                0.86x
+  Interest Coverage (OI/IntExp)    3.41x

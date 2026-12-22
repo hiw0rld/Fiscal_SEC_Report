@@ -1,0 +1,116 @@
+==================================================================================
+GOOGL — FY2023 Financial Statements
+==================================================================================
+Currency: USD (In millions, except per share data)
+Data Sources: 10-K, 8-K Earnings Press Release
+
+==================================================================================
+Income Statement (GAAP)                                    FY2023        FY2022
+==================================================================================
+Revenue (Total Net Revenue)                                      479           481
+  - Product Revenue                                                —             —
+  - Service Revenue                                                —             —
+Cost of Revenue (Total)                                          479           481
+Gross Profit                                                       —             —
+  Gross Margin %                                                   —             —
+  R&D                                                            848           870
+  SG&A                                                           264           237
+  Restructuring & Other Charges                                    —             —
+  Total Operating Expenses                                         —             —
+Operating Income (EBIT)                                            —             —
+  Operating Margin %                                               —             —
+  Interest Expense                                              -346          -357
+  Other Income (Expense), Net                                 12,020        -3,514
+Income Before Tax (EBT)                                            —             —
+Income Tax Expense                                                 —             —
+  Effective Tax Rate                                               —             —
+Net Income, GAAP                                                   —             —
+  Net Margin %                                                     —             —
+Diluted EPS                                                ($581.00)      ($77.00)
+Basic EPS                                                      $5.69         $5.69
+Diluted Shares Outstanding                                         —             —
+Basic Shares Outstanding                                       6,006           909
+
+--- EBITDA (from GAAP) ---
+EBITDA (GAAP OI + all D&A)                                         —             —
+  EBITDA Margin %                                                  —             —
+
+==================================================================================
+Balance Sheet (GAAP)                                       FY2023        FY2022
+==================================================================================
+--- Assets ---
+Total Assets                                                 365,264       402,392
+  Cash & Cash Equivalents                                     21,879        24,048
+  Accounts Receivable, Net                                    40,258        47,964
+  Inventories                                                      —             —
+  Prepaid Expenses                                                 —             —
+  Other Current Assets                                        10,775        12,650
+  Total Current Assets                                       164,795       171,530
+  Net PP&E                                                   112,668       134,345
+  Goodwill                                                    28,960        29,198
+  Intangible Assets, Net                                           —             —
+  Other Long-Term Assets                                       8,707        10,051
+
+--- Liabilities ---
+Total Liabilities                                            109,120       119,013
+  Accounts Payable                                             5,128         7,493
+  Accrued Expenses                                            14,028        15,140
+  Current Portion of LT Debt                                       —             —
+  Other Current Liabilities                                   37,866        46,168
+  Total Current Liabilities                                   69,300        81,814
+  Long-Term Debt                                              14,701        13,253
+  Other Long-Term Liabilities                                  2,247         1,616
+
+--- Shareholders' Equity ---
+Total Stockholders' Equity                                   256,144       283,379
+  Additional Paid-in Capital (APIC)                           68,184        76,534
+  Retained Earnings                                          195,563       211,247
+  Treasury Stock                                                   —             —
+  AOCI                                                        -7,603        -4,402
+
+--- Supplemental ---
+Total Debt (Book Value)                                       14,701        13,253
+  Net Debt                                                    -7,178       -10,795
+Working Capital                                               95,495        89,716
+Book Value per Share                                          $42.65       $311.75
+Tangible Book Value                                          227,184       254,181
+
+==================================================================================
+Cash Flow Statement (GAAP)                                 FY2023        FY2022
+==================================================================================
+--- Operating Activities ---
+Cash from Operations (CFO)                                    91,652        91,495
+  Depreciation                                                10,273        13,475
+  Stock-Based Compensation                                    15,376        19,362
+  Deferred Income Tax                                          1,808        -8,081
+
+--- Investing Activities ---
+Cash from Investing (CFI)                                    -35,523       -20,298
+  Capital Expenditures (CapEx)                               -24,640       -31,485
+  Acquisitions                                                -2,618        -6,969
+  Divestitures / Sale of Business                                  —             —
+  Purchase of Investments                                          —             —
+  Sale/Maturity of Investments                                     —             —
+
+--- Financing Activities ---
+Cash from Financing (CFF)                                    -61,362       -69,757
+  Long-Term Debt Issued                                       20,199        52,872
+  Long-Term Debt Repaid                                      -21,435       -54,068
+  Common Stock Issued                                              —             —
+  Common Stock Repurchased                                         —             —
+  Dividends Paid                                                   —             —
+
+--- Supplemental ---
+Free Cash Flow (CFO - CapEx)                                  67,012        60,010
+  FCF Margin %                                              13990.0%      12476.1%
+Net Change in Cash                                            -5,520           934
+Cash at Beginning of Period                                   26,465        20,945
+Cash at End of Period                                         20,945        21,879
+CapEx as % of Revenue                                        5144.1%
+
+==================================================================================
+Key Ratios (FY2023)
+==================================================================================
+  FCF Margin %                     13990.0%
+  Total Debt / Equity              0.06x
+  Net Debt / Equity                -0.03x

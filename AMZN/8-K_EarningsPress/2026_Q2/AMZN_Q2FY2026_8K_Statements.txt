@@ -1,0 +1,290 @@
+AMZN Q2 FY2026 8-K Statements (Condensed Consolidated)
+Currency: USD (In millions, except per share data)
+Source: 8-K EX-99.1, Released 2026-07-30
+Fiscal Year End: December 31
+
+================================================================================
+INCOME STATEMENT (GAAP) — Condensed Consolidated Statements of Operations
+================================================================================
+                                        Q2 2025     Q2 2026     H1 2025     H1 2026
+                                        -------     -------     -------     -------
+Net product sales                        68,246      77,602     132,216     148,906
+Net service sales                        99,456     123,004     191,153     233,219
+Total net sales                         167,702     200,606     323,369     382,125
+  Revenue YoY                                                                 +20%
+
+Operating expenses:
+  Cost of sales                          80,809      95,778     157,785     183,241
+  Fulfillment                            25,976      29,633      50,569      56,922
+  Technology and infrastructure          27,166      33,158      50,160      62,725
+  Sales and marketing                    11,416      11,698      21,179      22,012
+  General and administrative              2,965       2,788       5,593       5,375
+  Other operating expense (income), net     199          90         507         537
+Total operating expenses                148,531     173,145     285,793     330,812
+
+Gross Profit [推算]                      86,893     104,828     165,584     198,884
+  Gross Margin                            51.8%       52.3%       51.2%       52.1%
+
+Operating income                         19,171      27,461      37,576      51,313
+  Operating Margin                        11.4%       13.7%       11.6%       13.4%
+  OI YoY                                                                      +43%
+
+Interest income                           1,085       1,295       2,151       2,430
+Interest expense                           (516)     (1,314)     (1,057)     (2,114)
+Other income (expense), net               1,117      53,415       3,866      69,062
+  ↳ Primarily: Anthropic mark-to-market ~$50.5B upward adjustment in Q2 2026
+Total non-operating income                1,686      53,396       4,960      69,378
+
+Income before income taxes               20,857      80,857      42,536     120,691
+Provision for income taxes               (2,678)    (18,199)     (7,231)    (27,759)
+  Effective Tax Rate                      12.8%       22.5%       17.0%       23.0%
+Equity-method investment activity           (15)        (11)        (14)        (30)
+Net income                               18,164      62,647      35,291      92,902
+  Net Margin                              10.8%       31.2%       10.9%       24.3%
+  NI YoY                                                                     +245%
+
+Basic earnings per share                  $1.71       $5.82       $3.32       $8.64
+Diluted earnings per share                $1.68       $5.75       $3.27       $8.53
+Basic shares                             10,637      10,769      10,620      10,756
+Diluted shares                           10,806      10,903      10,800      10,889
+
+================================================================================
+NON-CORE EARNINGS ANALYSIS (Rule 2 盈利质量)
+================================================================================
+Other income (expense), net Q2 2026 = $53,415M breakdown (from 10-Q Note):
+  Anthropic nonvoting preferred stock upward adjustment    ~$50,500M
+  Marketable equity securities valuation gains               $1,319M
+  Equity warrant valuation gains                             $1,449M
+  Other items (reclassifications, etc.)                       ~$147M
+
+Pre-tax non-operating income: $53,415M / Pre-tax total $80,857M = 66.1% of pretax income
+After-tax non-operating (est @21%): ~$42,198M / GAAP NI $62,647M = 67.3% of GAAP NI
+
+Core Operating Analysis:
+  Core Pre-tax Income = OI + Interest Income - Interest Expense = $27,442M
+  Core NI (est @~25% core ETR) ≈ $20,582M
+  Core EPS ≈ $1.89 (vs GAAP $5.75 → non-operating inflates 3.04x)
+  Core Net Margin ≈ 10.3% (vs GAAP 31.2%)
+  ⚠️ 触发盈利质量警示: 非经营性占GAAP NI > 20% (实际67%)
+
+Q2 2025 Core:
+  Other income = $1,117M → After-tax ~$883M
+  Core NI ≈ $18,164 - $883 = $17,281M → Core EPS ≈ $1.60
+  Core EPS YoY: ($1.89 - $1.60) / $1.60 = +18.1%
+
+================================================================================
+EBITDA BRIDGE
+================================================================================
+                                        Q2 2025     Q2 2026
+                                        -------     -------
+Operating Income                         19,171      27,461
+Add: D&A (from CF)                       15,227      19,988
+Core EBITDA                              34,398      47,449
+  Core EBITDA Margin                      20.5%       23.7%
+  Core EBITDA YoY                                      +38%
+
+Note: FMP EBITDA = $102,159M includes $53.4B Other Income — NOT operational
+
+================================================================================
+SEGMENT RESULTS
+================================================================================
+                                        Q2 2025     Q2 2026     YoY
+                                        -------     -------     ---
+North America
+  Net sales                             100,068     116,177     +16%
+  Operating income                        7,517       9,123     +21%
+  Operating margin                         7.5%        7.9%
+
+International
+  Net sales                              36,761      42,197     +15%
+  Operating income                        1,494       1,717     +15%
+  Operating margin                         4.1%        4.1%
+
+AWS
+  Net sales                              30,873      42,232     +37%
+  Operating income                       10,160      16,621     +64%
+  Operating margin                        32.9%       39.4%    +650bp
+
+AWS ARR: $169B ($42,232 × 4)
+AWS AI Revenue ARR: >$25B (triple-digit YoY growth)
+AWS Chips Revenue ARR: >$25B (triple-digit YoY growth)
+AWS Backlog: $496B (triple-digit YoY growth)
+
+================================================================================
+REVENUE BY LINE (Table 7)
+================================================================================
+                                Q1'25   Q2'25   Q3'25   Q4'25   Q1'26   Q2'26   YoY
+                                -----   -----   -----   -----   -----   -----   ---
+Online stores                  57,407  61,485  67,407  82,988  64,254  70,432   +15%
+Physical stores                 5,533   5,595   5,578   5,855   5,785   5,794    +4%
+3P seller services             36,512  40,348  42,486  52,816  41,578  46,780   +16%
+Advertising services           13,921  15,694  17,703  21,317  17,243  19,809   +26%
+Subscription services          11,715  12,208  12,574  13,122  13,427  13,730   +12%
+AWS                            29,267  30,873  33,006  35,579  37,587  42,232   +37%
+Other                           1,312   1,499   1,415   1,709   1,645   1,829   +22%
+
+================================================================================
+BALANCE SHEET — Condensed Consolidated
+================================================================================
+                                        Dec 31, 2025  Jun 30, 2026
+                                        ------------  ------------
+ASSETS
+Cash and cash equivalents                     86,810        78,213
+Marketable securities                         36,219        44,775
+Inventories                                   38,325        38,184
+Accounts receivable, net and other            67,729        88,092
+Total current assets                         229,083       249,264
+
+Property and equipment, net                  357,025       446,046
+Operating leases                              86,054        92,743
+Goodwill                                      23,273        23,504
+Other assets                                 122,607       284,132
+  ↳ Includes Anthropic ~$92.5B + OpenAI preferred stock
+Total assets                                 818,042     1,095,689
+
+LIABILITIES
+Accounts payable                             121,909       147,440
+Accrued expenses and other                    75,520        73,406
+Unearned revenue                              20,576        20,428
+Total current liabilities                    218,005       241,274
+Long-term lease liabilities                   87,339        94,338
+Long-term debt                                65,648       128,894
+Other long-term liabilities                   35,985        79,563
+Total stockholders' equity                   411,065       551,620
+Total liabilities and equity                 818,042     1,095,689
+
+Key BS Metrics:
+  Cash + Marketable Securities              123,029       122,988
+  Total Debt (face value)                    68,836       132,995
+  Net Debt (Debt - Cash - Mkt Sec)          (54,193)       10,007
+    ↳ Flipped from net cash to net debt in H1 2026
+  Goodwill / Total Equity                      5.7%          4.3%
+  D/E (LT Debt / Equity)                     0.160         0.234
+  Total Lease Liabilities (Op+Fin)          101,538       109,771
+
+================================================================================
+CASH FLOW STATEMENT — Condensed Consolidated
+================================================================================
+                                        Q2 2025     Q2 2026     H1 2025     H1 2026     TTM'25      TTM'26
+                                        -------     -------     -------     -------     ------      ------
+Net income                               18,164      62,647      35,291      92,902      70,623     135,281
+D&A + content + leases + other           15,227      19,988      29,489      38,933      58,562      75,200
+Stock-based compensation                  6,534       6,038      10,223      10,070      20,551      19,314
+Non-operating (income)/expense           (1,258)    (53,381)     (4,075)    (69,013)     (4,702)    (79,818)
+Deferred income taxes                        11      17,691         518      30,489      (2,407)     41,441
+Changes in working capital               (6,163)     (7,596)    (21,916)    (31,962)    (21,490)    (29,015)
+Net cash from operations                 32,515      45,387      49,530      71,419     121,137     161,403
+
+CapEx (Purchases of PP&E)               (32,183)    (54,208)    (57,202)    (98,411)   (107,656)   (173,028)
+Proceeds from PP&E                          815       1,132       1,579       2,101       4,703       4,021
+Acquisitions & investments               (1,700)    (24,359)     (1,652)    (39,767)     (4,809)    (41,956)
+  ↳ Q2 2026 includes $5.0B Anthropic Series G + OpenAI investment
+Marketable securities (net)               (6,356)     (1,810)    (11,952)     (7,380)    (15,807)     (5,812)
+Net cash from investing                  (39,424)    (79,245)    (69,227)   (143,457)   (123,569)   (216,775)
+
+Debt proceeds (net)                       (2,050)     10,600      (1,571)     63,950        (402)     77,067
+Finance lease repayments                    (411)       (395)       (821)       (863)     (1,556)     (1,599)
+Other financing                              (78)        (59)       (194)       (174)       (694)       (308)
+Net cash from financing                   (2,539)     10,146      (2,586)     62,913      (8,652)     75,160
+
+Free Cash Flow = CFO - Net CapEx            332      (8,821)     (7,672)    (26,992)     13,481      (7,604)
+  [FCF TTM from 8-K supplement = $(7,604)]
+
+================================================================================
+KEY METRICS TRENDS (6 Quarters)
+================================================================================
+                                Q1'25   Q2'25   Q3'25   Q4'25   Q1'26   Q2'26   Q2 YoY
+                                -----   -----   -----   -----   -----   -----   ------
+WW Net Sales ($M)             155,667 167,702 180,169 213,386 181,519 200,606    +20%
+  Rev YoY (ex-FX)                 10%     12%     12%     12%     15%     20%
+  Rev TTM ($M)                650,313 670,038 691,330 716,924 742,776 775,680    +16%
+  Rev TTM YoY (ex-FX)            11%     11%     11%     12%     13%     15%
+
+Operating Income ($M)          18,405  19,171  17,422  24,977  23,852  27,461    +43%
+  OI YoY (ex-FX)                  20%     30%      -1%     18%     30%     44%
+  OPM                           11.8%   11.4%    9.7%   11.7%   13.1%   13.7%
+  OI TTM ($M)                  71,691  76,190  76,201  79,975  85,422  93,712    +23%
+  OPM TTM                      11.0%   11.4%   11.0%   11.2%   11.5%   12.1%
+
+Net Income ($M)                17,127  18,164  21,187  21,192  30,255  62,647   +245%
+  Diluted EPS                   $1.59   $1.68   $1.95   $1.95   $2.78   $5.75   +242%
+  NI TTM ($M)                  65,944  70,623  76,482  77,670  90,798 135,281    +92%
+
+OCF TTM ($M)                  113,903 121,137 130,691 139,514 148,531 161,403    +33%
+  OCF TTM YoY                    15%     12%     16%     20%     30%     33%
+CapEx TTM ($M, net)            87,978 102,953 115,903 128,320 147,299 169,007    +64%
+FCF TTM ($M)                   25,925  18,184  14,788  11,194   1,232  (7,604)  -142%
+  OCF/CapEx TTM                 1.29x   1.18x   1.13x   1.09x   1.01x   0.95x
+
+AWS OPM                        39.5%   32.9%   34.6%   35.0%   37.7%   39.4%
+  AWS OPM TTM                  37.5%   36.8%   35.9%   35.4%   35.2%   36.8%
+NA OPM                          6.3%    7.5%    4.5%    9.0%    7.9%    7.9%
+Intl OPM                        3.0%    4.1%    2.9%    2.1%    3.6%    4.1%
+
+Employees (000s)                1,560   1,546   1,578   1,576   1,575   1,595    +3%
+WW Paid Units YoY                  8%     12%     11%     12%     15%     17%
+
+SBC ($M)                        3,689   6,534   4,847   4,397   4,032   6,038    -8%
+  SBC / Revenue                  2.4%    3.9%    2.7%    2.1%    2.2%    3.0%
+
+Shares (diluted, M)            10,800  10,806       —       —  10,876  10,903    +1%
+
+================================================================================
+DEBT SUMMARY (from 10-Q Note 5)
+================================================================================
+Issuance                        Face Value ($M)     Maturity        Rate
+-----------------------------   ---------------     --------        ----
+2014 Notes ($6.0B)                     2,750       2034-2044    4.80-4.95%
+2017 Notes ($17.0B)                   12,000       2027-2057    3.15-4.25%
+2020 Notes ($10.0B)                    7,750       2027-2060    1.20-2.70%
+2021 Notes ($18.5B)                   12,250       2028-2061    1.65-3.25%
+April 2022 Notes ($12.8B)             9,750       2027-2062    3.30-4.10%
+Dec 2022 Notes ($8.3B)                5,750       2027-2032    4.55-4.70%
+2025 Notes ($15.0B)                   15,000       2028-2065    3.90-5.55%
+March 2026 Notes ($37.0B)            37,000       2028-2076    3.85-6.05%  ← NEW
+March 2026 Euro Notes (€14.5B)       16,550       2028-2064    2.50-4.85%  ← NEW
+May 2026 CHF Notes (CHF2.8B)          3,487       2029-2051    0.84-2.08%  ← NEW
+June 2026 CAD Notes (C$14.0B)         9,853       2029-2056    3.40-5.00%  ← NEW
+Other                                    855
+Total Face Value                     132,995
+Unamortized discount & costs            (771)
+Less: Current portion                 (3,330)
+Long-term debt                       128,894
+
+Post-quarter: Additional $25.0B USD Notes issued (2029-2066)
+Total debt including post-quarter: ~$158B
+
+Credit Facilities: $20B revolving + $17.5B delayed draw term loan
+Commercial Paper: up to $30B capacity
+
+Debt/TTM Core EBITDA = $132,995 / $168,912 = 0.79x
+Including post-quarter: $157,995 / $168,912 = 0.94x
+
+================================================================================
+COMMITMENTS SCHEDULE (from 10-Q Note 4, as of June 30, 2026)
+================================================================================
+                           H2'26    2027    2028    2029    2030  After    Total
+                           -----   -----   -----   -----   -----  -----   -----
+LT debt principal+int     2,361  14,060  17,087  13,528  11,112 162,161  220,309
+Operating leases           9,336  14,765  13,924  12,599  11,269  54,457  116,350
+Finance leases             1,390   2,491   2,506   2,511   2,435   5,327   16,660
+Financing obligations(1)   1,094   1,767   1,743   1,637   1,552   6,684   14,477
+Purchase obligations(2)   40,478  67,791  57,519  46,254  39,457 149,814  401,313
+Other commitments(3)       2,893   2,597   2,210   1,873   1,560   1,974   13,107
+
+⚠️ Purchase obligations total $401.3B — primarily energy procurement, AI infrastructure
+   This is >50% of TTM Revenue — flagged per Rule 13
+
+================================================================================
+Q3 2026 GUIDANCE
+================================================================================
+Net sales: $197.0B - $202.0B
+  Midpoint: $199.5B → Q3'25 was $180.2B → YoY ~10.7%
+  Ex-Prime Day timing shift: +~400bp higher → ~14.7%
+  FX headwind: ~80bp
+Operating income: $22.5B - $26.5B
+  Midpoint: $24.5B → Q3'25 was $17.4B → YoY ~40.8%
+  OPM midpoint: 12.3% (vs Q3'25 9.7%)
+
+FMP Cross-Verification: ✅ Revenue, COGS, GP, NI, EPS all match within 0.1%
+Headline Anchoring: ✅ All headline numbers confirmed against detailed tables

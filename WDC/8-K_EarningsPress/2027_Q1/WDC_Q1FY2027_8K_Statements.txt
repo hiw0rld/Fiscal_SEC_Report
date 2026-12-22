@@ -1,0 +1,341 @@
+######################################################################
+# WESTERN DIGITAL CORPORATION (WDC) — Q1 FY2027 Earnings Press Release
+# Period: Three Months Ended October 2, 2026 (13-week standard quarter, 91 days)
+# Fiscal Year: Jul 4, 2026 – Jul 2, 2027 (52-week fiscal year)
+# Prior-Year Base Note (Rule 1b): FY2026 was a 53-week year; Q1 FY2026
+#   (Ended Oct 3, 2025) had 14 weeks (98 days), whereas Q2-Q4 FY26 and Q1 FY27
+#   each had 13 weeks (91 days). Both As-Reported and 13-week normalized
+#   (13w-adj = Q1FY26 * 13/14) YoY growth rates are presented below.
+# Source: 8-K EX-99.1 filed 2026-10-22; FY2026 10-K filed 2026-08-14
+# Currency: USD (In millions, except per share data and operational metrics)
+# Note: Pure-play HDD business following SanDisk Flash separation on 2025-02-21
+# FMP cross-check (2026-10-24): Rev / COGS / GP / R&D / SG&A / OI / NI / EPS /
+#   Diluted Shares / D&A / CFO / CapEx / FCF / SBC / Cash / Debt / Inv / AR /
+#   Goodwill / Equity 全部 100% 一致 [确认]，数学自洽性检验 4/4 通过
+######################################################################
+
+======================================================================
+HIGHLIGHTS (Q1 FY2027)  [确认: 8-K headline & Earnings Call]
+======================================================================
+• Revenue: $4,381M, +55.5% YoY (USD, reported) / +67.4% YoY (13w-adj USD), +16.9% QoQ (USD)
+  — Beat Q1 guidance ($4.1B±$0.1B) by +$281M (+6.9%) & FMP consensus ($4,143.8M) by +$237.2M (+5.7%)
+  - Cloud Revenue: ~$3,868M (88% of total), +54% YoY (USD) [Q1FY26: $2,510M, 89%]
+  - Client Revenue: ~$320M (7% of total), +119% YoY (USD) [Q1FY26: $146M, 5%]
+  - Consumer Revenue: ~$193M (5% of total), +19% YoY (USD) [Q1FY26: $162M, 6%]
+• Exabytes Shipped: 248 EB, +21.6% YoY (reported ~+22%) / +30.9% YoY (13w-adj vs 189.4 EB), +7.4% QoQ (reported +8%)
+• Blended ASP per Terabyte: +28% YoY (accelerating from +18% in Q4FY26, +9% in Q3FY26, +2~3% in Q2FY26)
+• Cost per Terabyte: down ~4-5% YoY (vs -8% in Q4FY26, -10% in Q3FY26; near-term DRAM/NAND cache input cost headwind; LT target ~-10%/yr)
+• Gross Margin: GAAP 57.8% (+1,430 bps YoY, +370 bps QoQ) | Non-GAAP 58.1% (+1,420 bps YoY, +370 bps QoQ)
+  — Beat guidance (55.0%-56.0%) by +260 bps at midpoint; YoY incremental GM 83.6% (QoQ incremental GM 79.8%)
+• Operating Income: GAAP $2,046M (+158.3% YoY, +30.9% QoQ), OPM 46.7% | Non-GAAP $2,153M (+151.5% YoY, +30.1% QoQ), OPM 49.1%
+• Diluted EPS: GAAP $4.63 (+50.8% YoY, -43.6% QoQ due to Q4'26 $2,050M Sandisk MTM gain) | Non-GAAP $4.64 (+160.7% YoY, +30.3% QoQ)
+  — Beat guidance ($4.00±$0.15) by +$0.64 (+16.0%) & FMP consensus ($4.11) by +$0.53 (+12.9%)
+• Cash Flow: OCF $1,604M (+138.7% YoY, +15.5% QoQ) | CapEx $227M (5.18% of Rev) | FCF $1,377M (+129.9% YoY, +7.5% QoQ; FCF Margin 31.4%)
+• Shareholder Returns: $1,001M share repurchases + $56M dividends = $1,057M (76.8% of Q1 FCF); quarterly dividend raised +16.7% to $0.175/share ($0.70 annualized)
+• Capital Structure: Settled $570M of 2028 convertible notes in cash; drew $300M net debt; Total Debt down to $789M; Cash $1,314M; Net Cash +$525M
+
+Guidance Q2 FY2027 (Non-GAAP, 13-week quarter ended Jan 1, 2027, 8-K):
+  - Revenue: $5.1B +/- $100M (+69.0% YoY at midpoint vs $3,017M, +16.4% QoQ; vs FMP consensus $4,701.0M, +8.5% beat)
+  - Non-GAAP Gross Margin: 60.0% - 61.0% (midpoint 60.5%, +240 bps QoQ, +1,440 bps YoY; implied QoQ incremental GM ~75.1%, YoY incremental GM ~81.4%)
+  - Non-GAAP Operating Expenses: $400M - $410M (midpoint $405M, 7.9% of Rev; +$14M QoQ for HAMR/ePMR product qualification)
+  - Implied Non-GAAP Operating Income (midpoint): ~$2,680.5M (Non-GAAP OPM ~52.6%, +350 bps QoQ)
+  - Interest and other expense, net: ~$15M
+  - Non-GAAP Tax Rate: ~17%
+  - Non-GAAP Diluted EPS: $5.80 +/- $0.20 (+172.3% YoY at midpoint vs $2.13, +25.0% QoQ; vs FMP consensus $5.15, +12.6% beat)
+  - Non-GAAP Diluted Shares: ~380M (reflects no material benefit from 2028 convertible note capped calls)
+  - Known GAAP adjustments excluded from Q2 guidance: ~$15M SBC in COGS + ~$80M SBC & other in OpEx = ~$95M total
+
+======================================================================
+INCOME STATEMENT — GAAP (5-Quarter Trend, $ in millions)
+======================================================================
+                                          Q1FY26    Q2FY26    Q3FY26    Q4FY26    Q1FY27      YoY %    13w-adj      QoQ %
+                                          Oct-25    Jan-26    Apr-26    Jul-26    Oct-26   (Report)      YoY %
+                                           (14w)     (13w)     (13w)     (13w)     (13w)
+Revenue, net                               2,818     3,017     3,337     3,747     4,381     +55.5%     +67.4%     +16.9%
+Cost of revenue                            1,591     1,637     1,661     1,719     1,847     +16.1%     +25.0%      +7.4%
+Gross profit                               1,227     1,380     1,676     2,028     2,534    +106.5%    +122.4%     +25.0%
+  GAAP Gross Margin %                      43.5%     45.7%     50.2%     54.1%     57.8%  +1430 bps  +1430 bps   +370 bps
+
+Operating expenses:
+  Research and development                   294       289       294       284       283      -3.7%      +3.7%      -0.4%
+  Selling, general and administrative        138       128       147       138       162     +17.4%     +26.4%     +17.4%
+  Business realignment charges                 3        55        45        43        43   +1333.3%   +1443.6%       0.0%
+Total operating expenses                     435       472       486       465       488     +12.2%     +20.8%      +4.9%
+
+Operating income                             792       908     1,190     1,563     2,046    +158.3%    +178.2%     +30.9%
+  GAAP Operating Margin %                  28.1%     30.1%     35.7%     41.7%     46.7%  +1860 bps  +1860 bps   +500 bps
+
+Interest and other income (expense), net     545     1,054     2,169     1,684        (8)       n.m.       n.m.       n.m.
+Income before taxes                        1,337     1,962     3,359     3,247     2,038     +52.4%     +64.2%     -37.2%
+Income tax expense                           155       120       154        52       259     +67.1%     +79.9%    +398.1%
+Net income                                 1,182     1,842     3,205     3,195     1,779     +50.5%     +62.1%     -44.3%
+  Less: participating securities / pref      (28)      (40)      (33)        —         —        n.m.       n.m.       n.m.
+Diluted NI attributable to common          1,154     1,802     3,172     3,195     1,779     +54.2%     +66.0%     -44.3%
+
+GAAP EPS — Basic                           $3.34     $5.27     $9.26     $9.13     $4.86     +45.5%     +56.7%     -46.8%
+GAAP EPS — Diluted                         $3.07     $4.73     $8.20     $8.21     $4.63     +50.8%     +62.4%     -43.6%
+Weighted avg shares — Basic (M)              345       341       342       350       366      +6.1%      +6.1%      +4.6%
+Weighted avg shares — Diluted (M)            376       381       387       389       384      +2.1%      +2.1%      -1.3%
+
+======================================================================
+NON-GAAP RECONCILIATION & TREND ($ in millions, except per share)
+======================================================================
+                                          Q1FY26    Q2FY26    Q3FY26    Q4FY26    Q1FY27      YoY %    13w-adj      QoQ %
+                                          Oct-25    Jan-26    Apr-26    Jul-26    Oct-26   (Report)      YoY %
+GAAP Gross Profit                          1,227     1,380     1,676     2,028     2,534    +106.5%    +122.4%     +25.0%
+  + SBC in COGS                                9         8         9         7         9       0.0%      +7.7%     +28.6%
+  + Other                                      1         3        (1)        2         1       0.0%      +7.7%     -50.0%
+Non-GAAP Gross Profit                      1,237     1,391     1,684     2,037     2,544    +105.7%    +121.5%     +24.9%
+  Non-GAAP Gross Margin %                  43.9%     46.1%     50.5%     54.4%     58.1%  +1420 bps  +1420 bps   +370 bps
+
+GAAP Operating Expenses                      435       472       486       465       488     +12.2%     +20.8%      +4.9%
+  - SBC in OpEx                              (44)      (45)      (44)      (38)      (70)    +59.1%     +71.3%     +84.2%
+  - Business realignment charges              (3)      (52)      (40)      (42)      (27)   +800.0%    +869.2%     -35.7%
+  - Other                                     (7)       (3)       (5)       (3)        —    -100.0%    -100.0%    -100.0%
+Non-GAAP Operating Expenses                  381       372       397       382       391      +2.6%     +10.5%      +2.4%
+  Non-GAAP OpEx % of Revenue               13.5%     12.3%     11.9%     10.2%      8.9%   -460 bps   -460 bps   -130 bps
+
+GAAP Operating Income                        792       908     1,190     1,563     2,046    +158.3%    +178.2%     +30.9%
+  + Gross profit adjustments                  10        11         8         9        10       0.0%      +7.7%     +11.1%
+  + Operating expense adjustments             54       100        89        83        97     +79.6%     +93.4%     +16.9%
+Non-GAAP Operating Income                    856     1,019     1,287     1,655     2,153    +151.5%    +170.9%     +30.1%
+  Non-GAAP Operating Margin %              30.4%     33.8%     38.6%     44.2%     49.1%  +1870 bps  +1870 bps   +490 bps
+
+GAAP Interest & Other Income (Expense)       545     1,054     2,169     1,684        (8)       n.m.       n.m.       n.m.
+  - Gain on retained interest in Sandisk    (611)   (1,103)   (2,734)   (2,050)        —        n.m.       n.m.       n.m.
+  + Debt & equity transaction costs            —         —       545       362         2        n.m.       n.m.     -99.4%
+  + Other                                     22        (6)       (4)       (6)       (4)       n.m.       n.m.     -33.3%
+Non-GAAP Interest & Other Expense            (44)      (55)      (24)      (10)      (10)    -77.3%     -75.5%       0.0%
+
+GAAP Income Tax Expense                      155       120       154        52       259     +67.1%     +79.9%    +398.1%
+  + Income tax adjustments                   (16)       34        48       211       105        n.m.       n.m.     -50.2%
+Non-GAAP Income Tax Expense                  139       154       202       263       364    +161.9%    +182.0%     +38.4%
+  Non-GAAP Effective Tax Rate %            17.1%     16.0%     16.0%     16.0%     17.0%    -10 bps    -10 bps   +100 bps
+
+GAAP Net Income                            1,182     1,842     3,205     3,195     1,779     +50.5%     +62.1%     -44.3%
+Non-GAAP Net Income                          673       810     1,061     1,382     1,779    +164.3%    +184.7%     +28.7%
+  Less: preferred / participating alloc      (18)       (3)      (13)        —         —        n.m.       n.m.       n.m.
+Non-GAAP Diluted NI to Common                655       807     1,048     1,382     1,779    +171.6%    +192.5%     +28.7%
+
+Diluted Shares — GAAP (M)                    376       381       387       389       384      +2.1%      +2.1%      -1.3%
+  - Capped call anti-dilutive benefit         (7)       (3)       (2)       (1)       (1)    -85.7%     -85.7%       0.0%
+Diluted Shares — Non-GAAP (M)                369       378       385       388       383      +3.8%      +3.8%      -1.3%
+
+Non-GAAP Diluted EPS                       $1.78     $2.13     $2.72     $3.56     $4.64    +160.7%    +180.7%     +30.3%
+
+======================================================================
+END-MARKET DISAGGREGATION & VOLUME × PRICE SEQUENCE (Rule 16.6)
+======================================================================
+                                          Q4FY25    Q1FY26    Q2FY26    Q3FY26    Q4FY26    Q1FY27      YoY %      QoQ %
+                                          Jun-25    Oct-25    Jan-26    Apr-26    Jul-26    Oct-26
+End-Market Revenue ($M):
+  Cloud (~88-89% of Rev)                   2,312     2,510     2,673     2,972     3,335     3,868     +54.1%     +16.0%
+  Client (~5-7% of Rev)                      140       146       176       179       225       320    +119.2%     +42.2%
+  Consumer (~5-6% of Rev)                    153       162       168       186       187       193     +19.1%      +3.2%
+Total Revenue ($M)                         2,605     2,818     3,017     3,337     3,747     4,381     +55.5%     +16.9%
+
+Volume × Price & Unit Economics:
+  Exabytes Shipped (EB)                      190       204       215       222       231       248     +21.6%      +7.4%
+  Exabytes Shipped (13w-adj EB)              190     189.4       215       222       231       248     +30.9%      +7.4%
+  Exabytes YoY % (Reported)                 +36%      +23%      +22%      +34%      +22%      +22%
+  Blended ASP / TB YoY % (Call)        -low-LSD% +low-LSD%    +2~3%       +9%      +18%      +28%
+  Volume × Price Implied Rev YoY %            —    +27.3%    +25.1%    +46.1%    +43.5%    +55.6%   (vs +55.5% actual ✓)
+  Implied Revenue / EB ($M/EB)            $13.71    $13.81    $14.03    $15.03    $16.22    $17.67     +27.9%      +8.9%
+  Implied Non-GAAP Cost / EB ($M/EB)       $8.05     $7.75     $7.56     $7.44     $7.40     $7.41      -4.4%      +0.1%
+  Cost / TB YoY % (Call disclosure)           —     -6~8%     ~-10%     ~-10%      ~-8%    -4~-5%
+
+======================================================================
+BALANCE SHEET (6-Quarter Trend, $ in millions)
+======================================================================
+                                         Jun 27,25 Oct 3,25  Jan 2,26  Apr 3,26  Jul 3,26  Oct 2,26     YoY %      QoQ %
+ASSETS
+Current assets:
+  Cash and cash equivalents                2,114     2,048     1,975     2,050     1,579     1,314     -35.8%     -16.8%
+  Accounts receivable, net                 1,486     1,355     1,685     1,894     2,026     2,232     +64.7%     +10.2%
+  Inventories                              1,291     1,393     1,349     1,357     1,511     1,781     +27.9%     +17.9%
+  Retained interest in Sandisk               354       965     2,068     1,187         —         —    -100.0%        N/A
+  Other current assets                       611       514       454       423       518       541      +5.3%      +4.4%
+Total current assets                       5,856     6,275     7,531     6,911     5,634     5,868      -6.5%      +4.2%
+  Property, plant and equipment, net       2,343     2,345     2,352     2,422     2,476     2,586     +10.3%      +4.4%
+  Goodwill                                 4,319     4,319     4,319     4,321     4,321     4,321      +0.0%       0.0%
+  Other non-current assets                 1,484     1,420     1,409     1,391     1,430     1,464      +3.1%      +2.4%
+Total assets                              14,002    14,359    15,611    15,045    13,861    14,239      -0.8%      +2.7%
+
+LIABILITIES AND SHAREHOLDERS' EQUITY
+Current liabilities:
+  Accounts payable                         1,266     1,533     1,497     1,587     1,774     1,855     +21.0%      +4.6%
+  Accrued expenses                           719       703       771       766       690       675      -4.0%      -2.2%
+  Accrued compensation                       407       413       459       501       551       469     +13.6%     -14.9%
+  Income taxes payable                       800       298       223       202       173       304      +2.0%     +75.7%
+  Debt, current                            2,226     2,226     2,226     1,581     1,052       789     -64.6%     -25.0%
+Total current liabilities                  5,418     5,173     5,176     4,637     4,240     4,092     -20.9%      -3.5%
+  Long-term debt                           2,485     2,457     2,429         —         —         —    -100.0%        N/A
+  Other liabilities                          559       612       666       728       757       799     +30.6%      +5.5%
+Total liabilities                          8,462     8,242     8,271     5,365     4,997     4,891     -40.7%      -2.1%
+  Convertible preferred stock                229       229       229         —         —         —    -100.0%        N/A
+Total shareholders' equity                 5,311     5,888     7,111     9,680     8,864     9,348     +58.8%      +5.5%
+Total liabilities and equity              14,002    14,359    15,611    15,045    13,861    14,239      -0.8%      +2.7%
+
+======================================================================
+CASH FLOW STATEMENT (Q1FY27 vs Q1FY26 + 9Q Pure-HDD Trend, $ in millions)
+======================================================================
+                                                                 Q1FY27      Q1FY26
+Operating Activities:
+  Net income                                                      1,779       1,182
+  Depreciation and amortization                                     104          88
+  Stock-based compensation                                           79          53
+  Deferred income taxes                                             (30)         55
+  Gain on retained interest in Sandisk                                —        (611)
+  Other non-cash operating activities, net                            3           4
+  Changes in operating assets and liabilities:
+    Accounts receivable, net                                       (206)        131
+    Inventories                                                    (269)       (101)
+    Accounts payable                                                 52         248
+    Other assets and liabilities, net                                92        (377)
+Net cash provided by operating activities (OCF)                   1,604         672
+
+Investing Activities:
+  Purchases of property, plant and equipment, net (CapEx)          (227)        (73)
+  Strategic investments and other, net                                2          16
+Net cash used in investing activities                              (225)        (57)
+
+Financing Activities:
+  Employee stock plans, net (RSU tax withholding, net)             (317)        (55)
+  Repurchases of common stock                                    (1,001)       (553)
+  Dividends paid to shareholders                                    (56)        (39)
+  Settlement of convertible notes transactions                     (570)          —
+  Proceeds from (repayments of) debt, net                           300         (31)
+Net cash used in financing activities                            (1,644)       (678)
+
+Effect of exchange rate changes on cash                               —          (3)
+Net decrease in cash and cash equivalents                          (265)        (66)
+Cash and cash equivalents, beginning of period                    1,579       2,114
+Cash and cash equivalents, end of period                          1,314       2,048
+
+--- 9-Quarter Continuing Operations & Cash Flow Sequence (Rule 17 & Rule 18) ---
+                        Q1FY25  Q2FY25  Q3FY25  Q4FY25  Q1FY26  Q2FY26  Q3FY26  Q4FY26  Q1FY27
+                        Sep-24  Dec-24  Mar-25  Jun-25  Oct-25  Jan-26  Apr-26  Jul-26  Oct-26
+                         (13w)   (13w)   (13w)   (13w)   (14w)   (13w)   (13w)   (13w)   (13w)
+Revenue (Cont. Ops $M)   2,212   2,409   2,294   2,605   2,818   3,017   3,337   3,747   4,381
+  Revenue YoY % (USD)       —       —       —       —   +27.4%  +25.2%  +45.5%  +43.8%  +55.5% (+67.4% 13w-adj)
+  TTM Revenue ($M)          —       —       —   9,520  10,126  10,734  11,777  12,919  14,482
+  TTM Revenue YoY %         —       —       —  +50.7%       —       —       —  +35.7%  +43.0%
+GAAP GPM %               36.4%   37.7%   39.8%   41.0%   43.5%   45.7%   50.2%   54.1%   57.8%
+Non-GAAP GPM %           37.3%   38.4%   40.1%   41.3%   43.9%   46.1%   50.5%   54.4%   58.1%
+  Non-GAAP GPM QoQ (pp)     —   +1.1pp  +1.7pp  +1.2pp  +2.6pp  +2.2pp  +4.4pp  +3.9pp  +3.7pp (Q2'27E: +2.4pp to 60.5%)
+GAAP OI ($M)               334     560     760     680     792     908   1,190   1,563   2,046
+Non-GAAP OI ($M)           366     591     596     732     856   1,019   1,287   1,655   2,153
+Non-GAAP NI to Com ($M)     —     420     487     600     655     807   1,048   1,382   1,779
+  Non-GAAP NI YoY %         —       —       —       —       —   +92.1% +115.2% +130.3% +171.6%
+Non-GAAP EBITDA ($M)*      455     680     685     818     944   1,111   1,383   1,754   2,257
+OCF ($M)**                  34     403     508     746     672     745   1,123   1,389   1,604
+  OCF YoY %                 —       —       —       — +1876.5%  +84.9% +121.1%  +86.2% +138.7%
+CapEx ($M)**               (95)   (113)   (128)    (71)    (73)    (92)   (145)   (108)   (227)
+  CapEx YoY %               —       —       —       —   -23.2%  -18.6%  +13.3%  +52.1% +211.0%
+  TTM CapEx ($M)            —       —       —     407     385     364     381     418     572
+  TTM CapEx YoY %           —       —       —       —       —       —       —   +2.7%  +48.6%
+FCF ($M = OCF - CapEx)     (61)    290     380     675     599     653     978   1,281   1,377
+  FCF YoY %                 —       —       —       — +1082.0% +125.2% +157.4%  +89.8% +129.9%
+  OCF / CapEx            0.36x   3.57x   3.97x  10.51x   9.21x   8.10x   7.74x  12.86x   7.07x
+  CapEx / Revenue         4.3%    4.7%    5.6%    2.7%    2.6%    3.0%    4.3%    2.9%    5.2%
+Inventory ($M)              —       —   1,311   1,291   1,393   1,349   1,357   1,511   1,781
+  DIO (91d; Q1'26 98d)      —       —   86.3d   76.4d   85.8d   75.0d   74.3d   80.0d   87.7d
+  Inventory / Revenue       —       —   57.1%   49.6%   49.4%   44.7%   40.7%   40.3%   40.7%
+Accounts Receivable ($M)    —       —   1,469   1,486   1,355   1,685   1,894   2,026   2,232
+  DSO (91d; Q1'26 98d)      —       —   58.3d   51.9d   47.1d   50.8d   51.6d   49.2d   46.4d
+  AR / Revenue              —       —   64.0%   57.0%   48.1%   55.9%   56.8%   54.1%   50.9%
+Total Debt ($M)             —       —   6,548   4,711   4,683   4,655   1,581   1,052     789
+  Debt / TTM EBITDA         —       —       —   1.79x   1.51x   1.31x   0.38x   0.20x   0.12x
+  EBITDA / Non-GAAP Int.    —       —       —  15.7x   21.5x   20.2x   57.6x  175.4x  225.7x
+(*Note: Q1-Q3 FY25 CF includes discontinued Flash ops prior to 2025-02-21 separation; Q4FY25 onward is 100% pure HDD.)
+
+======================================================================
+TRAILING TWELVE MONTHS (TTM = Q2FY26–Q1FY27, 52 Weeks) & KEY RATIOS
+======================================================================
+TTM Revenue                               $14,482M   (YoY +43.0% vs Q2FY25-Q1FY26 TTM $10,126M; +45.9% vs 52w-adj base $9,925M)
+TTM GAAP Operating Income                  $5,707M   (OPM 39.4%)
+TTM Non-GAAP Operating Income              $6,114M   (OPM 42.2%; YoY +120.3% vs $2,775M)
+TTM Non-GAAP Net Income to Common          $5,016M   (Non-GAAP Diluted EPS TTM: $13.05 vs $6.06 prior TTM, +115.3%)
+TTM GAAP EBITDA                            $6,098M   | TTM Non-GAAP EBITDA: $6,505M
+TTM Operating Cash Flow                    $4,861M   (YoY +109.6% vs $2,319M)
+TTM CapEx                                    $572M   (3.95% of TTM Revenue; YoY +48.6% vs $385M)
+TTM Free Cash Flow                         $4,289M   (FCF Margin 29.6%; YoY +121.8% vs $1,934M)
+TTM SBC                                      $230M   (1.59% of TTM Revenue; 5.36% of TTM FCF)
+TTM SBC-Adjusted FCF                       $4,059M   (28.0% of TTM Revenue)
+TTM Share Repurchases + Dividends          $3,040M buybacks + $195M dividends = $3,235M (75.4% of TTM FCF)
+
+Balance Sheet & Working Capital Ratios (Q1FY27 vs Q4FY26 vs Q1FY26):
+  Total Debt                                $789M    (vs $1,052M Q4FY26, $4,683M Q1FY26)
+  Net Cash / (Debt)                        +$525M    (vs +$527M Q4FY26, -$2,635M Q1FY26)
+  Total Debt / TTM Non-GAAP EBITDA          0.12x    (Total Debt / Equity: 0.084x)
+  DSO (AR / Rev * 91)                   46.4 days    (vs 49.2d Q4FY26, 47.1d Q1FY26 [98d] / 43.8d [91d])
+  AR / Quarterly Revenue                    50.9%    (vs 54.1% Q4FY26, 48.1% Q1FY26)
+  DIO (Inv / GAAP COGS * 91)            87.7 days    (vs 80.0d Q4FY26, 85.8d Q1FY26 [98d] / 79.7d [91d])
+  Inventory / Quarterly Revenue             40.7%    (vs 40.3% Q4FY26, 49.4% Q1FY26)
+  DPO (AP / GAAP COGS * 91)             91.4 days    (vs 93.9d Q4FY26, 94.4d Q1FY26 [98d] / 87.7d [91d])
+  Goodwill / Total Shareholders' Equity     46.2%    ($4,321M / $9,348M; down from 48.7% in Q4FY26 and 73.4% in Q1FY26)
+  OCF / GAAP NI                             0.90x    (OCF / Non-GAAP NI: 0.90x; TTM OCF / Non-GAAP NI: 0.97x)
+  OCF / CapEx                               7.07x    (TTM: 8.50x)
+  CapEx / Revenue                           5.18%    (Q4FY26: 2.88%; TTM: 3.95%)
+  CapEx / D&A                               2.18x    (TTM: 1.46x)
+  Operating Leverage (Non-GAAP OI YoY / Rev YoY)  2.73x  (+151.5% / +55.5%)
+  Invested Capital (Equity + Debt - Cash)  $8,823M   (vs $8,337M Q4FY26, $8,523M Q1FY26)
+  ROIC (Q1 annualized Non-GAAP NOPAT / IC)  81.1%    ($1,788.9M * 4 / $8,823M; TTM Non-GAAP ROIC: 57.9% on avg IC $8,770M)
+  Incremental ROIC (YoY ΔAnn. NOPAT / ΔIC) 1,355%    (+$4,064M / +$300M)
+
+======================================================================
+FY2026 10-K NOTES KEY RISK & SUPPLEMENTAL DISCLOSURES (Step 1.8)
+======================================================================
+• Note 1 (Useful Lives & Revenue Recognition):
+  - Buildings & improvements: 15–30 years; Machinery & equipment, software, furniture: 2–7 years (no recent useful life extension)
+  - Remaining Performance Obligations (RPO > 1 year), contract assets, and contract liabilities as of Jul 3, 2026 and Jun 27, 2025: "not material" (WDC applies ASC 606 practical expedient for <=1 yr contracts; LTAs establish volume/price frameworks while binding POs are <=1 yr; no customer prepayments/deposits on BS)
+  - Allowance for credit losses on Accounts Receivable: "not material" as of Jul 3, 2026 ($2.03B net AR) and Jun 27, 2025 ($1.49B net AR)
+• Note 3 (Disaggregated Revenue, Geography, Customer Concentration):
+  - FY26 Revenue by End Market: Cloud $11,490M (88.9%), Client $726M (5.6%), Consumer $703M (5.4%)
+  - FY26 Revenue by Ship-to Geography: United States $5,169M (40.0%), China $2,541M (19.7%, up from 16.3% in FY25), Hong Kong $1,487M (11.5%; China+HK = $4,028M or 31.2%), EMEA $2,114M (16.4%), Rest of Asia $1,095M (8.5%), Other $513M (4.0%)
+  - FY26 Long-Lived Assets (PP&E $2,476M): Thailand $867M (35.0%), US $792M (32.0%), Malaysia $443M (17.9%), Rest of Asia $260M (10.5%), China $94M (3.8%)
+  - Customer Concentration: Top 3 customers = 16%, 15%, 13% of FY26 revenue (44% combined); Top 10 customers = 73% of FY26 revenue (up from 68% in FY25, 55% in FY24). Two customers accounted for 25% and 17% (42% combined) of net AR at Jul 3, 2026.
+• Note 5 (Inventories, PP&E, Warranty, Unrecognized Tax Benefits):
+  - Inventory breakdown (Jul 3, 2026 vs Jun 27, 2025): Raw materials $285M (18.9% vs $227M), Work-in-process (WIP) $829M (54.9% vs $785M), Finished goods $397M (26.3% vs $279M); Total $1,511M vs $1,291M
+  - CapEx in AP/Accrued at Jul 3, 2026: $216M (vs $99M at Jun 27, 2025)
+  - Product warranty liability: $207M at Jul 3, 2026 ($42M current, $165M long-term; up from $152M at Jun 27, 2025)
+  - Non-current unrecognized tax benefits (UTPs): $235M at Jul 3, 2026 (vs $163M at Jun 27, 2025)
+• Note 6 & Note 7 (Fair Value & Debt):
+  - Level 3 Assets / Liabilities: $0 (Money market funds $67M Level 1; FX contracts Level 2)
+  - Debt at Jul 3, 2026 ($1,052M carrying value): $710M principal ($702M carrying, $10,109M fair value!) of 3.00% Convertible Senior Notes due Nov 15, 2028 (conversion price ~$37.72/sh; callable on/after Nov 15, 2026 at par if stock >=130% of conversion price; $343M principal tendered by Jul 3, 2026 and settled in Q1FY27) + $350M Revolving Credit Facility due Jan 2027 (5.127% interest; $900M undrawn capacity; max leverage covenant <=3.25x Debt/EBITDA; collateral liens released in Q3FY26 after S&P/Fitch IG upgrade). In Q1FY27, WDC paid $570M cash to settle convertible notes and drew $300M net debt, reducing Total Debt to $789M at Oct 2, 2026.
+  - Capped Calls: Strike ~$37.72, Cap ~$50.40/sh ($1.57B notional at Jul 3, 2026). Because WDC stock ($343.67) is far above the $50.40 cap, capped calls provide minimal anti-dilutive offset (~1M shares in Q1FY27, ~0M guided in Q2FY27).
+• Note 8 (Leases & Purchase Commitments):
+  - Operating lease liabilities: $139M PV ($160M undiscounted through 2034; $37M in FY27)
+  - Non-cancelable long-term purchase commitments: $310M total ($65M in FY27, $27M in FY28, $50M in FY29, $97M in FY30, $71M thereafter) — only 2.1% of TTM revenue!
+• Note 9 (Income Taxes):
+  - One Big Beautiful Bill Act of 2025 (enacted Jul 2025) allows immediate expensing of domestic R&D starting FY26 and enhanced FDDEI deduction in FY27. Subject to Pillar Two GMT in Malaysia & Thailand in FY26.
+  - DTA Valuation Allowance: $611M at Jul 3, 2026 (vs $598M at Jun 27, 2025); Net DTA $867M.
+• Note 15 (Supplier Finance Program):
+  - Confirmed obligations outstanding: $76M at Jul 3, 2026 (vs $39M at Jun 27, 2025), included in Accounts Payable (60-90 day terms).
+• Note 16 (Legal Proceedings):
+  - SPEX patent litigation: Jury verdict of $316M + $237M prejudgment interest (Oct 2024/Jan 2025) was vacated on post-trial motion on Jun 16, 2025; court entered amended judgment of $1 nominal damages with $0 interest/costs on Jun 27, 2025. Both sides appealing; $0 accrued.
+  - MRT patent litigation: Settled globally in Apr 2025 for $130M (reversing $207M of prior $384M accrual).
+
+======================================================================
+VALUATION & CONSENSUS SENSITIVITY (As of 2026-10-23 Close: $343.67)
+======================================================================
+• Share Price: $343.67 (2026-10-23 close; -3.0% on Oct 23, -6.4% on Oct 22; 52W Range: $113.13 – $746.23, -53.9% off June 2026 peak)
+• Monthly Avg Stock Price (13-Month Trend, Rule 18 #1):
+  2025-10: $126.05 | 2025-11: $157.80 | 2025-12: $173.04 | 2026-01: $225.71 | 2026-02: $279.76 |
+  2026-03: $277.03 | 2026-04: $363.70 | 2026-05: $484.93 | 2026-06: $610.01 (Peak) |
+  2026-07: $532.12 | 2026-08: $474.14 | 2026-09: $450.09 | 2026-10 (MTD): $384.68
+• Market Cap: $131,626M (on 383M Non-GAAP diluted shares; $128,644M on 374.3M basic outstanding)
+• Enterprise Value (EV): $131,101M (Diluted Market Cap $131,626M - Net Cash $525M)
+• Multiples & Cycle Denominator Sensitivity (Rule 14 & Rule 16.4):
+  1. TTM Non-GAAP EPS ($13.05):                         P/E = 26.3x
+  2. Q1 FY27 Run-Rate Non-GAAP EPS ($4.64 * 4 = $18.56): P/E = 18.5x
+  3. FMP FY27 Consensus EPS ($21.89, 13 analysts):       P/E = 15.7x  (Implied Q3-Q4 avg EPS: [$21.89 - $4.64 - $5.80]/2 = $5.73/qtr)
+  4. Q2 FY27 Guidance Run-Rate EPS ($5.80 * 4 = $23.20): P/E = 14.8x
+  5. Bull / Full-Ramp FY27E EPS (~$24.50, post-Q1 beat): P/E = 14.0x
+  6.FMP FY28 Consensus EPS ($35.48, 12 analysts):       P/E =  9.7x
+  7. Mid-Cycle Normalized EPS (~$11.50, at 45% GM / $16B Rev): Normalized P/E = 29.9x
+  8. Historical 10Y Median GM (31.8% GM on $14.5B TTM Rev → ~$5.50 EPS): Trough-GM P/E = 62.5x
+  - EV / TTM Non-GAAP EBITDA ($6,505M): 20.2x | EV / Q1 Ann. EBITDA ($9,028M): 14.5x | EV / Q2 Guide Ann. EBITDA (~$11.2B): 11.7x
+  - P / TTM FCF ($4,289M): 30.7x (FCF Yield 3.26%) | P / TTM SBC-Adj FCF ($4,059M): 32.4x (Yield 3.08%)
+  - P / Q1 Ann. FCF ($5,508M): 23.9x (FCF Yield 4.18%) | P / Q1 Ann. SBC-Adj FCF ($5,192M): 25.4x (Yield 3.94%)
+  - TTM Shareholder Yield: ($3,040M buybacks + $195M dividends) / $131,626M = +2.46% (Q1 annualized: $1,057M * 4 / $131,626M = +3.21%; Net dilution rate QoQ -1.3% / -5.2% annualized)

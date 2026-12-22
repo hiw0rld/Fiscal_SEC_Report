@@ -1,0 +1,180 @@
+==================================================================================
+AVGO — Q1 FY2026 Earnings Press Release (8-K)
+Fiscal Quarter Ended: February 1, 2026
+==================================================================================
+Currency: USD (In millions, except per share data)
+Data Source: 8-K Earnings Press Release (2026-03-04)
+
+==================================================================================
+Income Statement (GAAP)                    Q1 FY2026   Q4 FY2025   Q1 FY2025
+==================================================================================
+Revenue (Total Net Revenue)                   19,311      18,015      14,916
+  - Semiconductor Solutions                   12,515                   8,212
+  - Infrastructure Software                   6,796                   6,704
+Cost of Revenue (Total)                        6,154       5,766       4,771
+Gross Margin                                  13,157      12,249      10,145
+  Gross Margin %                               68.1%       68.0%       68.0%
+  R&D                                          2,965       2,981       2,253
+  SG&A                                         1,019       1,107         949
+  Amort of Acq-Related Intangibles (OpEx)        507         507         511
+  Restructuring & Other Charges                  103         146         172
+  Total Operating Expenses                     4,594       4,741       3,885
+Operating Income (EBIT)                        8,563       7,508       6,260
+  Operating Margin %                           44.3%       41.7%       42.0%
+  Interest Expense                              -801        -761        -873
+  Other Income, Net                              433         122         103
+Income Before Tax (EBT)                        8,195       6,869       5,490
+Income Tax Expense                              -846       1,649          13
+Net Income, GAAP                               7,349       8,518       5,503
+  Net Margin %                                 38.1%       47.3%       36.9%
+Diluted EPS                                    $1.50       $1.74       $1.14
+Basic EPS                                      $1.55       $1.80       $1.17
+Diluted Shares Outstanding                     4,888       4,889       4,836
+Basic Shares Outstanding                       4,741       4,732       4,695
+
+==================================================================================
+Income Statement (Non-GAAP)                Q1 FY2026   Q4 FY2025   Q1 FY2025
+==================================================================================
+Non-GAAP Gross Margin                         14,868      14,039      11,796
+  Non-GAAP Gross Margin %                      77.0%       77.9%       79.1%
+Non-GAAP R&D                                   1,518       1,525       1,431
+Non-GAAP SG&A                                    524         593         537
+Non-GAAP Total Operating Expenses              2,042       2,118       1,968
+Non-GAAP Operating Income                     12,826      11,921       9,828
+  Non-GAAP Operating Margin %                  66.4%       66.2%       65.9%
+Non-GAAP Interest Expense                       -746        -741        -808
+Non-GAAP Other Income, Net                       118         116          76
+Non-GAAP Tax                                   2,013       1,582       1,273
+Non-GAAP Net Income                           10,185       9,714       7,823
+Non-GAAP Diluted EPS                           $2.05       $1.95       $1.60
+  Non-GAAP Diluted Shares                      4,957       4,969       4,895
+Adjusted EBITDA                               13,128      12,218      10,083
+  Adjusted EBITDA Margin %                     68.0%       67.8%       67.6%
+Free Cash Flow                                 8,010       7,466       6,013
+  FCF Margin %                                 41.5%       41.4%       40.3%
+
+--- Non-GAAP Adjustments (add-backs to OI) ---
+  Amortization of Acq-Related Intangibles      1,969       2,052       1,995
+  Stock-Based Compensation (SBC)               2,176       2,195       1,280
+  Restructuring & Other Charges                  116         154         186
+  Acquisition-Related Costs                        2          12         107
+
+--- GAAP to Adjusted EBITDA Bridge ---
+  Non-GAAP Operating Income                   12,826      11,921       9,828
+  + Non-GAAP Interest Expense                    746         741         808
+  + Non-GAAP Tax                               2,013       1,582       1,273
+  + Depreciation                                 150         148         142
+  + Amort of Purchased Intangibles & RoU          34          33          37
+  = Adjusted EBITDA                           13,128      12,218      10,083
+
+--- SBC Detail ---
+  Cost of Revenue                                236         237         153
+  R&D                                          1,447       1,456         822
+  SG&A                                           493         502         305
+  Total SBC                                    2,176       2,195       1,280
+
+==================================================================================
+Balance Sheet (GAAP)                       Feb 1, 2026  Nov 2, 2025
+==================================================================================
+--- Assets ---
+Total Assets                                 169,903     171,092
+  Cash & Cash Equivalents                     14,174      16,178
+  Trade Accounts Receivable, Net               8,460       7,145
+  Inventories                                  2,962       2,270
+  Other Current Assets                         6,466       5,980
+  Total Current Assets                        32,062      31,573
+  Net PP&E                                     2,599       2,530
+  Goodwill                                    97,801      97,801
+  Intangible Assets, Net                      30,302      32,273
+  Other Long-Term Assets                       7,139       6,915
+
+--- Liabilities ---
+Total Liabilities                             90,031      89,800
+  Accounts Payable                             2,112       1,560
+  Employee Compensation & Benefits               864       2,129
+  Short-Term Debt                              2,252       3,152
+  Other Current Liabilities                   11,631      11,673
+  Total Current Liabilities                   16,859      18,514
+  Long-Term Debt                              63,805      61,984
+  Other Long-Term Liabilities                  9,367       9,302
+
+--- Shareholders' Equity ---
+Total Stockholders' Equity                    79,872      81,292
+  Common Stock                                     5           5
+  Additional Paid-in Capital (APIC)           73,135      71,308
+  Retained Earnings                            6,520       9,761
+  AOCI                                           212         218
+
+--- Supplemental ---
+Total Debt (Short + Long-Term)                66,057      65,136
+  Net Debt                                    51,883      48,958
+Working Capital                               15,203      13,059
+
+==================================================================================
+Cash Flow Statement (GAAP)                 Q1 FY2026   Q4 FY2025   Q1 FY2025
+==================================================================================
+--- Operating Activities ---
+Cash from Operations (CFO)                     8,260       7,703       6,113
+  Amortization of Intangible & RoU Assets      2,003       2,085       2,032
+  Depreciation                                   150         148         142
+  Stock-Based Compensation                     2,176       2,195       1,280
+  Deferred Taxes & Other Non-Cash Taxes         -455      -3,025        -696
+  Loss on Debt Extinguishment                     55          20          65
+  Non-Cash Interest Expense                       72          71          97
+  Other                                           15          36          41
+  Changes in Working Capital:
+    Trade AR, Net                             -1,315        -651        -539
+    Inventory                                   -692         -90        -148
+    Accounts Payable                             534         118         241
+    Employee Compensation & Benefits          -1,261         410        -908
+    Other Current Assets/Liabilities            -692        -809          26
+    Other LT Assets/Liabilities                  321      -1,323      -1,023
+
+--- Investing Activities ---
+Cash from Investing (CFI)                       -115        -367        -174
+  Capital Expenditures (CapEx)                  -250        -237        -100
+  Purchases of Investments                      -114        -336        -105
+  Sales of Investments                           244         101          18
+  Other                                            5         105          13
+
+--- Financing Activities ---
+Cash from Financing (CFF)                    -10,149      -1,876      -5,980
+  Proceeds from LT Borrowings                  4,474       4,971       2,986
+  Payments on Debt Obligations                -3,650      -3,638      -8,090
+  Commercial Paper, Net                         -488       3,980           —
+  Dividends Paid                              -3,086      -2,797      -2,774
+  Stock Repurchased (Buyback Program)         -7,850           —           —
+  Shares Repurchased for Tax Withholdings     -2,036           —           —
+  Issuance of Common Stock                       103           —           —
+  Other                                          -37         -27         -46
+
+--- Supplemental ---
+Free Cash Flow (CFO - CapEx)                   8,010       7,466       6,013
+  FCF Margin %                                 41.5%       41.4%       40.3%
+Net Change in Cash                            -2,004       5,460         -41
+Cash at Beginning of Period                   16,178      10,718       9,348
+Cash at End of Period                         14,174      16,178       9,307
+Cash Paid for Interest                           619         699         671
+Cash Paid for Income Taxes                       782         755         404
+CapEx as % of Revenue                           1.3%        1.3%        0.7%
+
+==================================================================================
+Key Metrics (Q1 FY2026)
+==================================================================================
+  GAAP Gross Margin %              68.1%
+  GAAP Operating Margin %          44.3%
+  GAAP Net Margin %                38.1%
+  Non-GAAP Operating Margin %      66.4%
+  Adjusted EBITDA Margin %         68.0%
+  FCF Margin %                     41.5%
+  Revenue YoY Growth               +29%
+  GAAP NI YoY Growth               +34%
+  Non-GAAP NI YoY Growth           +30%
+  FCF YoY Growth                   +33%
+
+  Total Debt / Equity              0.83x
+  Net Debt / Equity                0.65x
+  Interest Coverage (OI/IntExp)    10.69x
+
+  Annualized Revenue Run Rate      77,244  (Q1 × 4)
+  Annualized FCF Run Rate          32,040  (Q1 × 4)

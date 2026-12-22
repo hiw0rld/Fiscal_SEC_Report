@@ -1,0 +1,234 @@
+=== GOOGL Q2 FY2026 8-K Statements ===
+Currency: USD (In millions, except per share amounts)
+Period: Q2 FY2026 (Apr-Jun 2026)
+Source: 8-K EX-99.1, Release Date 2026-07-22
+Fiscal Year End: December 31
+
+--- Income Statement (GAAP) ---
+                                         Q2 FY2026    Q1 FY2026*   Q2 FY2025
+                                         ---------    ----------   ---------
+Revenues                                  119,796      109,896       96,428
+Cost of revenues                           45,943       41,271       39,039
+  Gross Profit                             73,853       68,625       57,389
+Research and development                   18,219       17,032       13,808
+Sales and marketing                         8,403        7,606        7,101
+General and administrative                  6,461        4,291        5,209
+Total costs and expenses                   79,026       70,200       65,157
+Income from operations                     40,770       39,696       31,271
+Other income (expense), net                97,983       37,716        2,662
+Income before income taxes                138,753       77,412       33,933
+Provision for income taxes                 26,560       14,834        5,737
+Net income                                112,193       62,578       28,196
+Preferred stock dividends                      86            0            0
+Net income available to common stkhldrs   112,107       62,578       28,196
+Basic net income per common share            9.23         5.17†        2.33
+Diluted net income per common share          9.11         5.13†        2.31
+Shares (basic, millions)                   12,151       12,098†      12,122
+Shares (diluted, millions)                 12,309       12,239†      12,198
+
+* Q1 FY2026 derived from YTD minus Q2 (YTD Revenue $229,692M, YTD NI $174,771M)
+† Q1 EPS/shares estimated from YTD - Q2 derivation
+
+--- Other Income (Expense) Detail ---
+                                         Q2 FY2026    Q2 FY2025
+                                         ---------    ---------
+Interest income                             1,430        1,050
+Interest expense                           (1,278)        (261)
+Foreign currency exchange gain (loss)        (160)         (69)
+Gain (loss) on debt securities, net           (32)         165
+Gain (loss) on equity securities, net      99,031        1,286
+Income from equity method investments         (35)         419
+Other                                        (973)          72
+Total other income (expense), net          97,983        2,662
+
+Note: Q2 2026 equity securities gain of $99.0B increased tax by ~$20.6B,
+      NI by ~$78.4B, and diluted EPS by ~$6.37 (primarily unrealized gains)
+Adjusted NI (ex-equity gain): ~$33,793M; Adjusted Diluted EPS: ~$2.74
+
+--- Segment Revenue ---
+                                         Q2 FY2026    Q2 FY2025    YoY%
+                                         ---------    ---------    -----
+Google Search & other                      63,271       54,190     +16.7%
+YouTube ads                                11,055        9,796     +12.8%
+Google Network                              7,303        7,354      -0.7%
+  Google advertising subtotal              81,629       71,340     +14.4%
+Google subscriptions, platforms, devices   12,911       11,203     +15.2%
+  Google Services total                    94,540       82,543     +14.5%
+Google Cloud                               24,768       13,624     +81.8%
+Other Bets                                    382          373      +2.4%
+Hedging gains (losses)                        106         (112)       —
+Total revenues                            119,796       96,428     +24.2%
+
+--- Segment Operating Income (Loss) ---
+                                         Q2 FY2026    Q2 FY2025    YoY%
+                                         ---------    ---------    -----
+Google Services                            39,544       33,063     +19.6%
+  OI Margin                                41.8%        40.1%      +175bp
+Google Cloud                                8,814        2,826    +211.9%
+  OI Margin                                35.6%        20.7%    +1,484bp
+Other Bets                                 (1,799)      (1,246)    wider
+Alphabet-level activities                  (5,789)      (3,372)    wider
+  (Primarily shared AI R&D)
+Total income from operations               40,770       31,271     +30.4%
+
+--- TAC (Traffic Acquisition Costs) ---
+                                         Q2 FY2026    Q2 FY2025    YoY%
+                                         ---------    ---------    -----
+Total TAC                                  16,179       14,705     +10.0%
+TAC as % of Revenue                        13.5%        15.3%      -175bp
+TAC as % of Google Advertising             19.8%        20.6%       -79bp
+
+--- Balance Sheet ---
+                                         Jun 30, 2026   Dec 31, 2025
+                                         ------------   ------------
+ASSETS
+Cash and cash equivalents                    55,911         30,708
+Marketable securities                       186,563         96,135
+  Total cash + marketable securities        242,474        126,843
+Accounts receivable, net                     69,175         62,886
+Inventory                                     9,991          2,439
+Other current assets                         21,884         13,870
+  Total current assets                      343,524        206,038
+Non-marketable securities                   131,461         68,687
+Deferred income taxes                         1,448          9,113
+Property and equipment, net                 321,212        246,597
+Operating lease assets                       17,694         15,221
+Goodwill                                     57,828         33,380
+Intangible assets, net                        9,105          1,283
+Other non-current assets                     39,711         14,962
+  Total assets                              921,983        595,281
+
+LIABILITIES
+Accounts payable                             20,258         12,200
+Accrued compensation and benefits            15,086         17,546
+Accrued expenses & other current liab        73,014         55,557
+Accrued revenue share                        10,599         10,864
+Deferred revenue                              7,154          6,578
+  Total current liabilities                 126,111        102,745
+Long-term debt                               98,165         46,547
+Income taxes payable, non-current            11,306          9,531
+Deferred income taxes                        22,819            919
+Operating lease liabilities                  14,591         12,744
+Other long-term liabilities                   8,511          7,530
+  Total liabilities                         281,503        180,016
+
+STOCKHOLDERS' EQUITY
+Mandatory convertible preferred stock        18,023              0
+Common stock + APIC                         131,371         93,126
+Accumulated other comprehensive loss         (2,285)        (1,916)
+Retained earnings                           493,371        324,055
+  Total stockholders' equity                640,480        415,265
+Total liabilities & stockholders' equity    921,983        595,281
+
+--- Cash Flow Statement ---
+                                         Q2 FY2026    Q2 FY2025    YTD 2026    YTD 2025
+                                         ---------    ---------    --------    --------
+OPERATING ACTIVITIES
+Net income                                112,193       28,196      174,771      62,736
+  Depreciation                              7,104        4,998       13,586       9,485
+  Stock-based compensation                  7,957        5,998       14,708      11,514
+  Deferred income taxes                    20,618         (444)      27,538      (1,596)
+  (Gain) loss on securities, net          (98,999)      (1,451)    (135,803)    (11,411)
+  Other                                     1,896          560        3,161       1,041
+  Δ Accounts receivable                    (6,541)      (2,839)      (6,904)     (1,201)
+  Δ Inventory                              (6,696)        (198)      (7,739)       (628)
+  Δ Income taxes, net                         203       (9,631)       8,304      (2,434)
+  Δ Other assets                           (7,590)      (1,281)      (9,950)     (2,139)
+  Δ Accounts payable                        2,330          553        2,090        (327)
+  Δ Accrued expenses & other liab           6,310        3,150          308      (1,779)
+  Δ Deferred revenue                          284          136          789         636
+Net cash from operating activities         39,069       27,747       84,859      63,897
+
+INVESTING ACTIVITIES
+Purchases of property & equipment         (44,924)     (22,446)     (80,598)    (39,643)
+Purchases of marketable securities        (45,439)     (21,417)     (76,480)    (39,870)
+Maturities/sales of marketable sec        28,695       20,585       66,696      40,930
+Purchases of non-marketable sec           (21,145)      (1,354)     (22,051)     (2,312)
+Maturities/sales of non-mkt sec              819          614        1,667         873
+Acquisitions & intangible assets              (76)         (13)     (33,697)       (353)
+Other investing                              (363)        (513)      (1,359)       (363)
+Net cash used in investing                (82,433)     (24,544)    (145,822)    (40,738)
+
+FINANCING ACTIVITIES
+Stock-based award payments                 (6,573)      (2,621)     (12,056)     (5,731)
+Repurchases of stock                            0      (13,238)           0     (28,306)
+Dividend payments                          (2,689)      (2,543)      (5,231)     (4,977)
+Common stock issuance, net                 30,499            0       30,499           0
+Mandatory convertible preferred issuance   19,063            0       19,063           0
+Debt issuance, net                         24,847       26,846       56,226      31,378
+Repayments of debt                         (3,776)     (13,876)      (5,253)    (18,397)
+Sale of interest in consol. entities          558            0        3,758         400
+Other financing                              (686)        (400)        (686)       (400)
+Net cash from (used in) financing          61,243       (5,832)      86,320     (26,033)
+
+FX effect on cash                             (31)         401         (154)        444
+Net change in cash                         17,848       (2,228)      25,203      (2,430)
+Cash at beginning of period                38,063       23,264       30,708      23,466
+Cash at end of period                      55,911       21,036       55,911      21,036
+
+--- Free Cash Flow (Quarterly Trend) ---
+                              Q3 2025    Q4 2025    Q1 2026    Q2 2026    TTM Q2 2026
+                              -------    -------    -------    -------    -----------
+Operating Cash Flow            48,414     52,402     45,790     39,069       185,675
+CapEx                         (23,953)   (27,851)   (35,674)   (44,924)    (132,402)
+Free Cash Flow                 24,461     24,551     10,116     (5,855)      53,273
+
+--- Constant Currency Revenue Reconciliation (YoY) ---
+                              Q2 2025    Q2 2026    FX Effect   CC Rev     As Rptd%   FX%    CC%
+                              -------    -------    ---------   ------     --------   ---    ---
+United States                  46,063     60,846         0      60,846       +32%     0%    +32%
+EMEA                           28,262     32,501       794      31,707       +15%    +3%    +12%
+APAC                           16,480     19,317      (351)     19,668       +17%    -2%    +19%
+Other Americas                  5,735      7,026       297       6,729       +23%    +6%    +17%
+Total (excl hedging)           96,540    119,690       740     118,950       +24%    +1%    +23%
+Hedging gains (losses)           (112)       106
+Total revenues                 96,428    119,796               118,950       +24%     0%  +1%/+23%
+
+--- Key Metrics ---
+
+PROFITABILITY                          Q2 FY2026    Q1 FY2026    Q2 FY2025
+Gross Profit Margin                      61.6%        62.4%        59.5%
+Operating Margin                         34.0%        36.1%        32.4%
+Net Margin (GAAP, incl equity gains)     93.7%        56.9%        29.2%
+Net Margin (adj, ex-equity gain)        ~28.2%         N/A        ~27.9%
+R&D as % of Revenue                      15.2%        15.5%        14.3%
+SG&A as % of Revenue                     12.4%        10.8%        12.8%
+Effective Tax Rate                       19.1%        19.2%        16.9%
+
+GROWTH (YoY, USD)                      Q2 FY2026
+Revenue                                  +24.2%
+Constant Currency Revenue                +23%
+Gross Profit                             +28.7%
+Operating Income                         +30.4%
+COGS                                     +17.7%
+R&D                                      +31.9%
+Adjusted EPS (ex-equity gain)           +18.6% ($2.74 vs $2.31*)
+  *Note: Q2 2025 EPS $2.31 also included some equity gains
+
+SEGMENT GROWTH (YoY)                   Q2 FY2026
+Google Search & other                    +16.7%
+YouTube ads                              +12.8%
+Google Network                            -0.7%
+Google subscriptions/platforms/devices   +15.2%
+Google Services total                    +14.5%
+Google Cloud                             +81.8%
+Other Bets                                +2.4%
+
+BALANCE SHEET METRICS                  Jun 2026     Dec 2025
+Net Cash Position (Cash+Sec-LTD)        144,309       80,296
+Debt/Equity Ratio                        15.3%        11.2%
+Current Ratio                             2.72         2.01
+Inventory (AI chips)                      9,991        2,439
+
+CAPITAL DEPLOYMENT (Q2 2026)
+CapEx                                    44,924
+Stock Buyback                                 0   (suspended)
+Dividends                                 2,689
+Common Stock Issuance                    30,499
+Preferred Stock Issuance                 19,063
+Debt Issuance (net of repay)             21,071
+Total Capital Raised (Q2)               ~70,000
+
+EMPLOYEES                              Q2 FY2026    Q2 FY2025    YoY%
+Total headcount                          198,933      187,103     +6.3%
+Revenue per employee (annualized)       $2.41M/yr   $2.06M/yr   +17.0%

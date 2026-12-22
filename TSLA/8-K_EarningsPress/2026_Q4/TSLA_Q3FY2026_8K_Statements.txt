@@ -1,0 +1,287 @@
+================================================================================
+TESLA, INC. (TSLA) — Q3 FY2026 8-K Earnings Press Release
+Data Source: 8-K EX-99.1 (Filed 2026-10-21) & Q3-2026 Production/Deliveries 8-K (Filed 2026-10-02)
+Currency: USD (In millions, except per share data and operational counts)
+Fiscal Year End: December 31 (Standard Calendar Quarter)
+Confidence Level: [确认] 全部核心指标与 8-K Summary Highlights 及 Consolidated 报表交叉验证一致（4/4 数学自洽性检验通过）
+================================================================================
+
+================================================================================
+CONDENSED CONSOLIDATED STATEMENT OF OPERATIONS (GAAP)
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+REVENUES
+  Automotive sales                         20,359     16,750     15,473     20,006     20,094      -1.3%      +0.4%
+  Automotive regulatory credits               417        542        380        146        113     -72.9%     -22.6%
+  Automotive leasing                          429        401        381        364        353     -17.7%      -3.0%
+  Total automotive revenues                21,205     17,693     16,234     20,516     20,560      -3.0%      +0.2%
+  Energy generation and storage             3,415      3,837      2,408      3,139      2,881     -15.6%      -8.2%
+  Services and other                        3,475      3,371      3,745      4,581      4,605     +32.5%      +0.5%
+  Total revenues                           28,095     24,901     22,387     28,236     28,046      -0.2%      -0.7%
+
+COST OF REVENUES
+  Automotive sales                         17,365     13,874     12,616     16,866     16,570      -4.6%      -1.8%
+  Automotive leasing                          225        206        196        187        184     -18.2%      -1.6%
+  Total automotive cost of revenues        17,590     14,080     12,812     17,053     16,754      -4.8%      -1.8%
+  Energy generation and storage             2,342      2,739      1,456      2,499      1,927     -17.7%     -22.9%
+  Services and other                        3,109      3,073      3,399      3,933      3,871     +24.5%      -1.6%
+  Total cost of revenues                   23,041     19,892     17,667     23,485     22,552      -2.1%      -4.0%
+
+Gross profit                                5,054      5,009      4,720      4,751      5,494      +8.7%     +15.6%
+
+OPERATING EXPENSES
+  Research and development                  1,630      1,783      1,946      2,371      2,761     +69.4%     +16.4%
+  Selling, general and administrative       1,562      1,655      1,833      1,982      2,015     +29.0%      +1.7%
+  Restructuring and other                     238        162          —          —          —    -100.0%        N/A
+  Total operating expenses                  3,430      3,600      3,779      4,353      4,776     +39.2%      +9.7%
+
+INCOME FROM OPERATIONS                      1,624      1,409        941        398        718     -55.8%     +80.4%
+
+  Interest income                             439        449        434        422        445      +1.4%      +5.5%
+  Interest expense                            (76)       (85)       (92)       (81)       (90)    +18.4%     +11.1%
+  Other (expense) income, net                 (28)      (592)      (535)       590       (117)   +317.9%        N/M
+
+INCOME BEFORE INCOME TAXES                  1,959      1,181        748      1,329        956     -51.2%     -28.1%
+  Provision for income taxes                  570        325        257        201        152     -73.3%     -24.4%
+
+NET INCOME                                  1,389        856        491      1,128        804     -42.1%     -28.7%
+  NI attrib to NCI & redeemable NCI            16         16         14         14         17      +6.3%     +21.4%
+NET INCOME ATTRIB TO COMMON STOCKHOLDERS    1,373        840        477      1,114        787     -42.7%     -29.4%
+  Less: Buy-out of NCI                          —          —          —         (2)         —        N/A        N/A
+NET INCOME USED IN EPS CALCULATION          1,373        840        477      1,116        787     -42.7%     -29.5%
+
+EPS — Basic                                 $0.43      $0.26      $0.15      $0.34      $0.24     -44.2%     -29.4%
+EPS — Diluted                               $0.39      $0.24      $0.13      $0.32      $0.22     -43.6%     -31.3%
+Shares — Basic (M)                          3,227      3,231      3,234      3,237      3,240      +0.4%      +0.1%
+Shares — Diluted (M)                        3,526      3,539      3,538      3,540      3,541      +0.4%      +0.0%
+
+================================================================================
+NON-GAAP RECONCILIATION
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+NI attrib to common (GAAP)                  1,373        840        477      1,114        787     -42.7%     -29.4%
+  + SBC expense, net of tax                   459        682        803        989        982    +113.9%      -0.7%
+  + Digital assets unrealized (gain)/loss     (62)       239        173         87       (224)   +261.3%        N/M
+  + SpaceX equity unrealized (gain)/loss        —          —          —       (763)       108        N/A        N/M
+  + Certain tax items (1)                       —          —          —       (274)        44        N/A        N/M
+NI attrib to common (Non-GAAP)              1,770      1,761      1,453      1,153      1,697      -4.1%     +47.2%
+  Less: Buy-out of NCI                          —          —          —         (2)         —        N/A        N/A
+NI used in diluted EPS (Non-GAAP)           1,770      1,761      1,453      1,155      1,697      -4.1%     +46.9%
+
+EPS Diluted (GAAP)                          $0.39      $0.24      $0.13      $0.32      $0.22     -43.6%     -31.3%
+  + SBC per share, net of tax                0.13       0.19       0.23       0.29       0.28    +115.4%      -3.4%
+  + Digital assets per share, net of tax    (0.02)      0.07       0.05       0.02      (0.06)   +200.0%        N/M
+  + SpaceX per share, net of tax                —          —          —      (0.22)      0.03        N/A        N/M
+  + Certain tax items per share (1)             —          —          —      (0.08)      0.01        N/A        N/M
+EPS Diluted (Non-GAAP)                      $0.50      $0.50      $0.41      $0.33      $0.48      -4.0%     +45.5%
+
+(1) Certain tax items consist of the release of valuation allowances on certain California deferred tax assets in Q2'26
+    and accruals related to Pillar Two ($44M net tax expense in Q3'26 vs $(274)M net tax benefit in Q2'26).
+
+================================================================================
+ADJUSTED EBITDA BRIDGE
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+NI attrib to common (GAAP)                  1,373        840        477      1,114        787     -42.7%     -29.4%
+  + Interest expense                           76         85         92         81         90     +18.4%     +11.1%
+  + Provision for income taxes                570        325        257        201        152     -73.3%     -24.4%
+  + Depreciation, amort & impairment        1,625      1,643      1,590      1,619      1,852     +14.0%     +14.4%
+  + Stock-based compensation                  663        954      1,030      1,151      1,165     +75.7%      +1.2%
+  + Digital assets unrealized (gain)/loss     (80)       307        222        112       (288)   +260.0%        N/M
+  + SpaceX equity unrealized (gain)/loss        —          —          —     (1,005)       142        N/A        N/M
+Adjusted EBITDA (Non-GAAP)                  4,227      4,154      3,668      3,273      3,900      -7.7%     +19.2%
+
+Total Revenues                             28,095     24,901     22,387     28,236     28,046      -0.2%      -0.7%
+Adjusted EBITDA Margin                      15.0%      16.7%      16.4%      11.6%      13.9%    -114bp     +232bp
+
+================================================================================
+SEGMENT GROSS PROFIT & AUTOMOTIVE GROSS MARGIN (Non-GAAP)
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+Automotive Gross Profit (GAAP)              3,615      3,613      3,422      3,463      3,806      +5.3%      +9.9%
+Automotive Gross Margin (GAAP)              17.0%      20.4%      21.1%      16.9%      18.5%    +146bp     +163bp
+  Less: Regulatory credit impact             1.6%       2.5%       1.9%       0.6%       0.4%    -120bp      -20bp
+Auto GM excl regulatory credits (Non-GAAP)  15.4%      17.9%      19.2%      16.3%      18.1%    +270bp     +180bp
+
+Energy Gen & Storage Gross Profit           1,073      1,098        952        640        954     -11.1%     +49.1%
+Energy Gen & Storage Gross Margin           31.4%      28.6%      39.5%      20.4%      33.1%    +169bp   +1,272bp
+
+Services & Other Gross Profit                 366        298        346        648        734    +100.5%     +13.3%
+Services & Other Gross Margin               10.5%       8.8%       9.2%      14.1%      15.9%    +541bp     +179bp
+
+Total Gross Profit (GAAP)                   5,054      5,009      4,720      4,751      5,494      +8.7%     +15.6%
+Total Gross Margin (GAAP)                   18.0%      20.1%      21.1%      16.8%      19.6%    +160bp     +276bp
+
+================================================================================
+CONDENSED CONSOLIDATED BALANCE SHEET
+================================================================================
+                                        30-Sep-25  31-Dec-25  31-Mar-26  30-Jun-26  30-Sep-26       YoY%       QoQ%
+ASSETS
+Current assets
+  Cash, cash equivalents & ST investments  41,647     44,059     44,743     43,524     45,447      +9.1%      +4.4%
+  Accounts receivable, net                  4,703      4,576      3,959      4,087      4,636      -1.4%     +13.4%
+  Inventory                                12,276     12,392     14,434     13,752     14,092     +14.8%      +2.5%
+  Prepaid expenses & other current          6,027      7,615      6,612      7,395      6,227      +3.3%     -15.8%
+  Total current assets                     64,653     68,642     69,748     68,758     70,402      +8.9%      +2.4%
+
+Operating lease vehicles, net               5,019      4,912      4,530      4,253      4,047     -19.4%      -4.8%
+Energy gen & storage systems, net           4,673      4,604      4,565      4,510      4,453      -4.7%      -1.3%
+Property, plant and equipment, net         39,407     40,643     43,213     47,255     50,591     +28.4%      +7.1%
+Operating lease right-of-use assets         5,783      6,027      6,332      6,386      6,555     +13.3%      +2.6%
+Digital assets                              1,315      1,008        786        674        962     -26.8%     +42.7%
+Deferred tax assets                         6,637      6,925      7,060      7,235      7,908     +19.1%      +9.3%
+Other non-current assets (2)                6,248      5,045      7,490      9,453     12,599    +101.6%     +33.3%
+  Total assets                            133,735    137,806    143,724    148,524    157,517     +17.8%      +6.1%
+
+LIABILITIES AND EQUITY
+Current liabilities
+  Accounts payable                         12,819     13,371     14,696     15,324     17,239     +34.5%     +12.5%
+  Accrued liabilities and other            12,791     13,279     14,554     15,256     17,205     +34.5%     +12.8%
+  Deferred revenue                          3,756      3,424      3,441      3,427      4,661     +24.1%     +36.0%
+  Current debt and finance leases (1)       1,924      1,640      1,447      1,418      1,387     -27.9%      -2.2%
+  Total current liabilities                31,290     31,714     34,138     35,425     40,492     +29.4%     +14.3%
+
+Debt and finance leases, net of current (1) 5,778      6,736      7,782      7,924      8,136     +40.8%      +2.7%
+Deferred revenue, net of current portion    3,746      3,631      3,847      4,073      4,126     +10.1%      +1.3%
+Other long-term liabilities                12,205     12,860     13,155     13,583     14,874     +21.9%      +9.5%
+  Total liabilities                        53,019     54,941     58,922     61,005     67,628     +27.6%     +10.9%
+
+Redeemable NCI in subsidiaries                 59         58         57         54         54      -8.5%       0.0%
+Total stockholders' equity                 79,970     82,137     84,116     86,858     89,289     +11.7%      +2.8%
+Noncontrolling interests in subsidiaries      687        670        629        607        546     -20.5%     -10.0%
+  Total liabilities and equity            133,735    137,806    143,724    148,524    157,517     +17.8%      +6.1%
+
+(1) Debt breakdown:
+  Non-recourse debt                         7,458      8,150      9,017      9,059      9,265     +24.2%      +2.3%
+  Recourse debt                                 3          3          2          2          2     -33.3%       0.0%
+  Total debt & finance leases (BS)          7,702      8,376      9,229      9,342      9,523     +23.6%      +1.9%
+
+(2) Beginning Q4'25, other non-current assets is presented inclusive of goodwill and intangible assets, net;
+    also includes SpaceX equity investment ($3,007M at Q2'26, ~$2,865M at Q3'26 after $142M unrealized loss) and AI hardware acquisition assets.
+
+Days sales outstanding (8-K reported)          14         17         17         13         14
+Days payable outstanding (8-K reported)        52         61         71         58         66
+
+================================================================================
+CONDENSED CONSOLIDATED STATEMENT OF CASH FLOWS
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+CASH FLOWS FROM OPERATING ACTIVITIES
+  Net income                                1,389        856        491      1,128        804     -42.1%     -28.7%
+  Depreciation, amort & impairment          1,625      1,643      1,590      1,619      1,852     +14.0%     +14.4%
+  Stock-based compensation                    663        954      1,030      1,151      1,165     +75.7%      +1.2%
+  Inventory & purchase commitments w/d         65         49         77        110         43     -33.8%     -60.9%
+  FX transaction loss, net                    106        292        287        312        302    +184.9%      -3.2%
+  Deferred income taxes                       225       (111)      (136)      (165)      (357)       N/M    +116.4%
+  Non-cash interest & other                   162         37          1         32         10     -93.8%     -68.8%
+  SpaceX equity unrealized (gain)/loss          —          —          —     (1,005)       142        N/A        N/M
+  Digital assets unrealized (gain)/loss       (80)       307        222        112       (288)   +260.0%        N/M
+  Changes in operating assets/liabilities:
+    Accounts receivable                      (907)        45        561       (184)      (565)    -37.7%    +207.1%
+    Inventory                               1,991       (214)    (2,255)       592       (313)       N/M        N/M
+    Operating lease vehicles                  (11)       (79)       174         86         40        N/M     -53.5%
+    Prepaid expenses & other assets        (1,143)      (901)       231     (1,259)    (1,818)    +59.1%     +44.4%
+    Accounts payable, accrued & other       1,646      1,397      1,401      1,940      3,991    +142.5%    +105.7%
+    Deferred revenue                          507       (462)       263        228      1,255    +147.5%    +450.4%
+  Net cash from operating activities        6,238      3,813      3,937      4,697      6,263      +0.4%     +33.3%
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+  Capital expenditures                     (2,248)    (2,393)    (2,493)    (5,789)    (4,732)   +110.5%     -18.3%
+  Purchase of SpaceX equity investment          —          —     (2,002)         —          —        N/A        N/A
+  Purchases of short-term investments     (11,402)   (12,207)    (8,318)    (7,963)    (6,365)    -44.2%     -20.1%
+  Proceeds from maturities of ST inv        9,295      8,072      7,790      7,831      7,120     -23.4%      -9.1%
+  Purchase of intangible assets                 —          —          —         (7)         —        N/A        N/A
+  Net cash used in investing activities    (4,355)    (6,528)    (5,023)    (5,928)    (3,977)     -8.7%     -32.9%
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+  Proceeds from debt issuance               1,182      1,354      4,331        348      1,155      -2.3%    +231.9%
+  Repayments of debt                         (669)      (748)    (3,530)      (392)    (1,032)    +54.3%    +163.3%
+  Debt issuance costs                          (4)        (1)         —         (4)       (49) +1,125.0%  +1,125.0%
+  Stock options & other proceeds              512        146        361        107        314     -38.7%    +193.5%
+  Principal payments on finance leases        (18)       (19)       (18)       (19)       (26)    +44.4%     +36.8%
+  Recovery of legal fees                        —          —         98         18          —        N/A        N/A
+  Distributions to NCI                        (20)       (22)       (70)       (21)       (35)    +75.0%     +66.7%
+  Net cash from financing activities          983        710      1,172         37        327     -66.7%    +783.8%
+
+Effect of FX on cash                          (17)        37        (47)       (36)       (32)    +88.2%     -11.1%
+Net change in cash & restricted cash        2,849     (1,968)        39     (1,230)     2,581      -9.4%        N/M
+Cash & restricted cash, beginning          16,735     19,584     17,616     17,655     16,425      -1.9%      -7.0%
+Cash & restricted cash, ending             19,584     17,616     17,655     16,425     19,006      -3.0%     +15.7%
+
+================================================================================
+FREE CASH FLOW & TRAILING TWELVE MONTH (TTM) METRICS
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+Quarterly Operating Cash Flow               6,238      3,813      3,937      4,697      6,263      +0.4%     +33.3%
+Quarterly Capital Expenditures             (2,248)    (2,393)    (2,493)    (5,789)    (4,732)   +110.5%     -18.3%
+Quarterly Free Cash Flow                    3,990      1,420      1,444     (1,092)     1,531     -61.6%        N/M
+Quarterly SBC-Adjusted FCF (= FCF - SBC)    3,327        466        414     (2,243)       366     -89.0%        N/M
+
+TTM Revenue                                95,633     94,827     97,879    103,619    103,570      +8.3%      -0.0%
+TTM Net cash from operations (GAAP)        15,748     14,747     16,528     18,685     18,710     +18.8%      +0.1%
+TTM Capital expenditures                   (8,914)    (8,527)    (9,528)   (12,923)   (15,407)    +72.8%     +19.2%
+TTM Free cash flow (Non-GAAP)               6,834      6,220      7,000      5,762      3,303     -51.7%     -42.7%
+TTM SBC-Adjusted FCF                        4,384      3,395      3,718      1,964       (997)       N/M        N/M
+
+TTM NI attrib to common (GAAP)              5,082      3,794      3,862      3,804      3,218     -36.7%     -15.4%
+TTM Non-GAAP NI attrib to common            6,317      6,160      6,224      5,984      6,064      -4.0%      +1.3%
+TTM Interest expense                          349        338        339        334        348      -0.3%      +4.2%
+TTM Provision for income taxes              1,479      1,423      1,511      1,353        935     -36.8%     -30.9%
+TTM D&A                                     6,001      6,148      6,291      6,477      6,704     +11.7%      +3.5%
+TTM SBC                                     2,450      2,825      3,282      3,798      4,300     +75.5%     +13.2%
+TTM Digital assets unrealized loss/(gain)    (586)        68        165        561        353        N/M     -37.1%
+TTM SpaceX equity unrealized (gain)/loss        —          —          —     (1,005)      (863)       N/A     -14.1%
+TTM Adjusted EBITDA                        14,775     14,596     15,450     15,322     14,995      +1.5%      -2.1%
+
+================================================================================
+OPERATIONAL METRICS
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026       YoY%       QoQ%
+Model 3/Y production                      435,826    422,652    394,611    442,936    457,387      +4.9%      +3.3%
+Other models production                    11,624     11,706     13,775      8,822      7,004     -39.7%     -20.6%
+Total production                          447,450    434,358    408,386    451,758    464,391      +3.8%      +2.8%
+
+Model 3/Y deliveries                      481,166    406,585    341,893    467,762    478,237      -0.6%      +2.2%
+Other models deliveries                    15,933     11,642     16,130     12,364      8,295     -47.9%     -32.9%
+Total deliveries                          497,099    418,227    358,023    480,126    486,532      -2.1%      +1.3%
+  of which subject to operating lease      10,230     10,996      3,430      7,580      6,911     -32.4%      -8.8%
+Cumulative deliveries (all-time, M)           8.5        8.9        9.2        9.7       10.2     +20.0%      +5.2%
+
+Active FSD Subscriptions (M)                 1.04       1.10       1.28       1.48       1.74     +67.3%     +17.6%
+End of quarter operating lease count      167,163    163,075    151,991    141,876    133,720     -20.0%      -5.7%
+Global vehicle inventory (days of supply)      10         15         27         15         11     +10.0%     -26.7%
+Storage deployed (GWh)                       12.5       14.2        8.8       13.5       13.7      +9.6%      +1.5%
+Supercharger stations                       7,753      8,182      8,463      8,704      8,904     +14.8%      +2.3%
+Supercharger connectors                    73,817     77,682     79,918     82,357     84,465     +14.4%      +2.6%
+
+================================================================================
+KEY COMPUTED RATIOS (Q3-2026 vs Prior Periods)
+================================================================================
+Total Gross Margin (GAAP)                   19.6%  (vs Q2-26: 16.8%, Q3-25: 18.0%)
+Automotive Gross Margin (GAAP)              18.5%  (vs Q2-26: 16.9%, Q3-25: 17.0%)
+Auto GM excl Regulatory Credits             18.1%  (vs Q2-26: 16.3%, Q3-25: 15.4%)
+Energy Gross Margin                         33.1%  (vs Q2-26: 20.4%, Q3-25: 31.4%)
+Services & Other Gross Margin               15.9%  (vs Q2-26: 14.1%, Q3-25: 10.5%)
+Operating Margin (GAAP)                      2.6%  (vs Q2-26: 1.4%,  Q3-25: 5.8%)
+Net Margin (GAAP, attrib to common)          2.8%  (vs Q2-26: 3.9%,  Q3-25: 4.9%)
+Net Margin (Non-GAAP)                        6.1%  (vs Q2-26: 4.1%,  Q3-25: 6.3%)
+Adjusted EBITDA Margin                      13.9%  (vs Q2-26: 11.6%, Q3-25: 15.0%)
+R&D % of Revenue                             9.8%  (vs Q2-26: 8.4%,  Q3-25: 5.8%)
+SG&A % of Revenue                            7.2%  (vs Q2-26: 7.0%,  Q3-25: 5.6%)
+SBC % of Revenue                             4.2%  (vs Q2-26: 4.1%,  Q3-25: 2.4%)
+Effective Tax Rate (GAAP)                   15.9%  (vs Q2-26: 15.1%, Q3-25: 29.1%)
+CFO / GAAP NI                               7.79x  ($6,263M / $804M)
+CFO / Non-GAAP NI                           3.69x  ($6,263M / $1,697M)
+OCF / CapEx                                 1.32x  ($6,263M / $4,732M; TTM: $18,710M / $15,407M = 1.21x)
+CapEx / Revenue                             16.9%  (TTM: 14.9%)
+CapEx / D&A                                 2.55x  ($4,732M / $1,852M; TTM: $15,407M / $6,704M = 2.30x)
+Total Debt / Equity                         0.11x  ($9,523M / $89,289M)
+Total Debt / TTM Adj. EBITDA                0.64x  ($9,523M / $14,995M)
+Net Cash (Cash+ST Inv - Total Debt)      $35,924M  ($45,447M - $9,523M)
+EBITDA Interest Coverage                   43.33x  (Q3 Adj. EBITDA $3,900M / Interest Expense $90M; TTM: 43.09x)
+Inventory / Quarterly Revenue               50.2%  ($14,092M / $28,046M)
+Accounts Receivable / Quarterly Revenue     16.5%  ($4,636M / $28,046M)
+DIO (Ending Inv / COGS * 90)             56.2 days (vs Q2-26: 52.7 days, Q3-25: 47.9 days)
+Vehicle ASP (Auto Sales / Non-lease Deliv) $41,895 (vs Q2-26: $42,337, Q3-25: $41,816)
+Average Cost per Vehicle (Non-lease)       $34,548 (vs Q2-26: $35,692, Q3-25: $35,667)
+================================================================================

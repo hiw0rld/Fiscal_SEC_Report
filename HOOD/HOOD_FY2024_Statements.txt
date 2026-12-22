@@ -1,0 +1,113 @@
+==================================================================================
+HOOD — FY2024 Financial Statements
+==================================================================================
+Currency: USD (In millions, except per share data)
+Data Sources: 10-K, 8-K Earnings Press Release
+
+==================================================================================
+Income Statement (GAAP)                                    FY2024        FY2023
+==================================================================================
+Revenue (Total Net Revenue)                                        —             —
+  - Product Revenue                                                —             —
+  - Service Revenue                                                —             —
+Cost of Revenue (Total)                                            —             —
+Gross Profit                                                       —             —
+  Gross Margin %                                                   —             —
+  R&D                                                              —             —
+  SG&A                                                             —             —
+  Restructuring & Other Charges                                    —             —
+  Total Operating Expenses                                         —             —
+Operating Income (EBIT)                                            —             —
+  Operating Margin %                                               —             —
+  Interest Expense                                                 —             —
+  Other Income (Expense), Net                                      —             —
+Income Before Tax (EBT)                                            —             —
+Income Tax Expense                                                 —             —
+  Effective Tax Rate                                               —             —
+Net Income, GAAP                                                   —             —
+  Net Margin %                                                     —             —
+Diluted EPS                                                        —             —
+Basic EPS                                                          —             —
+Diluted Shares Outstanding                                         —             —
+Basic Shares Outstanding                                           —             —
+
+--- EBITDA (from GAAP) ---
+EBITDA (GAAP OI + all D&A)                                         —             —
+  EBITDA Margin %                                                  —             —
+
+==================================================================================
+Balance Sheet (GAAP)                                       FY2024        FY2023
+==================================================================================
+--- Assets ---
+Total Assets                                                  17,624        26,187
+  Cash & Cash Equivalents                                      4,835         4,332
+  Accounts Receivable, Net                                     3,495         8,239
+  Inventories                                                      —             —
+  Prepaid Expenses                                                63            75
+  Other Current Assets                                           196           509
+  Total Current Assets                                        17,082        25,103
+  Net PP&E                                                         —             —
+  Goodwill                                                       175           179
+  Intangible Assets, Net                                          48            38
+  Other Long-Term Assets                                         107           533
+
+--- Liabilities ---
+Total Liabilities                                             10,928        18,215
+  Accounts Payable                                               384           397
+  Accrued Expenses                                                 —             —
+  Current Portion of LT Debt                                       —             —
+  Other Current Liabilities                                      217           266
+  Total Current Liabilities                                   10,837        18,104
+  Long-Term Debt                                                   —             —
+  Other Long-Term Liabilities                                     91           111
+
+--- Shareholders' Equity ---
+Total Stockholders' Equity                                     6,696         7,972
+  Additional Paid-in Capital (APIC)                           12,145        12,008
+  Retained Earnings                                           -5,446        -4,035
+  Treasury Stock                                                   —             —
+  AOCI                                                            -3            -1
+
+--- Supplemental ---
+Total Debt (Book Value)                                            0             0
+  Net Debt                                                    -4,835        -4,332
+Working Capital                                                6,245         6,999
+Book Value per Share                                               —             —
+Tangible Book Value                                            6,473         7,755
+
+==================================================================================
+Cash Flow Statement (GAAP)                                 FY2024        FY2023
+==================================================================================
+--- Operating Activities ---
+Cash from Operations (CFO)                                         —             —
+  Depreciation                                                    61            71
+  Stock-Based Compensation                                       654           871
+  Deferred Income Tax                                              —             —
+
+--- Investing Activities ---
+Cash from Investing (CFI)                                        -60          -582
+  Capital Expenditures (CapEx)                                   -28            -2
+  Acquisitions                                                     —           -93
+  Divestitures / Sale of Business                                  —             —
+  Purchase of Investments                                          —             —
+  Sale/Maturity of Investments                                     —             —
+
+--- Financing Activities ---
+Cash from Financing (CFF)                                          —          -610
+  Long-Term Debt Issued                                            —             —
+  Long-Term Debt Repaid                                            —             —
+  Common Stock Issued                                             16            14
+  Common Stock Repurchased                                         —             —
+  Dividends Paid                                                   —             —
+
+--- Supplemental ---
+Free Cash Flow (CFO - CapEx)                                       —             —
+  FCF Margin %                                                     —             —
+Net Change in Cash                                              -913           -11
+Cash at Beginning of Period                                        —             —
+Cash at End of Period                                              —             —
+
+==================================================================================
+Key Ratios (FY2024)
+==================================================================================
+  Net Debt / Equity                -0.72x

@@ -1,0 +1,390 @@
+Morgan Stanley (MS)
+Q3 FY2026 8-K / Earnings Release — Auditable Statements & Broker/Bank Supplement
+Period ended: 2026-09-30
+Release date: 2026-10-14
+Currency: USD millions, except per-share data, ratios, and items explicitly stated in billions
+Status: Unaudited; Q3 regulatory capital ratios are estimates as of release date
+
+PRIMARY SOURCES
+  8-K / quarterly financial supplement:
+    8-K_2026_Q3_ReleaseDate_2026-10-14.htm
+  Earnings call:
+    EarningsCall_MS_2026_Q3.txt
+  Historical notes:
+    10-Q_2026_Q2_ReleaseDate_2026-08-04.htm
+
+SCOPE / RULE 15
+  Morgan Stanley is a broker-dealer and bank holding company. This workpaper
+  applies financial-company Rule 15. Manufacturing metrics such as gross
+  margin, inventory days and industrial free cash flow are not decision-useful.
+  Firm NIM and +/-100bp NII sensitivity are not disclosed in the Q3 supplement
+  or call; Wealth Management NII, deposit cost, credit reserves, CET1, ROTCE,
+  efficiency ratio and P/TBV are used instead. No missing metric is inferred.
+
+===============================================================================
+1. HEADLINE ANCHOR CHECK
+===============================================================================
+Company headline:
+  Net revenues                                      20,338
+  Net income applicable to Morgan Stanley            4,909
+  Diluted EPS                                        $3.03
+  ROE                                                17.8%
+  ROTCE                                              22.6%
+  Expense efficiency ratio                             67%
+
+Detailed supplement:
+  Net revenues                                      20,338  [CONFIRMED]
+  Net income applicable to Morgan Stanley            4,909  [CONFIRMED]
+  Earnings applicable to common shareholders         4,751
+  Diluted shares                                     1,566
+  Diluted EPS                                        $3.03  [CONFIRMED]
+
+===============================================================================
+2. CONSOLIDATED FINANCIAL SUMMARY
+===============================================================================
+                                             Q3-2025  Q2-2026  Q3-2026   YoY      QoQ
+Net revenues                                  18,224    21,348    20,338  +11.6%    -4.7%
+Provision for credit losses                        0        98       148      N/M   +51.0%
+Compensation and benefits                      7,442     8,187     7,997   +7.5%    -2.3%
+Non-compensation expenses                      4,754     5,715     5,715  +20.2%     0.0%
+Total non-interest expenses                   12,196    13,902    13,712  +12.4%    -1.4%
+Income before income taxes                     6,028     7,348     6,478   +7.5%   -11.8%
+Net income applicable to Morgan Stanley        4,610     5,581     4,909   +6.5%   -12.0%
+Earnings applicable to common shareholders     4,450     5,436     4,751   +6.8%   -12.6%
+Basic EPS                                      $2.83     $3.50     $3.07   +8.5%   -12.3%
+Diluted EPS                                    $2.80     $3.46     $3.03   +8.2%   -12.4%
+
+Nine months ended September 30:
+                                                     2025      2026      YoY
+Net revenues                                      52,755    62,266   +18.0%
+Provision for credit losses                         331       344    +3.9%
+Non-interest expenses                            36,230    41,085   +13.4%
+Income before income taxes                       16,194    20,837   +28.7%
+Net income applicable to Morgan Stanley          12,464    16,057   +28.8%
+Diluted EPS                                       $7.53     $9.93   +31.9%
+
+Financial ratios:
+                                             Q3-2025  Q2-2026  Q3-2026  9M-2025  9M-2026
+ROE                                             18.0%     20.7%     17.8%     16.5%     19.8%
+ROTCE                                           23.5%     26.6%     22.6%     21.6%     25.4%
+Pre-tax margin                                    33%       34%       32%       31%       33%
+Compensation / net revenue                        41%       38%       39%       42%       40%
+Non-compensation / net revenue                    26%       27%       28%       27%       26%
+Expense efficiency ratio                          67%       65%       67%       69%       66%
+Effective tax rate                              22.8%     23.1%     23.3%     22.2%     22.0%
+
+===============================================================================
+3. SEGMENT RESULTS
+===============================================================================
+Institutional Securities:
+                                             Q3-2025  Q2-2026  Q3-2026   YoY      QoQ
+Advisory                                         684       798       887  +29.7%   +11.2%
+Equity underwriting                             652       851       525  -19.5%   -38.3%
+Fixed-income underwriting                       772       788       747   -3.2%    -5.2%
+Investment banking                            2,108     2,437     2,159   +2.4%   -11.4%
+Equity trading                                4,116     6,300     5,799  +40.9%    -8.0%
+Fixed-income trading                          2,169     2,455     2,011   -7.3%   -18.1%
+Other                                            130      (152)       60  -53.8%      N/M
+Net revenues                                   8,523    11,040    10,029  +17.7%    -9.2%
+Provision for credit losses                        1        71       141      N/M   +98.6%
+Non-interest expenses                          5,340     6,707     6,416  +20.1%    -4.3%
+Pre-tax income                                 3,182     4,262     3,472   +9.1%   -18.5%
+Net income                                     2,468     3,192     2,639   +6.9%   -17.3%
+Pre-tax margin                                   37%       39%       35%
+ROTCE                                            20%       26%       21%
+Average daily trading VaR                         59        56        61
+
+Wealth Management:
+                                             Q3-2025  Q2-2026  Q3-2026   YoY      QoQ
+Asset-management revenue                       4,789     5,261     5,544  +15.8%    +5.4%
+Transactional revenue                          1,308     1,167     1,166  -10.9%    -0.1%
+Net interest income                            1,991     2,254     2,228  +11.9%    -1.2%
+Other revenue                                    146       174       127  -13.0%   -27.0%
+Net revenues                                   8,234     8,856     9,065  +10.1%    +2.4%
+Provision for credit losses                       (1)       27         7      N/M   -74.1%
+Non-interest expenses                          5,736     6,132     6,304   +9.9%    +2.8%
+Pre-tax income                                 2,499     2,697     2,754  +10.2%    +2.1%
+Net income                                     1,889     2,097     2,085  +10.4%    -0.6%
+Pre-tax margin                                   30%       30%       30%
+ROTCE                                            45%       53%       53%
+
+Wealth operating metrics (USD billions):
+                                             Q3-2025  Q2-2026  Q3-2026   YoY      QoQ
+Total client assets                            7,054     8,084     8,433  +19.5%    +4.3%
+Net new assets                                  81.0     148.1     232.4 +186.9%   +56.9%
+Fee-based client assets                        2,653     3,022     3,155  +18.9%    +4.4%
+Fee-based asset flows                           41.9      39.1      80.5  +92.1%  +105.9%
+Advisor-led client assets                      5,414     6,273     6,631  +22.5%    +5.7%
+Self-directed client assets                    1,639     1,811     1,802   +9.9%    -0.5%
+U.S. Bank loans                                173.9     195.7     201.1  +15.6%    +2.8%
+Margin and other lending                        27.9      36.2      37.1  +33.0%    +2.5%
+Deposits                                         398       436       465  +16.8%    +6.7%
+Deposit cost, period end                       2.72%     2.60%     2.85%   +13bp    +25bp
+Deposit cost, period average                   2.88%     2.54%     2.72%   -16bp    +18bp
+Self-directed DARTs (000s)                     1,012     1,278     1,097   +8.4%   -14.2%
+
+Investment Management:
+                                             Q3-2025  Q2-2026  Q3-2026   YoY      QoQ
+Asset management and related fees              1,534     1,516     1,565   +2.0%    +3.2%
+Performance-based income and other               117       130      (106)     N/M      N/M
+Net revenues                                   1,651     1,646     1,459  -11.6%   -11.4%
+Non-interest expenses                          1,287     1,242     1,200   -6.8%    -3.4%
+Pre-tax income                                   364       404       259  -28.8%   -35.9%
+Net income                                       266       304       190  -28.6%   -37.5%
+Pre-tax margin                                   22%       25%       18%
+
+Investment Management metrics (USD billions):
+                                             Q3-2025  Q2-2026  Q3-2026   YoY      QoQ
+Long-term net flows                              17.9       7.5      15.8  -11.7%  +110.7%
+Total net flows                                  47.2      34.5      44.3   -6.1%   +28.4%
+Long-term AUM                                   1,230     1,316     1,326   +7.8%    +0.8%
+Total AUM / supervision                        1,807     2,004     2,046  +13.2%    +2.1%
+
+===============================================================================
+4. BALANCE SHEET, FUNDING AND CAPITAL
+===============================================================================
+                                             2025-09-30  2026-06-30  2026-09-30   YoY      QoQ
+Total assets                                   1,364,806    1,675,057    1,692,273  +24.0%    +1.0%
+Loans                                            277,307      315,653      328,358  +18.4%    +4.0%
+Deposits                                         405,480      446,068      478,377  +18.0%    +7.2%
+Long-term debt                                   324,128      383,155      378,090  +16.6%    -1.3%
+Debt maturities, next 12 months                   25,439       34,304       29,395  +15.5%   -14.3%
+Average liquidity resources                      368,090      404,077      439,909  +19.5%    +8.9%
+Common equity                                    100,212      106,579      107,359   +7.1%    +0.7%
+Goodwill and intangibles                          22,820       22,977       22,894   +0.3%    -0.4%
+Tangible common equity                            77,392       83,602       84,465   +9.1%    +1.0%
+Book value per common share                       $62.98       $67.80       $68.59   +8.9%    +1.2%
+Tangible book value per common share              $48.64       $53.18       $53.96  +10.9%    +1.5%
+
+Goodwill + intangibles / common equity:
+  22,894 / 107,359 = 21.3% [DERIVED]; below the Rule 13 50% warning threshold.
+
+Debt maturity concentration:
+  29,395 / 378,090 = 7.8% in next 12 months [DERIVED]; no >30% near-term
+  concentration signal. Liquidity resources cover next-12-month maturities
+  approximately 15.0x.
+
+Regulatory capital:
+                                             Q3-2025  Q2-2026  Q3-2026
+CET1 capital (USD billions)                      81.3      87.6      88.8
+Standardized RWA (USD billions)                 539.3     589.4     595.8
+Standardized CET1 ratio                         15.1%     14.9%     14.9%
+Advanced CET1 ratio                             15.7%     16.2%     16.3%
+Tier 1 leverage ratio                            6.8%      6.0%      5.9%
+Supplementary leverage ratio                     5.5%      4.9%      4.8%
+
+Management disclosure:
+  Standardized CET1 excess buffer: approximately 300bp.
+  Common-share repurchases in Q3: $1.5 billion.
+
+===============================================================================
+5. CREDIT QUALITY — RULE 15
+===============================================================================
+Four-quarter consolidated ACL trend:
+                                             Q4-2025  Q1-2026  Q2-2026  Q3-2026
+Provision for credit losses (PCL)                  18        98        98       148
+Net charge-offs (NCO)                              87        37        33       106
+Reserve build / (release), PCL - NCO              (69)       61        65        42
+Loan ACL ending balance                         1,132     1,174     1,248     1,244
+Commitment ACL ending balance                     798       807       792       824
+Total ACL ending balance                        1,930     1,981     2,040     2,068
+
+Interpretation:
+  Q3 had a $42 million reserve build, not a reserve release. It reduced, rather
+  than inflated, current earnings. Net charge-offs rose to $106 million from
+  $33 million in Q2, primarily certain corporate and commercial-real-estate
+  loans that management said were largely provisioned in prior periods.
+
+Q3 ACL by portfolio:
+                                         Gross loans/commitments   ACL   ACL %  Q3 PCL
+Corporate HFI                                         9,829        265    2.7%       48
+Secured lending facilities HFI                       75,342        265    0.4%       23
+Commercial and residential real estate HFI            7,059        294    4.2%       26
+Other Institutional Securities HFI                    4,825         30    0.6%        3
+Institutional Securities HFI                         97,055        854    0.9%      100
+Wealth Management HFI                               201,397        390    0.2%        3
+Total HFI                                           298,452      1,244    0.4%      103
+Lending commitments                                 246,765        824    0.3%       45
+Loans and lending commitments                       575,999      2,068      —        148
+
+Coverage:
+  Loan ACL / HFI loans = 1,244 / 298,452 = 0.42% [CONFIRMED / rounded 0.4%].
+  Loan ACL / annualized Q3 NCO = 1,244 / (106 x 4) = 2.93x [DERIVED].
+  Q3 ACL / NPL: N/A; Q3 supplement does not disclose nonaccrual loans.
+  Latest available Q2 ACL / nonaccrual HFI loans: 123.9% [10-Q].
+  Q2 nonaccrual HFI loans / total HFI loans: 0.3% [10-Q].
+  CECL unemployment/GDP/downside weights: not disclosed in Q3 supplement;
+  the latest Q2 10-Q does not provide a simple companywide scenario-weight table.
+
+Required risk vectors:
+  CRE:
+    Institutional Securities commercial/residential real-estate loans were
+    $14.5B, +19% YoY and +2% QoQ. HFI CRE/residential balance was $7.059B with
+    $294M ACL (4.2%). Q2 CRE NCO ratio was 0.05%; Q3 segment NCO dollars were
+    not separately disclosed. Do not infer a Q3 CRE NCO rate.
+  NBFI/private credit:
+    No standalone NBFI loan or related ACL balance is disclosed. Secured
+    lending facilities were $77.3B (+17% YoY), but the company definition
+    includes capital-call facilities, real-estate collateral, corporate loans
+    and other assets; it must not be relabeled entirely as NBFI.
+  Leveraged loans:
+    No standalone balance, downgrade count, covenant breach count or ACL was
+    disclosed in the Q3 supplement or call. [UNAVAILABLE — DO NOT INFER]
+  Deposit flight:
+    Consolidated deposits were $478.4B, +18% YoY and +7% QoQ; Wealth deposits
+    were $465B, +17% YoY and +7% QoQ. There is no aggregate flight signal.
+    However, period-end Wealth deposit cost rose 25bp QoQ to 2.85%, reflecting
+    the higher-cost mix used to fund bank growth.
+
+===============================================================================
+6. NII / NIM APPLICABLE ITEMS
+===============================================================================
+Wealth Management NII:
+  Q3-2026 $2,228; +11.9% YoY; -1.2% QoQ.
+  Management expects a modest Q4 increase and NII expansion during 2027,
+  largely from loan growth. The funding benefit from moving bank-eligible
+  assets into the bank is expected to emerge over 2027, not immediately.
+
+Firm NII:
+  N/A in the Q3 supplement. The supplement reports segment net revenues and
+  Wealth NII, while Institutional Securities trading revenue embeds net
+  interest and other components.
+
+Firm / bank NIM:
+  N/A. Morgan Stanley did not disclose a firmwide or U.S.-Bank NIM in the Q3
+  earnings supplement or call. A synthetic NIM is not calculated.
+
+NII sensitivity (+/-100bp):
+  N/A. No company-disclosed +/-100bp NII sensitivity was found in the Q3
+  supplement or call. No linear sensitivity is inferred.
+
+===============================================================================
+7. VALUATION ANCHORS
+===============================================================================
+Market data:
+  Release-day close (2026-10-14)                  $181.51
+  2026-10-23 close                                $179.49
+  Q3 TBV per share                                 $53.96
+  Q3 book value per share                          $68.59
+
+Derived at 2026-10-23 close:
+  P/TBV = 179.49 / 53.96 = 3.33x
+  P/B   = 179.49 / 68.59 = 2.62x
+  Q3 annualized run-rate P/E = 179.49 / (3.03 x 4) = 14.81x
+  Approximate market capitalization = 179.49 x 1,565M = $280.9B
+
+External trailing P/E:
+  MarketBeat showed approximately 14.6x around the post-release price. This is
+  an external trailing metric, not company guidance or forward consensus.
+
+Illustrative Gordon-growth implication:
+  P/TBV = (ROTCE - g) / (COE - g).
+  At P/TBV 3.33x, COE 10% and g 3%, implied long-run ROTCE is approximately
+  26.3%. This is above Q3 ROTCE of 22.6%; the shares therefore require sustained
+  high returns and/or a lower cost of equity. This is sensitivity analysis, not
+  a target price.
+
+===============================================================================
+8. MARKET REACTION AND CONSENSUS
+===============================================================================
+Actual vs consensus:
+  Diluted EPS: $3.03 vs LSEG $2.91; beat $0.12.
+  Net revenue: $20.34B vs LSEG $19.95B; beat approximately $0.39B.
+  Other vendors showed EPS consensus $2.93-$2.94 and revenue $19.93-$19.96B.
+
+Business-line expectations (StreetAccount via CNBC):
+  Equity trading: $5.80B, approximately $0.91B above estimate.
+  Fixed-income trading: $2.01B, approximately $0.26B below estimate.
+  Investment banking: $2.16B, approximately $0.11B below estimate.
+
+Price reaction:
+  2026-10-13 close: $186.64.
+  2026-10-14 close: $181.51, down $5.13 / 2.75%.
+  2026-10-15 close: $182.10, +0.33%.
+  2026-10-23 close: $179.49, 3.8% below the pre-earnings close.
+
+Interpretation:
+  The headline beat was concentrated in volatile equities trading, while fixed
+  income and investment banking missed expectations, Q3 ROTCE and pre-tax
+  margin fell sequentially, and provisions rose. The selloff therefore reflects
+  durability/mix concerns rather than a headline miss.
+
+===============================================================================
+9. INSIDER TRADING
+===============================================================================
+Script:
+  python3 "01_Script/99_Other Tools/sec_insider_trades.py" MS 50
+    --analyze --source sec --json
+
+Scan:
+  50 Form 4 filings; filing range 2026-01-16 to 2026-09-24.
+  103 total transactions; 33 open-market P/S transactions.
+  Transaction-date range in parsed P/S records: 2026-01-20 to 2026-07-28.
+
+Open-market activity:
+  Purchases: 0.
+  Sales: 33; 271,375 shares; $51.74M; average price $190.66.
+  Latest 30 days: no transaction.
+  Latest 90 days: one sale; $0.212M.
+  Latest 180 days: five sales; $8.88M.
+  Signal from script: bearish, based on only sales and concentrated amount.
+
+Top disclosed sales:
+  2026-04-16 Andrew Saperstein, Co-President, 33,541 shares at $188.37,
+    approximately $6.32M.
+  2026-01-30 Daniel Simkowitz, Co-President, 32,968 shares at $182.61,
+    approximately $6.02M.
+  2026-01-20 Eric Grossman, Chief Legal/Admin Officer, 21,555 shares at
+    $184.00, approximately $3.97M.
+  2026-07-16 Sharon Yeshaya, CFO, 9,172 shares at $222.51,
+    approximately $2.04M.
+
+Limitations:
+  The Form 4 output did not identify 10b5-1 status for the 33 sales. The separate
+  Form 144 search returned filings attributed to Morgan Stanley Smith Barney
+  LLC, not a clean executive planned-sale mapping. Accordingly, the sales are a
+  secondary bearish signal but cannot all be characterized as discretionary
+  timing trades.
+
+===============================================================================
+10. MATHEMATICAL AND CROSS-SOURCE VERIFICATION
+===============================================================================
+[PASS] Consolidated pre-tax income:
+  Revenue 20,338 - PCL 148 - expenses 13,712 = 6,478.
+
+[PASS] Common EPS:
+  Common earnings 4,751 / diluted shares 1,566 = $3.034, approximately $3.03.
+
+[PASS] Segment revenue:
+  10,029 + 9,065 + 1,459 - 215 = 20,338.
+
+[PASS] Segment pre-tax:
+  3,472 + 2,754 + 259 - 7 = 6,478.
+
+[PASS] Total client assets:
+  Wealth assets 8,433 + Investment Management AUM 2,046 = $10,479B,
+  approximately the management headline of $10.5T.
+
+[PASS] Q3 loan ACL rollforward:
+  Beginning 1,248 - NCO 106 + provision 103 - other 1 = 1,244.
+
+[PASS] Q3 total ACL rollforward:
+  Beginning 2,040 - NCO 106 + PCL 148 - other 14 = 2,068.
+
+[PASS] Balance-sheet valuation:
+  P/TBV at 2026-10-23 close = $179.49 / $53.96 = 3.33x.
+
+[WARNING — FMP FINANCIAL-COMPANY MAPPING]
+  FMP verification matched net income $4,909M and EPS $3.03. It reported gross
+  "revenue" $33,276M, COGS $13,086M and gross profit $20,190M using a generic
+  industrial mapping. Morgan Stanley company-source net revenue is $20,338M.
+  FMP gross profit, operating margin, EBITDA, cash, debt and FCF fields are not
+  used because they are incomplete or inappropriate for a broker/bank.
+
+DATA CONFIDENCE
+  [CONFIRMED] Q3 company-source financial, segment, client-asset, capital and
+              credit figures.
+  [DERIVED] Calculations with formulas shown.
+  [UNAVAILABLE] Firm NIM, +/-100bp NII sensitivity, Q3 ACL/NPL, standalone
+                NBFI and leveraged-loan balances, Q3 CECL scenario weights,
+                and a Q3 consolidated cash-flow statement.

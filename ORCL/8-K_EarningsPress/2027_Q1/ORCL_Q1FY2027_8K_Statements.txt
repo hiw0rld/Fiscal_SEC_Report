@@ -1,0 +1,1218 @@
+Oracle Corporation (ORCL) — Q1 FY2027 8-K + 10-Q Statements
+Source (primary): 8-K EX-99.1 (orcl-ex99_1.htm), release date 2026-09-10
+Source (notes):   10-Q for quarter ended Aug 31 2026 (orcl-20260831.htm), filed 2026-09-11
+Source (event):   8-K filed 2026-09-14, event date 2026-09-12 (d20034d8k.htm + d20034dex991.htm)
+Period: Three Months Ended Aug. 31, 2026 (fiscal Q1 FY2027; Oracle FY2027 ends May 31, 2027)
+Currency: USD (in millions, except per share data; unaudited). RPO quoted in $ billions per company convention.
+CIK: 0001341439
+Cross-verification: fiscal_data_verify.py ORCL --quarter 2027-Q1 → 4/4 math checks passed
+Notes/Footnotes: ✅ 已扫描 P0-P1（10-Q 已于 2026-09-11 提交）
+
+================================================================================
+== Headline Anchors (from 8-K press release text; used to validate table extraction) ==  [确认]
+================================================================================
+Total revenues: $19.3B, +30% YoY (USD) / +30% constant currency (CC)
+Total Cloud (IaaS+SaaS): $11.6B, +62% (USD) / +61% (CC)
+  Cloud Infrastructure (IaaS): $7.4B, +121% (USD) / +120% (CC)
+  Cloud Applications (SaaS):   $4.2B, +10% (USD) / +10% (CC)
+Software: $5.5B, -3% (USD) / -3% (CC)
+Services: $1.4B, +5%   |   Hardware: $0.8B, +15% (USD) / +16% (CC)
+GAAP operating income:      $6.7B, +57% (USD) / +57% (CC)
+Non-GAAP operating income:  $8.2B, +31% (USD) / +31% (CC)
+GAAP NI available to common:      $4.7B, +60% (USD) / +59% (CC)
+Non-GAAP NI available to common:  $5.8B, +34% (USD) / +34% (CC)
+GAAP diluted EPS:      $1.56, +55% (USD) / +54% (CC)
+Non-GAAP diluted EPS:  $1.92, +30% (USD) / +30% (CC)
+Operating cash flow (Q1 record): $23B, +184%
+Free cash flow: NEGATIVE $5B
+RPO: $664B, up $209B YoY
+New AI cloud contracts booked in Q1: >$30B ("no incremental impact on plans to raise capital")
+Datacenter capacity delivered in Q1: 850 MW ; >300,000 GPUs delivered since end of Q4 (≈3x Q4 FY26)
+ATM equity: $20B of common stock sold (before commissions) — program fully utilized
+Quarterly common dividend declared: $0.50/share (record 2026-10-09, payable 2026-10-23)
+⚠️ 口径提示：Oracle 本季 USD 与 CC 口径几乎完全一致（总营收两者均 +30%），
+   汇率对营收无实质影响；仅对总营业费用有 -1pp 影响（10-Q 披露）。
+
+================================================================================
+== Income Statement (GAAP) — Three Months Ended Aug 31 ==  [确认]
+================================================================================
+Metric                                 | Q1 FY2027 | Q1 FY2026 | YoY USD | YoY CC | % of Rev (cur/prior)
+REVENUES
+  Cloud                                |    11,607 |     7,186 |   +62%  |  +61%  | 60% / 48%
+  Software                             |     5,550 |     5,721 |    -3%  |   -3%  | 29% / 38%
+  Hardware                             |       774 |       670 |   +15%  |  +16%  |  4% /  5%
+  Services                             |     1,414 |     1,349 |    +5%  |   +5%  |  7% /  9%
+  Total revenues                       |    19,345 |    14,926 |   +30%  |  +30%  | 100% / 100%
+OPERATING EXPENSES
+  Cloud and software                   |     6,400 |     3,607 |   +77%  |  +78%  | 33% / 24%
+  Hardware                             |       281 |       178 |   +58%  |  +57%  |  2% /  1%
+  Services                             |     1,052 |     1,099 |    -4%  |   -4%  |  5% /  7%
+  Sales and marketing                  |     1,811 |     2,063 |   -12%  |  -12%  |  9% / 14%
+  Research and development             |     2,401 |     2,491 |    -4%  |   -3%  | 12% / 17%
+  General and administrative           |       376 |       376 |     0%  |    0%  |  2% /  2%
+  Amortization of intangible assets    |       202 |       420 |   -52%  |  -52%  |  1% /  3%
+  Restructuring and other              |        94 |       415 |   -77%  |  -77%  |  1% /  3%
+  Total operating expenses             |    12,617 |    10,649 |   +18%  |  +19%  | 65% / 71%
+OPERATING INCOME                       |     6,728 |     4,277 |   +57%  |  +57%  | 35% / 29%
+  Interest expense                     |    (1,428)|      (923)|   +55%  |  +55%  | -8% / -6%
+  Non-operating income, net            |       307 |        73 |  +323%  | +331%  |  2% /  0%
+INCOME BEFORE INCOME TAXES             |     5,607 |     3,427 |   +64%  |  +63%  | 29% / 23%
+  Provision for income taxes           |       847 |       500 |   +69%  |  +69%  |  4% /  3%
+NET INCOME                             |     4,760 |     2,927 |   +63%  |  +62%  | 25% / 20%
+  Preferred stock dividends            |        81 |        — |    n/m  |   n/m  |
+NET INCOME AVAILABLE TO COMMON         |     4,679 |     2,927 |   +60%  |  +59%  |
+  Basic EPS                            |     $1.58 |     $1.04 | +51.9%  |        |
+  Diluted EPS                          |     $1.56 |     $1.01 | +54.5%  |  +54%  |
+  Basic weighted-avg shares            |     2,966 |     2,826 |  +5.0%  |        |
+  Diluted weighted-avg shares          |     3,000 |     2,909 |  +3.1%  |        |
+Note (2) per 8-K: Q1 FY2026 tax provision includes the U.S. One, Big, Beautiful Bill Act (OBBBA)
+impact — a net tax EXPENSE of $958M (10-Q Note/Appendix A). This depresses the prior-year base.
+
+== Non-Operating Income, net — breakdown ==  [确认, 10-Q Note 1]
+Component                                      | Q1 FY2027 | Q1 FY2026
+Interest income                                |       306 |       103
+Foreign currency losses, net                   |       (16)|       (31)
+Noncontrolling interests in income             |       (53)|       (47)
+Gains (losses) from marketable & non-marketable investments, net |  53 |   (52)
+Other income, net                              |        17 |       100
+Total non-operating income, net                |       307 |        73
+
+================================================================================
+== Derived Margins (GAAP) ==  [推算: 由上表计算]
+================================================================================
+Metric                    | Q1 FY2027 | Q1 FY2026 | Change   | Q4 FY2026 | QoQ
+"Gross margin" (1)        |   60.0%   |   67.3%   | -730bp   |   65.2%   | -520bp
+Operating margin (OPM)    |   34.8%   |   28.7%   | +612bp*  |   32.0%   | +280bp
+Pre-tax margin            |   29.0%   |   23.0%   | +600bp   |   28.0%   | +100bp
+Net margin                |   24.6%   |   19.6%   | +500bp   |   22.4%   | +220bp
+Effective tax rate (ETR)  |   15.1%   |   14.6%   |  +50bp   |   19.9%   | -480bp
+(1) Oracle 的利润表不列 COGS / Gross Profit 行。本底稿「Gross margin」= 1 −
+    (Cloud and software + Hardware + Services 三项直接成本) / Total revenues，
+    与 FMP 口径一致（FMP COGS $7,733M、GP $11,612M、GPM 60.0% — 完全吻合）。
+*8-K 官方给出 GAAP OPM 变动 612bp、Non-GAAP OPM 变动 35bp（USD 口径）。
+
+== "Gross margin" 五季趋势 ==  [推算]
+Quarter | Direct costs | Revenue | Gross margin | YoY 同期
+Q1 FY26 |        4,884 |  14,926 |    67.3%     | —
+Q2 FY26 |        5,374 |  16,058 |    66.5%     | 70.9%
+Q3 FY26 |        6,092 |  17,190 |    64.6%     | 70.3%
+Q4 FY26 |        6,672 |  19,184 |    65.2%     | 70.2%
+Q1 FY27 |        7,733 |  19,345 |    60.0%     | 67.3%
+→ 连续 5 季下行，本季单季跌幅最大（-520bp QoQ / -730bp YoY）。管理层称"as expected"。
+
+================================================================================
+== Non-GAAP Reconciliation — Three Months ==  [确认]
+================================================================================
+Metric                              | Q1FY27 GAAP | Adj.    | Q1FY27 N-GAAP | Q1FY26 GAAP | Adj.    | Q1FY26 N-GAAP
+Total revenues                      |      19,345 |    —    |        19,345 |      14,926 |    —    |        14,926
+Total operating expenses            |      12,617 | (1,423) |        11,194 |      10,649 | (1,959) |         8,690
+  Stock-based compensation          |       1,127 | (1,127) |            — |       1,124 | (1,124) |            —
+  Amortization of intangible assets |         202 |   (202) |            — |         420 |   (420) |            —
+  Restructuring and other           |          94 |    (94) |            — |         415 |   (415) |            —
+Operating income                    |       6,728 |  1,423  |         8,151 |       4,277 |  1,959  |         6,236
+Operating margin %                  |        35%  |         |           42% |        29%  |         |           42%
+Income tax effects                  |         847 |    344  |         1,191 |         500 |    603  |         1,103
+Net income                          |       4,760 |  1,079  |         5,839 |       2,927 |  1,356  |         4,283
+Net income available to common      |       4,679 |  1,079  |         5,758 |       2,927 |  1,356  |         4,283
+Diluted EPS attributable to common  |       $1.56 |         |         $1.92 |       $1.01 |         |         $1.47
+Diluted weighted-avg shares         |       3,000 |    —    |         3,000 |       2,909 |    —    |         2,909
+Tax rates: GAAP ETR 15.1% (FY27Q1) / 14.6% (FY26Q1); Non-GAAP ETR 16.9% / 20.5%
+Non-GAAP OPM: 42.1% vs 41.8% → +35bp (USD) / +27bp (CC)
+Non-GAAP net margin: 30.2% vs 28.7% → +150bp
+Math check: 6,728+1,127+202+94 = 8,151 ✅ | 4,760+1,079 = 5,839 ✅ | 5,839−81 = 5,758 ✅ | 5,758/3,000 = $1.919 ✅
+
+== Stock-Based Compensation by expense line ==  [确认]
+Line item                    | Q1 FY2027 | Q1 FY2026
+Cloud and software           |       134 |       156
+Hardware                     |         6 |         7
+Services                     |        51 |        49
+Sales and marketing          |       171 |       177
+Research and development     |       667 |       647
+General and administrative   |        98 |        88
+Total SBC                    |     1,127 |     1,124   (+0.3% YoY)
+
+== Restructuring detail ==  [确认, 10-Q Note 4]
+                             | Q1 FY2027 | Q1 FY2026
+Restructuring                |       165 |       402
+Other, net                   |       (71)|        13
+Total restructuring & other  |        94 |       415
+2026 Restructuring Plan: total estimated costs UP TO $2.1B as of Aug 31 2026.
+⚠️ SUBSEQUENT EVENT: 管理层在 2026-08-31 之后将该计划再追加约 $700M（10-Q Note 4）。
+   计划内容包含"adoption and integration of artificial intelligence technologies across
+   certain functions" — 即 AI 替代人力的内部重组。
+
+== Intangible amortization schedule (as of Aug 31 2026) ==  [确认]
+Remainder of fiscal 2027: $529 | FY2028: $694 | FY2029: $620 | FY2030: $582
+FY2031: $377 | FY2032: $182 | Thereafter: $43 | Total intangibles, net: $3,027
+
+================================================================================
+== Balance Sheet ==  [确认]
+================================================================================
+Metric                                       | Aug 31 2026 | May 31 2026 | Change
+ASSETS
+Cash and cash equivalents                    |      36,369 |      31,289 |  +5,080
+Marketable securities                        |         708 |         605 |    +103
+Trade receivables, net                       |      11,394 |      10,385 |  +1,009
+Prepaid expenses and other current assets    |       7,159 |       4,288 |  +2,871
+  Total Current Assets                       |      55,630 |      46,567 |  +9,063
+Property, plant and equipment, net           |     127,845 |      99,957 | +27,888
+Operating lease right-of-use assets          |      33,967 |      29,690 |  +4,277
+Goodwill                                     |      62,267 |      62,261 |      +6
+Deferred tax assets                          |      11,625 |      11,541 |     +84
+Other non-current assets                     |      11,925 |      11,743 |    +182
+  Total Non-Current Assets                   |     247,629 |     215,192 | +32,437
+TOTAL ASSETS                                 |     303,259 |     261,759 | +41,500
+LIABILITIES
+Notes payable and other borrowings, current  |       7,625 |       7,199 |    +426
+Accounts payable                             |      11,063 |      10,977 |     +86
+Accrued compensation and related benefits    |       1,760 |       2,225 |    -465
+Deferred revenues (current)                  |      14,686 |       9,916 |  +4,770
+Other current liabilities                    |      12,380 |      11,447 |    +933
+  Total Current Liabilities                  |      47,514 |      41,764 |  +5,750
+Notes payable and other borrowings, non-curr.|     117,712 |     122,342 |  -4,630
+Income taxes payable                         |      12,060 |      11,771 |    +289
+Operating lease liabilities (non-current)    |      30,594 |      26,648 |  +3,946
+Other non-current liabilities                |      28,183 |      16,178 | +12,005
+  Total Non-Current Liabilities              |     188,549 |     176,939 | +11,610
+EQUITY
+Preferred stock + APIC (6.50% Series D MCPS) |       4,954 |       4,954 |      0
+Common stock + APIC                          |      64,319 |      43,243 | +21,076
+Accumulated deficit                          |      (1,114)|      (4,309)|  +3,195
+Accumulated other comprehensive loss         |      (1,387)|      (1,380)|      -7
+  Total Oracle stockholders' equity          |      66,772 |      42,508 | +24,264
+Noncontrolling interests                     |         424 |         548 |    -124
+TOTAL STOCKHOLDERS' EQUITY                   |      67,196 |      43,056 | +24,140
+TOTAL LIABILITIES AND EQUITY                 |     303,259 |     261,759 | +41,500
+Shares outstanding: 3,024M (Aug 31 2026) vs 2,880M (May 31 2026) → +144M, +5.0% QoQ
+Preferred outstanding: 0.05M shares (50,000) of 6.50% Series D Mandatory Convertible Preferred
+
+== Balance Sheet Derived ==  [推算]
+Metric                                       | Aug 31 2026 | May 31 2026 | Aug 31 2025
+Notes payable and other borrowings (total)   |     125,337 |     129,541 |  n/a (FMP 105,409 incl. leases)
+Operating lease liabilities (curr + non-cur) |      34,621 |      30,190 |  n/a
+Finance lease liabilities (curr + non-cur)   |       9,185 |       7,701 |  n/a   [存疑: 可能部分已含于 notes payable]
+Cash + marketable securities                 |      37,077 |      31,894 |      11,005
+NET DEBT (notes payable − cash&sec)          |     (88,260)|     (97,647)|  n/a
+Net debt incl. operating leases              |    (122,881)|    (127,837)|  n/a
+Goodwill + intangibles (net)                 |      65,294 |      65,490 |  n/a
+Goodwill+Intangibles / Total equity          |       97.2% |      152.1% |  规则13 阈值 50% → 🔴 触发
+Working capital                              |       8,116 |       4,803 |  +69%
+Restricted cash (in prepaid & other current) |       2,600 |   immaterial |  新增，[确认] 10-Q Note 1
+Construction in progress (gross PP&E)        |      48,546 |      39,973 |  占毛 PP&E 31.6%
+⚠️ Oracle 无 Treasury Stock（注销法）；累计赤字 -$1,114M 系长期回购超额分配所致，本季因 NI 转正收窄。
+
+== Property, Plant & Equipment detail ==  [确认, 10-Q Note 3]
+Category                          | Useful life | Aug 31 2026 | May 31 2026
+Computer, network, machinery, equip| 1-6 years(1)|      77,755 |      59,634
+Buildings and improvements         | 1-40 years  |      25,539 |      21,263
+Furniture, fixtures and other      | 5-15 years  |         427 |         452
+Land                               |      —      |       1,329 |       1,329
+Construction in progress (2)       |      —      |      48,546 |      39,973
+Total PP&E (gross)                 | 1-40 years  |     153,596 |     122,651
+Accumulated depreciation           |             |     (25,751)|     (22,694)
+Total PP&E, net                    |             |     127,845 |      99,957
+(1) "Comprised primarily of servers and networking equipment with estimated useful life of SIX years."
+(2) "Comprised primarily of servers, networking equipment and leasehold improvements to be
+    deployed at our data centers."
+Depreciation expense: $3.2B (Q1 FY27) vs $1.4B (Q1 FY26)
+Finance-lease ROU assets included in PP&E, net: $8.9B (Aug 31) vs $7.5B (May 31)
+
+== 折旧政策激进度检测（规则 12 强制项）==  [确认 + 推算]
+① Useful life 变更历史 [确认, 来自 ORCL 10-Q FY2025 Q2/Q3 原文]:
+   "During the first quarter of fiscal 2025, we completed an assessment of the useful lives of
+    our servers and INCREASED the estimated useful lives FROM FIVE YEARS TO SIX YEARS,
+    effective at the beginning of fiscal 2025."
+   → Oracle 在 FY2025（2024年6月起）把服务器折旧年限由 5 年延长至 6 年。
+   Q1 FY2027 10-Q 仍确认服务器 useful life = 6 年，本季无新变更。
+   ⚠️ 公司在 FY2025 相关披露中未量化该变更对当期折旧费用的减少金额（[存疑]：未找到 "$X decrease
+      in depreciation expense" 式披露）。
+② CapEx / D&A 比率 [推算]:
+   Q1 FY2027: 28,499 / 3,358 = 8.49x   ← 规则 12 阈值 3x 的 2.8 倍
+   Q1 FY2026: 8,502 / 1,771 = 4.80x
+   TTM:       75,660 / 10,880 = 6.95x
+③ 同业对比 useful life（服务器/网络设备）:
+   Oracle 6 年 | Microsoft 6 年 | Alphabet 6 年 | Meta 5.5 年 | Amazon 5 年(2025年由6年下调回5年) | 行业中位 ≈ 5 年
+   → Oracle 与 MSFT/GOOGL 并列最激进档；较行业中位（5年）长 1 年。
+④ 敏感度测算 [推算]:
+   若服务器改按 5 年折旧（其余不变），服务器类资产（Computer/network/machinery/equip 毛值 $77,755M）
+   年折旧增加约 77,755 × (1/5 − 1/6) = $2,592M/年 ≈ $648M/季。
+   对 Q1 FY2027 的影响：OI 6,728 → 6,080，GAAP OPM 34.8% → 31.4%（约 -335bp）。
+⑤ 判定：CapEx/D&A 8.49x > 3x ✅ 且 近两年内曾延长 useful life ✅ → 规则 12 双条件同时成立，
+   必须在第一章风险论点标注「折旧政策激进性风险 —— 短期利润率可能被高估」。
+⑥ 加重因素：在建工程 $48,546M 占毛 PP&E 31.6%，尚未开始计提折旧。即便不考虑年限问题，
+   当前 D&A 也系统性滞后于真实资产消耗节奏。
+
+================================================================================
+== Cash Flow Statement — Three Months Ended Aug 31 ==  [确认]
+================================================================================
+Metric                                                          | Q1 FY2027 | Q1 FY2026
+Net income                                                      |     4,760 |     2,927
+  Depreciation                                                  |     3,156 |     1,351
+  Amortization of intangible assets                             |       202 |       420
+  Deferred income taxes                                         |       (73)|       515
+  Stock-based compensation                                      |     1,127 |     1,124
+  Other, net                                                    |        (4)|       164
+  Increase in trade receivables, net                            |    (1,009)|      (245)
+  Decrease in prepaid expenses and other assets                 |       114 |        59
+  Decrease in accounts payable and other liabilities            |    (1,076)|      (334)
+  Increase (decrease) in income taxes payable                   |       546 |      (391)
+  ★ Increase in deferred revenues from CUSTOMER PREPAYMENTS
+    WITH SIGNIFICANT FINANCING COMPONENT                        |    11,363 |        — 
+  Increase in other deferred revenues                           |     3,997 |     2,550
+Net cash provided by operating activities (OCF/CFO)             |    23,103 |     8,140
+INVESTING
+  Purchases of marketable securities and other investments      |      (306)|      (471)
+  Proceeds from sales/maturities of marketable securities       |       225 |       255
+  Capital expenditures                                          |   (28,499)|    (8,502)
+Net cash used for investing activities                          |   (28,580)|    (8,718)
+FINANCING
+  ★ Proceeds from issuances of common stock via ATM, net        |    19,909 |        — 
+  Net proceeds from employee stock programs                     |        41 |     1,153
+  Payments of dividends to stockholders                         |    (1,565)|    (1,413)
+  Repayments of commercial paper, net                           |        — |      (238)
+  (Repayments of)/proceeds from ST financing rel. to CapEx, net |      (830)|     1,958
+  Repayments of senior notes, term loans and other borrowings   |    (4,202)|    (1,052)
+  Other financing activities, net                               |      (242)|      (198)
+Net cash provided by financing activities                       |    13,111 |       210
+Effect of exchange rate changes on cash                         |        11 |        27
+Net increase (decrease) in cash, cash equiv. and restricted cash|     7,645 |      (341)
+Cash, cash equiv. and restricted cash — beginning               |    31,289 |    10,786
+Cash, cash equiv. and restricted cash — end                     |    38,934 |    10,445
+FREE CASH FLOW = OCF − CapEx                                    |    (5,396)|      (362)
+SBC-adjusted FCF = FCF − SBC                                    |    (6,523)|    (1,486)
+⚠️ OCF 质量核心提示：$23,103M 的 OCF 中，$11,363M 来自"含重大融资成分的客户预付款"
+   (customer prepayments with a significant financing component)。Oracle 自己在
+   "Net Cash Outlay for Capital Expenditures" 表中把这一项作为资本开支的抵减项处理，
+   经济实质接近"客户提供的无息/低息融资"，不是经营性现金创造。
+   剔除后的"底层 OCF" = 23,103 − 11,363 = $11,740M，YoY vs $8,140M = +44.2%（而非 +184%）。
+   10-Q Note 1 原文："During the first quarter of fiscal 2027, we received $11.4 billion of
+   prepayments from customers that included a significant financing component. No prepayments
+   from customers that included a significant financing component were received during the
+   first quarter of fiscal 2026. We recognize interest expense related to significant financing
+   components separately from revenue."
+
+================================================================================
+== Free Cash Flow — Quarterly Table (8-K 原表) ==  [确认]
+================================================================================
+                       | FY26 Q1 | FY26 Q2 | FY26 Q3 | FY26 Q4 | FY26 TOTAL | FY27 Q1
+GAAP Operating Cash Flow|   8,140 |   2,066 |   7,151 |  14,620 |     31,977 |  23,103
+Capital Expenditures    |  (8,502)| (12,033)| (18,635)| (16,493)|   (55,663) | (28,499)
+FREE CASH FLOW          |    (362)|  (9,967)| (11,484)|  (1,873)|   (23,686) |  (5,396)
+OCF % growth YoY        |     10% |     58% |     21% |    137% |        54% |    184%
+GAAP Net Income         |   2,927 |   6,135 |   3,721 |   4,304 |     17,087 |   4,760
+OCF as % of Net Income  |    278% |     34% |    192% |    340% |       187% |    485%
+
+== Net Cash Outlay for Capital Expenditures (8-K 原表，非 GAAP) ==  [确认]
+                                               | FY26 Q1 | FY26 Q2 | FY26 Q3 | FY26 Q4 | FY26 TOTAL | FY27 Q1
+Capital Expenditures                            |   8,502 |  12,033 |  18,635 |  16,493 |     55,663 |  28,499
+Less: Other ST financing CF related to CapEx    |  (1,958)|     760 |  (1,469)|    (678)|    (3,345) |     830
+Less: Customer prepayments w/ significant
+      financing component for CapEx             |      — |      — |      — |  (4,592)|    (4,592) | (11,363)
+NET CASH OUTLAY FOR CAPITAL EXPENDITURES        |   6,544 |  12,793 |  17,166 |  11,223 |     47,726 |  17,966
+→ 管理层口径：Q1 FY27 "net cash CapEx" = $18B（CFO Hilary Maxson 电话会原话）
+→ 底层 OCF $11,740M − 净现金 CapEx $17,966M = −$6,226M，即使按最宽松口径仍为负。
+
+================================================================================
+== Supplemental Revenue Analysis (8-K 原表) ==  [确认]
+================================================================================
+REVENUES BY OFFERING     | FY26Q1 | FY26Q2 | FY26Q3 | FY26Q4 | FY26 TOTAL | FY27Q1
+Cloud                    |  7,186 |  7,977 |  8,914 |  9,913 |     33,989 | 11,607
+Software license         |    766 |    939 |  1,150 |  1,881 |      4,737 |    655
+Software support         |  4,955 |  4,938 |  4,969 |  4,943 |     19,804 |  4,895
+  Software (subtotal)    |  5,721 |  5,877 |  6,119 |  6,824 |     24,541 |  5,550
+Hardware                 |    670 |    776 |    714 |    924 |      3,084 |    774
+Services                 |  1,349 |  1,428 |  1,443 |  1,523 |      5,743 |  1,414
+TOTAL REVENUES           | 14,926 | 16,058 | 17,190 | 19,184 |     67,357 | 19,345
+
+AS REPORTED (USD) GROWTH | FY26Q1 | FY26Q2 | FY26Q3 | FY26Q4 | FY26 | FY27Q1
+Cloud                    |   +28% |   +34% |   +44% |   +47% | +39% |  +62%
+Software license         |   -12% |   -21% |    +2% |    -6% |  -9% |  -15%
+Software support         |    +1% |    +1% |    +4% |     0% |  +1% |   -1%
+Software                 |    -1% |    -3% |    +3% |    -2% |  -1% |   -3%
+Hardware                 |    +2% |    +7% |    +2% |    +9% |  +5% |  +15%
+Services                 |    +7% |    +7% |   +12% |   +13% | +10% |   +5%
+TOTAL                    |   +12% |   +14% |   +22% |   +21% | +17% |  +30%
+
+CONSTANT CURRENCY GROWTH | FY26Q1 | FY26Q2 | FY26Q3 | FY26Q4 | FY26 | FY27Q1
+Cloud                    |   +27% |   +33% |   +41% |   +46% | +37% |  +61%
+Software license         |   -13% |   -23% |    -2% |    -6% | -10% |  -14%
+Software support         |    -1% |     0% |     0% |    -1% |  -1% |   -1%
+Software                 |    -2% |    -5% |    -1% |    -3% |  -3% |   -3%
+Hardware                 |    +1% |    +5% |    -2% |    +7% |  +3% |  +16%
+Services                 |    +5% |    +6% |    +8% |   +12% |  +8% |   +5%
+TOTAL                    |   +11% |   +13% |   +18% |   +20% | +16% |  +30%
+★ 本季 USD 与 CC 口径完全一致（均 +30%），是本财年首次汇率影响归零。
+
+CLOUD REVENUES BY OFFERING | FY26Q1 | FY26Q2 | FY26Q3 | FY26Q4 | FY26 TOTAL | FY27Q1
+Cloud applications (SaaS)  |  3,839 |  3,898 |  4,026 |  4,126 |     15,888 |  4,219
+Cloud infrastructure (IaaS)|  3,347 |  4,079 |  4,888 |  5,787 |     18,101 |  7,388
+Total cloud revenues       |  7,186 |  7,977 |  8,914 |  9,913 |     33,989 | 11,607
+SaaS YoY (USD / CC)        | 11/10% | 11/11% | 13/11% | 10/ 9% | 11/10%     | 10/10%
+IaaS YoY (USD / CC)        | 55/54% | 68/66% | 84/81% | 93/92% | 77/75%     |121/120%
+IaaS QoQ                   |    —   | +21.9% | +19.8% | +18.4% |    —       | +27.7%
+IaaS 占总营收               |  22.4% |  25.4% |  28.4% |  30.2% |   26.9%    |  38.2%
+
+GEOGRAPHIC REVENUES        | FY26Q1 | FY26Q2 | FY26Q3 | FY26Q4 | FY26 TOTAL | FY27Q1 | YoY
+Americas                   |  9,662 | 10,467 | 11,361 | 12,988 |     44,478 | 13,711 | +41.9%
+Europe/Middle East/Africa  |  3,481 |  3,760 |  3,964 |  4,093 |     15,297 |  3,726 |  +7.0%
+Asia Pacific               |  1,783 |  1,831 |  1,865 |  2,103 |      7,582 |  1,908 |  +7.0%
+TOTAL                      | 14,926 | 16,058 | 17,190 | 19,184 |     67,357 | 19,345 | +29.6%
+→ Americas 占比由 64.7% 升至 70.9%；本季营收增量 $4,419M 中 Americas 贡献 $4,049M（91.6%）。
+  AI 数据中心需求高度集中于美国，地域集中度风险上升。
+
+================================================================================
+== 分部信息 (Segment) ==  [确认, 10-Q Note 9]
+================================================================================
+Segment                  | Q1 FY2027 Rev | 直接费用 | S&M   | Margin | Margin% | Q1 FY2026 Margin%
+Cloud and software       |        17,157 |    6,235 | 1,564 |  9,358 |  54.5%  |  59.6%  (7,691)
+Hardware                 |           774 |      272 |    50 |    452 |  58.4%  |  66.7%  (447)
+Services                 |         1,414 |      969 |    — |    445 |  31.5%  |  24.6%  (332)
+TOTAL                    |        19,345 |    9,090 |       | 10,255 |  53.0%  |  56.7%  (8,470)
+注：分部 margin 不含 R&D、G&A、SBC、无形摊销、重组、利息与非经营损益（公司口径）。
+Reconciliation to pre-tax income:
+  Total segment margin 10,255 − R&D 2,401 − G&A 376 − 无形摊销 202 − 重组 94
+  − 分部 SBC 362 − 费用分摊及其他 92 − 利息费用 1,428 + 非经营收入 307 = 5,607 ✅
+
+================================================================================
+== RPO 专项分析（规则 12 强制项）==  [确认 + 推算]
+================================================================================
+【绝对值与趋势】[确认]
+时点                         | RPO      | QoQ 增量 | QoQ %  | YoY %    | 数据来源
+Q4 FY2025 (2025-05-31)       |  ~$138B  |    —    |   —   |    —    | 由 Q4FY26 8-K "+363% YoY" 反推 [推算]
+Q1 FY2026 (2025-08-31)       |   $455B  |  +$317B | +230%  |    —    | 10-Q FY27Q1 [确认]
+Q2 FY2026 (2025-11-30)       |   $523B  |   +$68B |  +15%  |  +438%  | Q2FY26 8-K [确认]
+Q3 FY2026 (2026-02-28)       |   $553B  |   +$29B |  +5.5% |  +325%  | Q3FY26 8-K [确认]
+Q4 FY2026 (2026-05-31)       |   $638B  |   +$85B | +15.4% |  +363%  | Q4FY26 8-K [确认]
+Q1 FY2027 (2026-08-31)       |   $664B  |   +$26B |  +4.1% |  +45.9% | Q1FY27 8-K + 10-Q [确认]
+
+【核心比率】[推算]
+RPO YoY (USD)                    : +45.9% ($664B vs $455B，+$209B)
+LTM 营收 (TTM to Q1FY27)         : $71,777M
+RPO / LTM 营收 覆盖率            : 9.25x   ← 规则 12 的 ">2.0x 极强可见性" 阈值的 4.6 倍
+  (去年同期 $455B / $59,018M    = 7.71x)
+RPO YoY (+45.9%) vs 营收 YoY (+29.6%) : RPO 领先 16.3pp → 规则 12 判定为「需求加速，牛市论点」
+RPO / FY2027 营收指引 ($90B)     : 7.38x
+EV / RPO                         : 0.82x
+
+【RPO 期限结构 — 10-Q Note 1 官方披露】[确认]
+确认窗口                    | 占比  | 金额（推算）
+未来 12 个月                |  13%  |  ~$86.3B   ← 等同 "current RPO / cRPO"
+第 13–36 个月               |  37%  | ~$245.7B
+第 37–60 个月               |  34%  | ~$225.8B
+60 个月之后                 |  16%  | ~$106.2B
+→ 36 个月内累计确认 50%（管理层电话会原话："We now expect around half of our RPO to
+  convert into sales over the next 36 months"，与 10-Q 13%+37%=50% 完全一致 ✅）
+→ cRPO $86.3B 与 FY2027 营收指引 $90B 高度吻合，指引的"可见性"基本被合同锁定。
+→ Non-current RPO（12 个月以外）= 87% = ~$577.7B，是 RPO 的绝对主体。
+
+【RPO 与 CapEx 的关系】[推算 + 确认]
+FY2027 CapEx 指引            : $90–95B（电话会 CFO Maxson）
+FY2027 净现金 CapEx 指引     : 不超过 $70B
+RPO / FY27 CapEx 指引中值    : $664B / $92.5B = 7.18x
+TTM CapEx                    : $75,660M ；RPO / TTM CapEx = 8.78x
+→ 逻辑判断：$664B 合同义务对 $92.5B 年度 CapEx 形成 7.2 倍覆盖。若假设 AI 基础设施合同
+  的现金毛利率为管理层口径的 30–40%（本次未复述具体数字，见"局限性"），$664B RPO
+  对应的合同期毛现金流约 $200–266B，理论上可覆盖 FY27–FY28 两年共约 $180B 的 CapEx。
+  这是当前 CapEx 强度"合理性"的唯一量化支撑。
+→ 管理层明确表述（8-K 原文）："Based on the structuring of those new contracts, the Company
+  confirms there is no incremental impact on its plans to raise capital."
+→ Q4 FY2026 8-K 披露：大型 AI 合同中"预付 + 客户自供硬件"部分累计已达 $75B。
+
+【RPO 的局限性 — 必须同时呈现】
+1. RPO 是合同义务，不等于一定确认为收入：客户可能违约、缩减用量、或因自身融资失败而取消。
+2. 客户集中度：Oracle 未披露单一客户占 RPO 比例。$455B → $664B 的跃升主要来自"certain
+   significant cloud contracts"（10-Q 原文），公开信息指向少数超大型 AI 实验室客户。
+   Q1 新增 >$30B AI 合同也未披露客户名。单一客户信用事件可击穿大比例 RPO。
+   ⚠️ 10-Q 中未见"no single customer accounted for >10%"式的正面披露。
+3. 87% 的 RPO 在 12 个月之外，其中 50% 在 36 个月之后 —— 期限越长，取消/重议风险越高。
+4. 环比动能明显放缓：Q1 FY27 仅 +$26B，是 AI 周期启动以来最小季度增量
+   （+317 → +68 → +29 → +85 → +26）。虽 YoY 仍 +45.9%，但边际签约速度在下降。
+5. 对按用量计费（consumption-based）合同，RPO 可能低估实际未来收入（反向偏差）。
+6. RPO 不反映交付成本。Oracle 需先投入 $90–95B CapEx 才能兑现这些收入。
+
+================================================================================
+== CapEx、融资结构与资本来源专项 ==  [确认 + 推算]
+================================================================================
+【CapEx 规模与强度】
+指标                      | Q1FY26 | Q2FY26 | Q3FY26 | Q4FY26 | FY2026 | Q1FY27 | FY2027E
+CapEx ($M)                |  8,502 | 12,033 | 18,635 | 16,493 | 55,663 | 28,499 | 90,000–95,000
+CapEx YoY                 | +269%  | +203%  | +218%  |  +82%  | +162%  | +235%  | +62%~+71%
+CapEx / 营收              |  57.0% |  74.9% | 108.4% |  86.0% |  82.6% | 147.3% | ~100%~106%
+CapEx / D&A               |  4.80x |  5.70x |  7.27x |  5.79x |  5.99x |  8.49x | —
+TTM CapEx                 | 27,414 | 35,477 | 48,250 | 55,663 |   —   | 75,660 | —
+TTM CapEx YoY             | +125%  | +155%  | +176%  | +162%  |   —   | +176%  | —
+净现金 CapEx（公司口径）   |  6,544 | 12,793 | 17,166 | 11,223 | 47,726 | 17,966 | ≤70,000
+
+【FY2026 已完成融资】[确认, Q4 FY2026 8-K]
+- 债务融资 $43B（senior notes）
+- 股权融资 $5B → 即 6.50% Series D Mandatory Convertible Preferred（BS 账面 $4,954M）
+- 大型 AI 合同中"客户预付 + 客户自供硬件"部分累计 $75B（替代自有资本）
+
+【FY2027 融资计划与 Q1 执行】[确认]
+- 原计划（Q4FY26 8-K）：FY2027 拟通过债务+股权融资约 $40B，其中含已宣布的 $20B ATM 股权发行
+- 原计划明确表述："Oracle does not expect to issue additional debt in calendar year 2026."
+- Q1 FY2027 实际执行：
+  * ATM 股权计划（2026-02-02 签署，2026-06-23 修订，上限 $20B）于本季 **全额用尽**
+    发行 141,000,000 股普通股，净募资 $19,909M（10-Q Note 7 [确认]）
+  * 偿还 senior notes / term loan / 其他借款 $4,202M
+  * 短期 CapEx 相关融资净偿还 $830M
+  * 商业票据净偿还 $1.1B（MD&A 口径）
+  * 本季 **未发行任何新债**，notes payable 总额由 $129,541M 降至 $125,337M（-$4,204M）
+  * 本季 **零股票回购**（Q1 FY2026 为 $93M）；回购授权余额 $6.3B
+- Q1 FY2027 新增 >$30B AI 合同："no incremental impact on its plans to raise capital"
+
+【股东回报率（规则 14）】[推算]
+项目                              | Q1 FY2027 | TTM
+股票回购                          |      $0M  |    ~$2M
+普通股股息                        |  ~$1,484M | ~$5,836M
+优先股股息                        |     $81M  |   $265M
+新增股权融资（ATM + 员工计划）     | -$19,950M | -$20,188M
+股东回报净额                      | -$18,466M | -$14,350M
+市值（$149.12 × 3,023.736M 股）   |          $450,899M
+**股东回报率（TTM）**             |          **-3.18%**  ← 负值 = 公司在向股东"收钱"
+**股东回报率（Q1 年化）**         |          **-16.4%**
+股息率                            |  $2.00/年 / $149.12 = 1.34%
+
+【稀释】[推算]
+- 流通股：2,880M (2026-05-31) → 3,024M (2026-08-31)，单季 **+5.0%**（年化 +21.6%）
+- 摊薄加权股数：2,909M → 3,000M，YoY **+3.1%**
+- 6.50% Series D 强制可转换优先股（$5B）未来必然转股，构成额外稀释池
+  （10-Q EPS 注：本季按 if-converted 法计算为反稀释，故未计入；"could be dilutive in the future"）
+- 被排除的反稀释股票与股份合计 64M 股（去年同期仅 2M 股）
+- SBC $1,127M，本季授予 200万 RSU + 40万 SO，被 400万股 forfeiture/cancellation 抵消
+
+================================================================================
+== 债务、到期与采购/租赁承诺（规则 13 强制项）==  [确认]
+================================================================================
+【计息债务】
+项目                                      | Aug 31 2026 | May 31 2026
+Notes payable and other borrowings, current|       7,625 |       7,199
+Notes payable and other borrowings, non-cur|     117,712 |     122,342
+合计                                       |     125,337 |     129,541
+→ 12 个月内到期占比 6.1%，**未构成再融资集中压力**（规则 13 阈值 30%）。
+→ 本季有 $4,600M 长期借款重分类至流动负债（MD&A [确认]）。
+→ 10-Q 无分年到期表（Oracle 在 10-K 披露）；[待补充]：FY2026 10-K（2026-06-22 申报）分年到期表。
+
+【★ 债券市场定价信号 — 10-Q Note 2 Fair Value】[确认]
+时点         | 面值（senior notes 及其他长期借款）| Level 2 公允价值 | 折价     | 折价率
+Aug 31 2026  | $125.0B                            | $105.7B          | -$19.3B  | -15.4%
+May 31 2026  | $128.1B                            | $114.4B          | -$13.7B  | -10.7%
+→ 一个季度内折价率扩大 **470bp**。即便剔除利率因素，这一幅度指向市场对 ORCL 信用
+  溢价要求的显著上升。这是财报正文之外最重要的一个隐性风险信号。
+
+【租赁】[确认, 10-Q Note 6]
+项目                              | Aug 31 2026 | May 31 2026
+经营租赁 ROU 资产                 |      33,967 |      29,690
+经营租赁负债（流动）              |       4,027 |       3,542
+经营租赁负债（非流动）            |      30,594 |      26,648
+经营租赁负债合计                  |      34,621 |      30,190
+融资租赁 ROU 资产                 |       8,856 |       7,464
+融资租赁负债（流动）              |         749 |         620
+融资租赁负债（非流动）            |       8,436 |       7,081
+融资租赁负债合计                  |       9,185 |       7,701
+本季新增 ROU（经营租赁）          |       4,903 | （去年同期 3,181）
+本季新增 ROU（融资租赁）          |       1,539 | （去年同期 1,122）
+
+租赁负债到期表（as of Aug 31 2026）| 经营租赁 | 融资租赁
+Remainder of FY2027               |    3,219 |      620
+FY2028                            |    4,135 |      852
+FY2029                            |    4,097 |      923
+FY2030                            |    4,109 |      947
+FY2031                            |    4,089 |      971
+FY2032                            |    4,030 |      996
+Thereafter                        |   24,371 |    9,886
+Total lease payments              |   48,050 |   15,195
+Less: imputed interest            |  (13,429)|   (6,010)
+Total lease liability             |   34,621 |    9,185
+
+【★★★ 表外租赁承诺 — 本次分析最重大的单项发现】[确认, 10-Q Note 6 原文]
+"As of August 31, 2026, we had **$288 billion of additional lease commitments**, substantially
+ all related to **data center arrangements**, that are generally expected to commence between
+ the second quarter of fiscal 2027 and fiscal 2029 and for terms of **fifteen to nineteen years**
+ that were NOT reflected on our condensed consolidated balance sheets as of August 31, 2026
+ or in the maturities table above."
+→ $288B 数据中心租赁承诺，15–19 年期，FY27Q2 ~ FY2029 陆续起租，**完全不在资产负债表上**。
+→ 这些合同一旦起租，将同时在 BS 上确认 ROU 资产与租赁负债，并在损益表产生租金/折旧+利息。
+→ 按 17 年均摊，年化约 $16.9B 的刚性支出（不折现口径）。
+
+【不可撤销采购承诺】[确认, 10-Q Note 6]
+"primarily related to long-term supply arrangements for purchasing components for cloud
+ infrastructure assets and **power supply arrangements for data centers**"
+期间                  | 金额
+Remainder of FY2027   |  5,449
+FY2028                |  6,176
+FY2029                |  3,863
+FY2030                |  4,318
+FY2031                |  6,768
+FY2032                |    954
+Thereafter            |  6,622
+**合计**              | **34,150**
+
+【刚性支出总览 — 规则 13 阈值检验】[推算]
+类别                                      | 金额（名义，未折现）
+表外数据中心租赁承诺                       |  $288,000M
+不可撤销采购与其他承诺                     |   $34,150M
+经营租赁付款（已上表）                     |   $48,050M
+融资租赁付款（已上表）                     |   $15,195M
+**合计刚性合同支出**                       |  **$385,395M**
+FY2027 营收指引                            |   $90,000M
+**刚性支出 / 年营收**                      |  **4.28x**   ← 规则 13 阈值 1.0x 的 4.3 倍
+→ 🔴 强制标注「刚性支出远超年收入」。若叠加计息债务 $125,337M，
+  合同性现金义务总额约 $510.7B，对应 TTM EBITDA $33,936M 为 15.0 倍。
+
+【其他 BS 隐性项】
+- 商誉 $62,267M + 无形 $3,027M = $65,294M，占权益 **97.2%**（规则 13 阈值 50% → 🔴）
+  注：商誉本季几乎未变（+$6M），无新增大额收购；比率下降（上季 152.1%）纯因 ATM 增厚权益。
+- 非上市股权与债权投资 $2.4B，其中**绝大部分为 TikTok USDS Joint Venture LLC（持股 15%）**
+  —— 权益法投资，估值不透明，且具有显著政治风险敞口。[确认, 10-Q Note 1]
+- 递延所得税资产净额 $11.3B，管理层认为"more likely than not"可实现，**无 valuation allowance 增加**。
+- 出售给金融机构的融资应收款（无追索权）$652M（去年同期 $756M）—— 表外。
+- 受限现金 $2.6B（上季"immaterial"）—— 新增，10-Q 未解释用途。[存疑]
+- Level 3 公允价值资产：**无**（经常性公允价值计量全部为 Level 1/2，合计 $29,086M）。
+
+================================================================================
+== 递延收入与收入确认（规则 3 / P1 附注）==  [确认]
+================================================================================
+项目                                   | Aug 31 2026 | May 31 2026 | 变化
+递延收入（流动）                        |      14,686 |       9,916 | +4,770 (+48.1%)
+其他非流动负债（含长期递延收入）         |      28,183 |      16,178 | +12,005 (+74.2%)
+现金流量表：客户预付款（含重大融资成分）  |     +11,363 |          — |
+现金流量表：其他递延收入增加            |      +3,997 |      +2,550 |
+**本季递延收入总增加**                  |     +15,360 |      +2,550 |
+本季确认的、来自期初递延收入余额的收入   |      ~$4.0B |      ~$4.0B | 持平
+出售给金融机构的融资应收款              |        $652M|        $756M|
+
+规则 3 判定：递延收入增速（+48.1% QoQ 流动口径）远超当期营收增速（+29.6% YoY），
+方向上支持"未来收入加速"。**但必须限定口径**：其中 $11,363M 是含重大融资成分的
+客户预付款（经济实质= 客户提供的融资），而非常规的"预收订阅款"。
+剔除后的常规递延收入增加为 $3,997M，YoY vs $2,550M = **+56.7%** —— 这部分才是
+真正的需求领先指标，依然是强正面信号。
+⚠️ Oracle 对含重大融资成分的预付款，其利息费用**单独列示于利息费用而非冲减收入**
+（10-Q Note 1：本季该金额"immaterial"）。未来随预付款规模扩大，这将成为利息费用的
+新增来源，需持续监测。
+
+================================================================================
+== Quarterly Trend（8-K verified，规则 17/18 计算底稿）==  [确认 + 推算]
+================================================================================
+指标                    | Q1FY26 | Q2FY26 | Q3FY26 | Q4FY26 | Q1FY27
+Total revenue           | 14,926 | 16,058 | 17,190 | 19,184 | 19,345
+Revenue YoY (USD)       | +12.2% | +14.2% | +21.7% | +20.6% | +29.6%
+Revenue YoY (CC)        |   +11% |   +13% |   +18% |   +20% |   +30%
+TTM Revenue             | 59,018 | 61,017 | 64,077 | 67,358 | 71,777
+TTM Revenue YoY         |  +9.7% | +11.1% | +14.9% | +17.4% | +21.6%
+Operating income (GAAP) |  4,277 |  4,731 |  5,464 |  6,133 |  6,728
+OI YoY                  |  +7.2% | +12.1% | +25.4% | +20.0% | +57.3%
+Net income (GAAP)       |  2,927 |  6,135 |  3,721 |  4,304 |  4,760
+NI YoY                  |  -0.1% | +94.7% | +26.7% | +25.6% | +62.6%
+D&A (CF 表)             |  1,771 |  2,110 |  2,565 |  2,847 |  3,358
+EBITDA (OI + D&A)       |  6,048 |  6,841 |  8,029 |  8,980 | 10,086
+EBITDA YoY              | +11.6% | +19.6% | +35.9% | +32.0% | +66.8%
+Non-GAAP OPM            |  41.8% |  43.1% |  43.0% |  44.7% |  42.1%
+"Gross margin"          |  67.3% |  66.5% |  64.6% |  65.2% |  60.0%
+OCF                     |  8,140 |  2,066 |  7,151 | 14,620 | 23,103
+OCF YoY                 |  +9.6% | +58.4% | +20.5% |+137.5% |+183.8%
+CapEx                   |  8,502 | 12,033 | 18,635 | 16,493 | 28,499
+CapEx YoY               | +269%  | +203%  | +218%  |  +82%  | +235%
+FCF                     |   (362)| (9,967)|(11,484)| (1,873)| (5,396)
+FCF YoY (恶化幅度)       | -$5.5B | -$7.3B | -$11.6B| +$1.1B | -$5.0B
+**OCF / CapEx**         | **0.96x**|**0.17x**|**0.38x**|**0.89x**|**0.81x**
+CapEx / Revenue         |  57.0% |  74.9% | 108.4% |  86.0% | 147.3%
+CapEx / D&A             |  4.80x |  5.70x |  7.27x |  5.79x |  8.49x
+Interest expense        |    923 |  1,057 |  1,180 |  1,438 |  1,428
+EBITDA / Interest       |  6.55x |  6.47x |  6.80x |  6.24x |  7.06x
+Total debt (FMP 口径*)  |105,409 |124,386 |162,165 |156,189 |155,931
+TTM EBITDA              | 24,481 | 25,603 | 27,723 | 29,898 | 33,936
+**Debt / TTM EBITDA**   | 4.31x  | 4.86x  | 5.85x  | 5.22x  | **4.59x**
+AR                      |  8,843 |  9,440 | 10,719 | 10,385 | 11,394
+AR / Revenue            |  59.2% |  58.8% |  62.4% |  54.1% |  58.9%
+DSO (天)                |   53.3 |   52.9 |   56.1 |   48.7 |   53.0
+SBC                     |  1,124 |  1,156 |  2,484 |  1,203 |  1,127
+Share repurchases       |    112 |     92 |      2 |      0 |      0
+Diluted shares          |  2,909 |  2,922 |  2,912 |  2,948 |  3,000
+存货                     |   N/A  |   N/A  |   N/A  |   N/A  |   N/A  （Oracle BS 不单独列示存货）
+*FMP totalDebt = notes payable (current + non-current) + 非流动经营租赁负债。
+ 8-K 口径的纯计息债务（notes payable）Q1FY27 = $125,337M → Debt/TTM EBITDA = **3.69x**。
+ 含全部经营+融资租赁的上限口径 $169,143M → **4.98x**。
+
+== TTM Aggregates ==  [推算]
+指标                | TTM to Q1FY27 | TTM to Q1FY26 | YoY
+Revenue             |      71,777   |      59,018   | +21.6%
+Operating income    |      23,056   |      17,964   | +28.3%
+Net income          |      18,920   |      12,441   | +52.1%
+EBITDA (OI+D&A)     |      33,936   |      24,481   | +38.6%
+OCF                 |      46,940   |      21,534   | +118.0%
+CapEx               |      75,660   |      27,414   | +176.0%
+**FCF**             |   **(28,720)**|    **(5,880)**| 恶化 $22,840M
+SBC                 |       5,970   |       4,779   | +24.9%
+SBC-adjusted FCF    |     (34,690)  |     (10,659)  | 恶化 $24,031M
+D&A                 |      10,880   |       6,517   | +66.9%
+Interest expense    |       5,103   |       3,659   | +39.5%
+Dividends (普通股)   |       5,836   |       4,553   | +28.2%
+
+================================================================================
+== Key Ratios / Metrics ==  [推算]
+================================================================================
+指标                                  | Q1 FY2027 | Q1 FY2026 | 判定/阈值
+CFO / GAAP Net Income                 |    4.85x  |    2.78x  | ≥1.0x 健康 (规则 9) 🟢
+CFO(剔除客户预付) / GAAP NI           |    2.47x  |    2.78x  | 仍健康，但下降 🟡
+DSO                                   |   53.0 天 |   53.3 天 | 改善 0.3 天 🟢
+AR YoY vs Revenue YoY                 | +28.9% vs +29.6% | — | 缺口 -0.7pp（阈值 +5pp） 🟢
+存货 / DIO                            |     N/A   |    N/A    | Oracle 不单独披露存货
+CapEx / Revenue                       |   147.3%  |   57.0%   | 极端资本密集 🔴
+**OCF / CapEx**                       | **0.81x** | **0.96x** | <1.0x 危险区 (规则 17) 🔴
+OCF(剔除客户预付) / CapEx             |    0.41x  |   0.96x   | 🔴🔴
+底层 OCF / 净现金 CapEx（公司口径）    |    0.65x  |   1.24x   | 🔴
+SBC / Revenue                         |    5.83%  |    7.53%  | 5-15% 正常 (规则 11) 🟢
+SBC / FCF                             |    n/m    |    n/m    | FCF 为负，SBC 加剧现金消耗 🔴
+净稀释率（流通股 QoQ 年化）            |  +21.6%   |     —    | 正值=股东被稀释 🔴
+运营杠杆 GAAP (OI YoY / Rev YoY)       |    1.94x  |    0.59x  | >1.0x，接近高杠杆档 (规则 12) 🟢
+运营杠杆 Non-GAAP                      |    1.04x  |     —    | 温和
+D&A / Revenue                          |   17.4%   |   11.9%   | +550bp，固定成本刚性上升 🔴
+利息费用 / OI                          |   21.2%   |   21.6%   | 持平
+ROIC（TTM NOPAT / 投入资本）           |   10.5%   |   12.8%   | 下降 230bp 🟡
+**增量 ROIC（TTM YoY）**               | **6.3%**  |     —    | < WACC ~8-9% → 🔴 (规则 10)
+ROIC（剔除在建工程 $48.5B）            |   14.2%   |     —    | 口径调整后 🟢
+Debt / TTM EBITDA（notes payable）     |   3.69x   |     —    | 3-5x 高杠杆档 🔴
+Debt / TTM EBITDA（FMP 含经营租赁）    |   4.59x   |   4.31x  | 🔴
+EBITDA / Interest expense              |   7.06x   |   6.55x  | 改善，两年最高 🟢
+Goodwill+Intangibles / Equity          |   97.2%   |     —    | >50% (规则 13) 🔴
+COGS 剪刀差（直接成本 vs 营收增速）     | +58.3% vs +29.6% = **28.7pp** | — | 🔴 (规则 2)
+Cloud&software 费用 vs Cloud&sw 营收   | +77.4% vs +32.9% = **44.5pp** | — | 🔴
+利息费用增速                            |  +54.7%   |     —    | 🔴 (规则 2 利息费用激增)
+股东回报率（TTM）                       |  -3.18%   |     —    | 负值 🔴 (规则 14)
+
+【ROIC 计算过程】[推算]
+Q1 FY2027: TTM OI $23,056M × (1 − 15.1%) = TTM NOPAT $19,575M
+           投入资本 = 总权益 $67,196M + FMP 总债务 $155,931M − 现金 $36,369M = $186,758M
+           ROIC = 19,575 / 186,758 = 10.5%
+Q1 FY2026: TTM OI $17,964M × (1 − 14.6%) = TTM NOPAT $15,341M
+           投入资本 = 总权益 ~$24,702M + FMP 总债务 $105,409M − 现金 $10,445M = $119,666M
+           ROIC = 15,341 / 119,666 = 12.8%
+增量 ROIC = ΔNOPAT $4,234M / ΔIC $67,092M = **6.3%**
+⚠️ 口径说明：在建工程 $48,546M（占毛 PP&E 31.6%）尚未产生任何收入，系统性压低增量 ROIC。
+   若从投入资本中剔除全部在建工程，ROIC 升至 14.2%。真实的边际资本回报应在 6.3%–14.2% 之间，
+   且需要 FY2028 产能全面投产后才能被准确验证。这是本标的最核心的不可知项。
+
+================================================================================
+== Core (non-operating adjusted) Earnings Quality（规则 2）==  [推算]
+================================================================================
+项目                                   | Q1 FY2027 | Q1 FY2026
+GAAP 净利润                            |    4,760  |    2,927
+减：税后投资净收益（$53M × (1-15.1%)） |      (45) |       — 
+加：税后投资净亏损（$52M × (1-14.6%)） |       —  |      +44
+加：OBBBA 一次性税务费用（8-K 注 2）    |       —  |     +958
+**核心净利润**                         |  **4,715**|  **3,929**
+减：优先股股息                         |      (81) |       — 
+核心归属普通股净利润                    |    4,634  |    3,929
+核心净利率                             |    24.4%  |    26.3%
+摊薄股数                               |    3,000  |    2,909
+**核心摊薄 EPS**                       |  **$1.545**|  **$1.351**
+**核心 EPS YoY**                       |  **+14.4%**|     —
+非核心损益占 GAAP NI 比                |     0.9%  |    34.6%
+结论：
+① 本季非核心损益占比仅 0.9%，**远低于规则 2 的 20% 警示线，本期盈利质量清洁**。
+② 但去年同期（Q1 FY2026）含 $958M 的 OBBBA 一次性税务费用，占当期 GAAP NI 的 32.7%，
+   **严重压低了比较基数**。因此报表口径的 GAAP EPS +54.5% 具有强烈误导性：
+   把 OBBBA 加回后的可比基数为 $1.336/股，真实可比增速仅 **+16.8%**。
+③ Non-GAAP 口径已剔除 OBBBA（Appendix A 明示），故 **Non-GAAP EPS +30% 是本季最干净的盈利增速读数**。
+④ 剔除全部非经营项后的核心 EPS 增速 +14.4%，低于 Non-GAAP 的 +30% —— 差额主要来自
+   Non-GAAP 加回的 SBC $1,127M、无形摊销 $202M、重组 $94M。
+⑤ **Oracle 真正的盈利质量问题不在非经营损益，而在折旧口径**（见上文"折旧政策激进度检测"）。
+
+================================================================================
+== 对 FY2026 一次性收益的口径校正（影响 FY2027 增速判断）==  [确认]
+================================================================================
+FY2026 Non-GAAP EPS（报表）            : $7.631
+其中 Q2 FY2026 含出售 Ampere 股权的一次性投资净收益（8-K 脚注 1 明示）
+     Q4 FY2026 期间还包含 Bloom Energy 认股权证收益（Q4FY26 8-K 原文）
+Q4 FY2026 8-K 表述：FY2027 EPS 指引 $8.05 "is growth of 18% after adjusting for the
+one-time events of selling our Ampere chip business and Bloom Energy warrants in fiscal year 2026"
+→ 反推 FY2026 调整后 Non-GAAP EPS ≈ $8.05 / 1.18 = **$6.82**（一次性收益约 $0.81/股）
+→ 新指引 $8.10 对应调整后基数的增速 = **+18.8%**
+★ 关键张力：FY2027 营收指引 +33.6%，但干净口径的 EPS 增速仅 +18.8%。
+  差额 15pp 来自：折旧激增、利息费用、优先股股息、以及 ATM 带来的 ~5% 股本稀释。
+★ Q2 FY2027 EPS 指引的两种口径（8-K 脚注 1）：
+  - 剔除 Q2 FY2026 Ampere 一次性收益后：+21% ~ +25% (USD) / +19% ~ +23% (CC)
+  - 不剔除（报表口径）：**-18% ~ -14% (USD) / -19% ~ -15% (CC)** ← 报表 EPS 将同比下滑
+
+================================================================================
+== Guidance: New vs Prior ==  [确认]
+================================================================================
+【Q1 FY2027 实际 vs 公司自身上季指引（2026-06-10 给出）】
+指标                | 实际           | Q1 FY27 指引              | 结果
+总营收增速 (USD/CC) | +30% / +30%    | +27%~+29%（USD 与 CC 同）  | ✅ 超出上限 1pp
+总云收入增速 (USD)  | +62%           | +58%~+64%                 | ✅ 区间上半部
+总云收入增速 (CC)   | +61%           | +57%~+63%                 | ✅ 区间上半部
+Non-GAAP EPS (USD)  | $1.92 (+30%)   | $1.72~$1.76 (+17%~+20%)   | ✅ 超指引上限 $0.16（+9.1% vs 中点）
+Non-GAAP EPS (CC)   | $1.92 (+30%)   | $1.71~$1.75 (+16%~+19%)   | ✅
+
+【Q2 FY2027 指引（新）】
+指标                        | 指引 (CC)         | 指引 (USD)
+总营收增速                  | +30% ~ +34%       | +30% ~ +34%
+  → 隐含营收区间            | —                | $20,875M ~ $21,518M（中点 $21,197M）
+总云收入增速                | +64% ~ +70%       | +65% ~ +71%
+Non-GAAP EPS                | $1.83 ~ $1.91     | $1.85 ~ $1.93
+Non-GAAP EPS 增速（剔除 Q2FY26 Ampere 一次性收益）| +19% ~ +23% | +21% ~ +25%
+Non-GAAP EPS 增速（报表口径，含一次性收益）       | -19% ~ -15% | -18% ~ -14%
+
+【FY2027 全年指引：新 vs 旧】
+项目                | 2026-09-10 指引（新）| 2026-06-10 指引（旧）| 变化
+总营收              | **至少 $90B**        | $90B                 | 措辞由"$90B"改为"at least $90B"（软上调）
+Non-GAAP EPS        | **$8.10**            | $8.05                | **+$0.05 (+0.6%)**
+CapEx（电话会口径） | **$90B ~ $95B**      | —（此前未明确区间）   | 首次给出明确区间
+净现金 CapEx        | **不超过 $70B**      | —                   | 首次披露
+隐含营收增速        | +33.6%               | +33.6%               | 不变
+隐含 EPS 增速（干净基数 $6.82）| +18.8%    | +18.0%               | +0.8pp
+【推算】FY2027 剩余三季需实现营收 $70,655M（= $90B − Q1 $19,345M），
+        对应剩余三季 YoY +34.8%（去年同期合计 $52,432M）。Q2 指引 +30%~+34% 略低于此，
+        意味着 H2 需进一步加速，或 "at least $90B" 存在上行空间。
+
+【融资相关指引】
+- Q4 FY26 指引：FY2027 拟融资约 $40B（债务+股权），含 $20B ATM；"does not expect to
+  issue additional debt in calendar year 2026"
+- Q1 FY27 更新：ATM $20B 已全额用尽；新增 >$30B AI 合同"no incremental impact on
+  its plans to raise capital"
+- 【推算】$40B 计划中 $20B 已由 ATM 完成，剩余约 $20B 尚未落地；结合"CY2026 不再发债"
+  的承诺，剩余融资大概率落在 2027 年上半年（FY2027 Q3/Q4）。融资方式未明确。
+
+================================================================================
+== Actual vs Consensus ==  [确认, source: FMP /stable/earnings]
+================================================================================
+指标                          | 实际/指引      | 一致预期        | 差异
+Q1 FY2027 营收                | $19,345M       | $19,134.97M     | **+$210.0M (+1.1%)**
+Q1 FY2027 Non-GAAP EPS        | $1.92          | $1.74           | **+$0.18 (+10.3%)**
+Q2 FY2027 营收（指引中点）     | $21,197M       | $21,317.44M     | **-$120.4M (-0.6%)**
+Q2 FY2027 营收（指引上限）     | $21,518M       | $21,317.44M     | +$200.6M (+0.9%)
+Q2 FY2027 Non-GAAP EPS（中点） | $1.89          | $1.88           | +$0.01（基本一致）
+
+历史 beat/miss 记录（Non-GAAP EPS actual vs estimate）：
+2025-03-10 $1.47 vs $1.49 (miss) | 2025-06-11 $1.70 vs $1.64 (beat)
+2025-09-09 $1.47 vs $1.48 (miss) | 2025-12-10 $2.26 vs $1.64 (大幅 beat，含 Ampere 收益)
+2026-03-10 $1.79 vs $1.70 (beat) | 2026-06-10 $2.11 vs $1.96 (beat)
+2026-09-10 $1.92 vs $1.74 (**本季，+10.3% 大幅 beat**)
+
+================================================================================
+== Market Reaction (close-to-close) ==  [确认, source: FMP daily prices]
+================================================================================
+日期        | 收盘价   | 涨跌幅   | 成交量     | 事件
+2026-08-25  | $144.76  | +1.62%  | 13.3M      |
+2026-08-26  | $148.87  | +2.84%  | 18.4M      |
+2026-08-27  | $151.94  | +2.06%  | 30.3M      |
+2026-08-28  | $150.85  | -0.72%  | 17.8M      |
+2026-08-31  | $149.12  | -1.15%  | 16.1M      | 财季截止日
+2026-09-01  | $141.32  | -5.23%  | 25.4M      |
+2026-09-02  | $145.75  | +3.13%  | 21.9M      |
+2026-09-03  | $154.04  | +5.69%  | 25.1M      | 财报前抢跑开始
+2026-09-04  | $158.78  | +3.08%  | 26.5M      |
+2026-09-08  | $162.52  | +2.36%  | 37.7M      | **财报前高点**（自 9/1 低点 +15.0%）
+2026-09-09  | $161.63  | -0.55%  | 27.5M      | 财报前一日
+2026-09-10  | $152.94  | **-5.38%** | 56.8M   | **财报日**（美中部时间 16:00 盘后发布，当日跌幅不含财报影响）
+2026-09-11  | $150.28  | **-1.74%** | **80.4M** | **财报后首个完整交易日，成交量 2.4x 均量**
+2026-09-12  |   —     |    —    |   —       | （盘中）Oracle 公告 Larry Ellison 取消 10b5-1 减持计划
+2026-09-14  | $144.79  | -3.65%  | 42.2M      | 8-K 正式申报（事件日 9/12）
+2026-09-15  | $140.35  | -3.07%  | 31.6M      | **财报后低点**
+2026-09-16  | $143.16  | +2.00%  | 34.4M      | CEO Sicilia 卖出 10,882 股 @$139.94
+2026-09-17  | $150.59  | **+5.19%** | 27.7M   | 反弹
+2026-09-18  | $147.61  | -1.98%  | 39.3M      |
+2026-09-21  | $148.56  | +0.64%  | 22.4M      |
+2026-09-22  | $149.12  | +0.38%  | 30.7M      | **分析基准价**
+
+价格位置（截至 2026-09-22 收盘 $149.12）：
+52 周高点（FMP quote）            | $325.00   | **-54.1%**
+近一年收盘最高（2025-09-10）      | $328.33   | -54.6%
+52 周低点（FMP quote）            | $114.50   | +30.2%
+近一年收盘最低（2026-07-24）      | $114.99   | +29.7%
+YTD（vs 2025-12-31 $194.91）      |           | **-23.5%**
+近一年（vs 2025-09-22 $328.15）   |           | **-54.6%**
+财报前一日 $161.63 → 现价          |           | **-7.7%**（beat 后仍下跌）
+50 日均价                         | $141.16   | 现价高于均线 +5.6%
+200 日均价                        | $165.99   | 现价低于均线 -10.2%
+流通股（2026-09-07，10-Q 封面）    | 3,023,736,000 股 [确认]
+**市值（修正）**                  | **$450,899M** = $149.12 × 3,023.736M
+FMP quote marketCap               | $429,536M（基于 2,880M 股，为 ATM 发行前的陈旧股数）[存疑→已修正]
+
+== 月均收盘价（规则 18 指标 #1）==  [推算, source: FMP 日线]
+月份     | 月均收盘价 | 环比      | 备注
+2025-08  |  $243.46  |    —     |
+2025-09  |  $281.79  |  +15.7%  | RPO $455B 公布（9/9），单日 +36%
+2025-10  |  $286.03  |   +1.5%  | **周期最高月均价**
+2025-11  |  $224.39  |  -21.6%  |
+2025-12  |  $199.83  |  -10.9%  |
+2026-01  |  $185.87  |   -7.0%  |
+2026-02  |  $151.41  |  -18.5%  | $50B 融资计划公布
+2026-03  |  $150.97  |   -0.3%  |
+2026-04  |  $161.99  |   +7.3%  |
+2026-05  |  $191.63  |  +18.3%  | 反弹
+2026-06  |  $190.57  |   -0.6%  |
+2026-07  |  $130.02  |  -31.8%  | **周期最低月均价**
+2026-08  |  $147.09  |  +13.1%  |
+2026-09  |  $150.10  |   +2.0%  | （截至 9/22，15 个交易日）
+→ 月均股价自 2025-10 高点 $286.03 回落至 $150.10，**-47.5%**，已确认"高点后回落"。
+→ 规则 18 类别①（市场定价）**✅ 触发**。
+
+================================================================================
+== Valuation ==  [推算, price $149.12 @ 2026-09-22]
+================================================================================
+项目                                   | 数值
+股价                                   | $149.12
+流通股（10-Q 封面 2026-09-07）          | 3,023.736M
+**市值**                               | **$450,899M**
+加：计息债务（notes payable）           | $125,337M
+加：优先股（账面）                      | $4,954M
+减：现金 + 可交易证券                   | ($37,077M)
+**企业价值 EV**                        | **$544,113M**
+EV（另加经营租赁负债 $34,621M）         | $578,734M
+EV（另加全部租赁 $43,806M，上限口径）    | $587,919M
+
+倍数                                   | 数值      | 说明
+TTM GAAP 摊薄 EPS                      | $6.38     | 1.56+1.45+1.27+2.10
+TTM Non-GAAP 摊薄 EPS                  | $8.081    | 1.92+2.111+1.79+2.26（含 Q2FY26 Ampere 一次性收益）
+FY2027 指引 Non-GAAP EPS               | $8.10     |
+FY2026 调整后 Non-GAAP EPS（干净基数）  | ~$6.82    | [推算]
+**P/E（TTM GAAP）**                    | **23.4x** |
+**P/E（TTM Non-GAAP）**                | **18.5x** |
+**P/E（FY2027 指引 Non-GAAP $8.10）**  | **18.4x** | 前瞻
+P/E（FY2026 干净 Non-GAAP $6.82）      | 21.9x     | 剔除一次性收益的滚动口径
+**EV / TTM EBITDA（$33,936M）**        | **16.0x** |
+EV / TTM EBITDA（含经营租赁 EV）        | 17.1x     |
+**EV / TTM Revenue（$71,777M）**       | **7.58x** |
+EV / FY2027E Revenue（$90B）           | 6.05x     |
+**EV / RPO（$664B）**                  | **0.82x** | 每 1 美元 RPO 对应 0.82 美元企业价值
+P / FCF                                | **N/A**   | TTM FCF -$28,720M，为负
+P / SBC-adjusted FCF                   | N/A       | TTM -$34,690M
+股息率                                 | 1.34%     | $2.00/年
+**股东回报率（TTM）**                  | **-3.18%**| 规则 14：负值 = 公司在向股东收钱
+Debt / Equity                          | 1.87x     | $125,337M / $67,196M
+回购授权余额                            | $6.3B     | 本季零回购
+
+【估值隐含预期反推】[推算]
+以 EV $544.1B 对应 $664B RPO，市场只给 RPO 0.82 倍定价。若假设：
+① RPO 全额确认（$664B），② 合同期现金毛利率 30%（AI 基础设施业务管理层历史口径区间下沿），
+③ 不考虑后续新增合同 —— 则 RPO 对应的合同期毛现金流约 $199B，需扣除 FY27-FY28 约 $180B 的
+CapEx 与利息成本。也就是说：**当前估值中，市场对 Oracle 已签约的 $664B AI 业务几乎没有
+给予净现值**，定价主要基于存量数据库/应用业务（Software $22B/年 + SaaS $17B/年）。
+→ 这是"深度怀疑定价"而非"梦想定价"。反向推论：市场认为 RPO 的兑现率、利润率或资本回报
+  显著低于账面；或认为 CapEx 与融资需求将持续超出现金创造能力。
+
+================================================================================
+== Insider Trading（Form 4 / Form 144）==  [确认, source: sec_insider_trades.py ORCL 50]
+================================================================================
+扫描范围：50 份 Form 4 记录（2026-05-31 ~ 2026-09-16）+ 30 份 Form 144（2025-06-20 ~ 2026-09-22）
+脚本信号：**Score 2/5 —「注意」**；30d / 90d / 180d 窗口均为净卖出
+
+🟢 公开市场主动买入（Code P）：**无记录**
+🔴 公开市场主动卖出（Code S）：12 笔，410,882 股，**$65,186,867**
+
+日期        | 内部人              | 职位                    | 股数    | 均价     | 金额        | 交易后持股
+2026-09-16  | Sicilia Michael D.  | Chief Executive Officer |  10,882 | $139.94 | $1,522,827  | 149,084
+2026-06-24  | HENLEY JEFFREY      | Vice Chairman           |  74,969 | $156.06 | $11,699,977 | 325,031
+2026-06-24  | HENLEY JEFFREY      | Vice Chairman           |  78,559 | $157.02 | $12,335,570 | 246,472
+2026-06-24  | HENLEY JEFFREY      | Vice Chairman           |  45,872 | $157.89 | $7,242,588  | 200,600
+2026-06-24  | HENLEY JEFFREY      | Vice Chairman           |  16,802 | $159.07 | $2,672,649  | 183,798
+2026-06-24  | HENLEY JEFFREY      | Vice Chairman           |  62,582 | $160.08 | $10,017,976 | 121,216
+2026-06-24  | HENLEY JEFFREY      | Vice Chairman           |  48,353 | $160.86 | $7,777,996  | 72,863
+2026-06-24  | HENLEY JEFFREY      | Vice Chairman           |  16,809 | $162.18 | $2,726,016  | 56,054
+2026-06-24  | HENLEY JEFFREY      | Vice Chairman           |  15,122 | $163.00 | $2,464,818  | 40,932
+2026-06-24  | HENLEY JEFFREY      | Vice Chairman           |  26,603 | $164.00 | $4,362,876  | 14,329
+2026-06-24  | HENLEY JEFFREY      | Vice Chairman           |  13,529 | $164.91 | $2,231,117  | 800
+2026-06-24  | HENLEY JEFFREY      | Vice Chairman           |     800 | $165.57 | $132,456    | 0
+合计                                                         | 410,882 |         | $65,186,867 |
+→ Henley（副董事长）于 2026-06-24 单日清仓 400,000 股（均价 ~$160.6，$63.66M），
+  交易后持股归零。对应 Form 144 为 2026-06-24 申报、**10b5-1 预设计划（采纳日 2026-01-02）**。
+→ Sicilia（联席 CEO）2026-09-16 卖出 10,882 股 @$139.94，对应 Form 144 标注
+  **10b5-1 预设计划（采纳日 2025-12-24）**；另于 2026-09-22 申报 22,562 股（~$3.42M）。
+
+📋 近期 Form 144（计划卖出预告）摘录：
+Est.Date    | 内部人              | 股数      | ~金额        | 计划状态
+2026-09-22  | Sicilia Michael D.  |    22,562 | ~$3,420,174  | 预设计划 (2025-12-24)
+2026-09-22  | Smith Maria         |     2,631 | ~$399,123    | 无标注（主动）
+2026-09-16  | Sicilia Michael D.  |    10,882 | ~$1,522,827  | 预设计划 (2025-12-24)
+2026-06-24  | JEFFREY O. HENLEY   |   400,000 | ~$66,064,000 | 预设计划 (2026-01-02)
+2026-06-23  | KEHRING DOUGLAS A   |    15,000 | ~$2,576,856  | 无标注（主动）
+2026-04-16  | Levey Stuart        |    15,000 | ~$2,642,850  | 预设计划 (2026-01-13)
+2026-02-09  | Magouyrk Clayton M. |    10,000 | ~$1,552,318  | 无标注（主动）
+2025-06-20~27 | CATZ SAFRA        | 8,694,918 | ~$1,825.9M   | 预设计划 (2024-09-25) — 前 CEO，已卸任
+Form 144 两年累计：30 笔，9,466,653 股，~$1,982,977,492
+
+【★★★ Larry Ellison — 本次分析最重要的内部人事件】[确认]
+① 10-Q Item 5（2026-09-11 申报）原文披露：
+   "Lawrence J. Ellison, our Executive Chair of the Board of Directors and Chief Technology
+    Officer, **adopted a new trading plan on June 22, 2026**. Mr. Ellison's plan is scheduled
+    to terminate on October 24, 2026... The trading plan is intended to permit Mr. Ellison to
+    **sell up to 50 million shares of Oracle common stock**."
+   → 按当时股价 ~$150 计，该计划规模约 **$7.5B**；按计划采纳日 6/22 的股价（~$170）计约 $8.5B。
+② 8-K（事件日 2026-09-12，申报日 2026-09-14）+ EX-99.1 新闻稿原文：
+   "Oracle Corporation (NYSE: ORCL) today announced that Larry Ellison, Executive Chair of the
+    Board and Chief Technology Officer, **has cancelled his 10b5-1 Plan to sell Oracle stock.
+    No Oracle stock was sold under that plan, and he has no other plans to sell any of his
+    Oracle stock.**"
+③ 判定：这是一次 **强度极高的正面内部人信号**：
+   - 身份权重最高（创始人、执行董事长兼 CTO，持股约 40% 量级）
+   - 规模最大（50M 股计划全部取消，零执行）
+   - 时点敏感（财报后第 2 个交易日、10-Q 披露该计划后次日；股价自高点 -54%）
+   - 公司以独立 8-K + 新闻稿形式主动公告，而非仅在后续 Form 4/144 中被动披露
+   - 措辞"has no other plans to sell any of his Oracle stock"是罕见的无保留承诺
+④ 反向解读（必须并列呈现）：公告时点紧随 10-Q 披露引发的市场负面反应（9/11 成交量 80.4M
+   为均量 2.4 倍，股价连跌至 9/15 的 $140.35），因此本次取消同时具有 **市场沟通/护盘**
+   的性质，不能完全等同于纯粹的价值判断。但"零执行 + 无其他减持计划"的事实无法被这一
+   解读抵消。
+⑤ ORCL 整体内部人图景：扫描期内**零公开市场主动买入**；卖出以 10b5-1 预设计划为主
+   （Henley 清仓、Sicilia 常规小额）。脚本信号 2/5「注意」是基于"仅有卖出"的机械判定，
+   **未纳入 Ellison 取消计划这一最重大事件**（该事件不产生 Form 4 交易记录）。
+   人工修正后的综合信号：**🟢 净正面**。
+
+================================================================================
+== Notes / Footnotes Scan（10-Q，P0–P3）==  [确认]
+================================================================================
+【P0 — 或有负债与法律诉讼】(10-Q Note 11)
+① **Securities Class Action Regarding Oracle Cloud Infrastructure** ⚠️ 新增且高度相关
+   - 2026-02-03 于美国特拉华州联邦地区法院提起推定集体诉讼；2026-07-14 提交修订起诉书
+   - 被告：Oracle 公司本身、**CTO（即 Larry Ellison）**、**两位 CEO 之一**、另两名高管、
+     以及一名董事会成员
+   - 指控：就 **Oracle 云基础设施业务** 作出或需对之负责的虚假与误导性陈述
+   - 程序：被告须于 2026-09-16 前回应修订起诉书；若提出驳回动议，将于 2026-12-18 完成全部书面辩论
+   - 公司立场："meritorious defenses"；"do not believe that it will have a material impact"
+   - **未披露任何 accrual 金额，未给出"reasonably possible"损失区间**
+   - 分析含义：诉讼指向的正是本次分析的核心变量（OCI 增长与 RPO 披露的可靠性）。
+     在 RPO 环比增量骤降至 $26B、毛利率单季 -520bp 的背景下，此案的发现程序（discovery）
+     可能迫使 Oracle 披露 RPO 的客户结构与合同条款细节。
+② **Netherlands Privacy Class Action (The Privacy Collective, TPC)**
+   - 2020-08-14 于阿姆斯特丹地区法院对 Oracle 荷兰/Oracle 公司/Oracle America 及 Salesforce 提起
+   - 指控 Data Management Platform 违反欧盟基本权利宪章、GDPR 与荷兰电信法
+   - 索赔口径：非物质损害 **每位荷兰网民固定 €500**；物质损害按个人数据市场价值；
+     诉讼出资方报酬为判赔额的 10%~25%（数据泄露相关的每人 €100 索赔已被放弃）
+   - 【推算】荷兰互联网用户约 1,500 万 → 仅 €500/人 一项的名义索赔上限约 **€75 亿**
+   - 程序进展：2021-12 一审以程序瑕疵裁定不予受理 → 2024-06-18 上诉法院推翻 → Oracle 获准中间上诉 →
+     **2026-07-17 荷兰最高法院认定上诉法院适用了错误的集体诉讼审查标准，发回上诉法院重审**
+     → 2026-07-27 Oracle 提交传票，首次开庭 2026-08-04，发回后的书面意见截止 2026-09-15
+   - 公司立场：有实质性抗辩，**不认为会产生重大影响**；未计提、未给出损失区间
+③ **Other Litigation**：常规诉讼，"not... materially in excess of amounts already recognized"
+④ **税务争议**（Note 8）：正在被 IRS 及多国税务机关审查（fiscal 2025 及以前），
+   其中 **澳大利亚、巴西、加拿大、埃及、印度、印尼、爱尔兰、以色列、巴基斯坦、沙特、
+   韩国、西班牙** 的争议金额"significant"。部分已计提，公司认为最终结果不会产生重大影响。
+
+【P0 — 后续事项 Subsequent Events】
+① **2026 重组计划追加约 $700M**（10-Q Note 4）：
+   "Subsequent to August 31, 2026, our management supplemented the 2026 Restructuring Plan by
+    approximately $700 million to reflect additional actions that we expect to take."
+   → 计划总额由"最多 $2.1B"上调至约 $2.8B。计划明确包含"adoption and integration of
+     artificial intelligence technologies across certain functions"（AI 替代内部职能）。
+   → 对 FY2027 剩余季度的 GAAP 营业利润构成额外拖累（Non-GAAP 口径已剔除）。
+② **2026 年 9 月董事会宣派股息**（10-Q Note 7）：
+   - 强制可转换优先股：**每股 $1,625**，2026-10-15 支付，2026-10-01 登记
+   - 普通股：**每股 $0.50**，2026-10-23 支付，2026-10-09 登记
+   【推算验证】$1,625/股 × 50,000 股 = $81.25M/季，与利润表"Preferred stock dividends $81M"吻合 ✅
+              年化 $6,500/股 ÷ 6.50% = $100,000/股清算优先权 × 50,000 股 = **$5.0B 本金** ✅
+③ **Larry Ellison 于 2026-09-12 取消 10b5-1 减持计划**（8-K 2026-09-14 申报，非 10-Q 内容）
+④ **10-Q 未包含任何债券发行、收购或减值类的后续事项**。
+
+【P1 — 债务明细与到期表】
+- 10-Q **未提供分年到期表**（Oracle 在 10-K 披露），仅通过 BS 区分流动/非流动
+- 流动 $7,625M（6.1%），非流动 $117,712M
+- 本季 $4,600M 长期借款重分类至流动（MD&A）
+- **无 covenant 违约或豁免披露；无 material weakness；无 going concern 措辞；无重述/revision**
+- 利息费用增长归因（MD&A 原文）："primarily due to higher average borrowings from the
+  issuances of **$43.0 billion of senior notes in fiscal 2026**, partially offset by lower
+  interest expense due to scheduled repayments of **$8.1 billion** of debt made during the
+  first quarter of fiscal 2027 and full year of fiscal 2026."
+- 公允价值折价扩大见前文"债券市场定价信号"
+
+【P1 — 收入确认政策与合同余额】
+- **无收入确认政策变更**
+- RPO $664B，期限结构 13%/37%/34%/16%（见 RPO 专项节）
+- 含重大融资成分的客户预付款 $11.4B（去年同期为零）—— 新的重大会计判断领域
+- 期初递延收入余额在本季确认为收入的金额 ~$4.0B（与去年同期持平）
+- 融资应收款以无追索权方式出售给金融机构 $652M
+- **ASU 2025-06（内部使用软件资本化）于 FY2027 Q1 起前瞻性采用，"did not have a material impact"**
+
+【P1 — 公允价值与减值】
+- 经常性公允价值计量：Level 1 $28,289M（货币市场基金 $28,204M + 定期存款 $85M）
+  + Level 2 $797M = $29,086M；**Level 3 资产：无**
+- 商誉 $62,267M，本季仅 +$6M，**无减值迹象披露，无减值测试触发事件**
+- 无形资产净额 $3,027M
+- **无任何商誉或长期资产减值计提**
+
+【P2 — 所得税】(Note 8)
+- ETR 15.1% (Q1FY27) vs 14.6% (Q1FY26)；Non-GAAP ETR 16.9% vs 20.5%
+- 税率差异来源：海外经营收益、州税、美国研发税抵免、与税务机关的和解、SBC 税务影响、
+  FDII 扣除、GILTI 税务影响
+- 税费增加归因（MD&A）：SBC 相关税收优惠减少 $1.1B、税前利润增加 $318M、
+  司法管辖区收益结构不利 $120M；被 Q1FY26 的 OBBBA $958M 一次性费用缺席、
+  以及未确认税务利益净变动 $241M 所部分抵消
+- 净递延所得税资产 $11.3B（上季 $11.2B），管理层认为"more likely than not"可实现
+- **Valuation Allowance 无增加** → 无"管理层下调未来盈利预期"信号 🟢
+
+【P2 — 关联方交易】
+- 10-Q **无独立关联方交易附注**
+- 唯一值得标注的关联性敞口：非上市投资 $2.4B 中绝大部分为 **TikTok USDS Joint Venture LLC
+  （持股 15%，权益法）** —— 政治敏感度极高，估值不透明
+
+【P2 — 股权激励】(Note 7)
+- 本季发行 200 万股 RSU + 约 40 万股 SO（全部为服务期归属），被 400 万股 forfeiture/cancellation 抵消
+- SBC $1,127M（占营收 5.83%）
+- **无 CEO/高管 mega-grant 披露**
+- 反稀释被排除的股票与股份 64M 股（去年同期 2M），含反稀释的强制可转换优先股（if-converted 法）
+
+【P3 — 采购承诺与租赁】见前文"债务、到期与采购/租赁承诺"专节（$288B 表外租赁 + $34.15B 采购承诺）
+
+【P3 — 分部信息补充】(Note 9)
+- 三个经营分部：cloud and software / hardware / services
+- **CODM 为"我们的首席执行官们（复数）和首席技术官"** —— 即 Clay Magouyrk、Mike Sicilia 与 Larry Ellison
+- **"We do not track our assets for each business"** → 无分部资产/分部 CapEx 披露
+  ⚠️ 这是一个重要的披露缺口：占营收 38.2% 的 IaaS 业务，其投入资本与回报率**无法从
+     公开财报中独立计算**。投资者只能依赖管理层的定性表述。
+
+【P3 — 可变利益实体 (VIE)】：10-Q 无 VIE 披露。
+
+【内控与披露控制】(Item 4)
+- 披露控制与程序：**有效**
+- 财务报告内部控制：本季**无重大变化**
+- **无 material weakness，无重述，无 going concern**
+
+================================================================================
+== 规则 17 信号级联（Bubble Top Early Warning）==  [推算]
+================================================================================
+# | 指标              | 读数                                              | 状态
+1 | OCF YoY 拐点       | +9.6% → +58.4% → +20.5% → +137.5% → **+183.8%**   | 🟢 无预警（创纪录加速）
+  |   （质量修正）     | 剔除 $11.4B 客户预付后底层 OCF YoY = +44.2%        | 🟡 仍为加速，但幅度大幅缩水
+2 | OCF / CapEx        | 0.96 → 0.17 → 0.38 → 0.89 → **0.81x**（连续 5 季 <1.0x）| ⚫ 处于"危险"档（<1.0x）
+  |   （质量修正）     | 剔除客户预付后 = **0.41x**                         | ⚫⚫
+3 | Revenue YoY 二阶导 | +12.2% → +14.2% → +21.7% → +20.6% → **+29.6%**      | 🟢 加速（TTM 亦连续 5 季加速）
+4 | FCF                | **-$5,396M**，连续 5 季为负；TTM **-$28,720M**      | ⚫ "转负确认"档
+  |   FCF YoY          | -$362M → -$5,396M，同比恶化 $5,034M；TTM 恶化 $22,840M | ⚫
+5 | EBITDA YoY         | +11.6% → +19.6% → +35.9% → +32.0% → **+66.8%**      | 🟢 加速，绝对值创新高
+
+【判定】🟠 **过渡风险（升档判定）**
+- 按规则 17.2 判定表机械匹配：指标 #2（OCF/CapEx <1.0x）与 #4（FCF 转负）对应 ⚫「确认见顶」行；
+  指标 #1、#3、#5（OCF 动能、营收加速、EBITDA 动能）全部对应 🟢「全面健康」行。
+- 本框架假定的时序是"OCF 先减速 → OCF/CapEx 转弱 → 营收减速 → FCF 转负"。
+  **Oracle 的实际路径是完全倒置的**：需求与现金创造在加速，现金流压力 100% 来自
+  主动的资本开支扩张（CapEx/营收 147.3%），而非需求端降温。
+- 因此不判定为 ⚫「确认见顶」（因为领先指标 #1/#3 尚未转向），
+  但因 #2、#4 两项硬指标已处于最差档位，判定为 **🟠 过渡风险**，且必须在第一章强制警示。
+【升档触发条件（需持续监测）】
+  □ 单季营收 YoY 从 +30% 回落 >5pp（Q2 指引 +30%~+34%，尚未触发）
+  □ 底层 OCF（剔除客户预付）YoY 转为减速
+  □ RPO 环比增量连续第二个季度低于 $30B
+  □ 任一大型 AI 客户出现融资困难或合同重议
+  以上任一发生 → 立即升至 🔴「验证阶段」。
+
+================================================================================
+== 规则 18 五大类别收敛判定（19 指标框架）==  [推算]
+================================================================================
+类别 | 指标读数                                                              | 触发?
+① 市场定价 (#1 月均股价)
+   月均价 2025-10 峰值 $286.03 → 2026-09 $150.10，**-47.5%**；已确认高点后持续回落  | ✅ 触发
+② 成长/需求 (#2 单季营收YoY, #3 TTM营收YoY)
+   单季 +29.6%（五季新高，连续加速）；TTM +21.6%（连续 5 季抬升 9.7→11.1→14.9→17.4→21.6） | ❌ 未触发
+③ 盈利能力 (#4 NI绝对值, #5 NI YoY, #6 EBITDA绝对值)
+   NI $4,760M（无连续 2 季环比下降）；NI YoY +62.6%；EBITDA $10,086M 创新高、YoY +66.8%
+   （Q2FY26 的 NI YoY +94.7% 高点含 Ampere 一次性收益，不构成有效"高点"）            | ❌ 未触发
+④ 现金流质量 (#7 OCF, #8 OCF YoY, #9 FCF, #10 FCF YoY)
+   #7/#8：OCF $23,103M 创纪录、YoY +183.8% → 未触发
+   #9：FCF 自 FY2025 Q1 的 +$5,124M 高点持续回落，已连续 5 季为负，本季 -$5,396M → 触发
+   #10：FCF YoY 恶化 $5,034M（单季）/ $22,840M（TTM）→ 触发                        | ✅ 触发（FCF 侧）
+⑤ 资本开支强度 (#11 CapEx, #12 CapEx YoY, #13 TTM CapEx YoY, #14 Capex/Rev, #15 OCF/CapEx)
+   #11/#12/#13/#14：CapEx $28,499M 创纪录、YoY +235%、TTM YoY +176%、Capex/Rev 147.3%
+                    → 全部处于高点，**尚未回落**，未触发
+   #15：OCF/CapEx 由 FY2024 的 3-5x 降至 **0.81x**，连续 5 季 <1.0x → 明确触发          | ✅ 触发（OCF/CapEx 侧）
+⑥ 营运资本+债务 (#16 AR÷Rev, #17 Inv÷Rev, #18 Debt÷EBITDA, #19 EBITDA利息覆盖)
+   #16：AR/Rev 58.9% vs 去年同期 59.2%，DSO 53.0d vs 53.3d → 未触发
+   #17：Oracle BS 不单独列示存货 → N/A
+   #18：Debt/TTM EBITDA 低点 ~3.8x (Q1FY25) → 峰值 5.85x (Q3FY26) → 现 4.59x
+        自低点上升 **+0.8x** > 0.5x 阈值 → 触发（虽近两季已回落）
+   #19：EBITDA/利息 6.55 → 6.47 → 6.80 → 6.24 → **7.06x**，两年最高，未下降 → 未触发   | ✅ 触发（#18 路径）
+
+**财务类别收敛计数：④ + ⑤ + ⑥ = 3 / 5 触发**
+**①市场定价同时触发 → 按规则升一档 → 等效 4 / 5**
+【规则文本判定】≥3/5 → "多维度财务拐点收敛——周期见顶风险显著"；
+                 升一档至 4/5 → 第一章首要风险"全面财务拐点确认"
+
+⚠️ **必须并列呈现的限定条件（避免机械误读）**：
+1. 被触发的三个类别（④现金流 / ⑤资本开支 / ⑥债务）在因果上是**同一个原因的三种表现**——
+   即 FY2026-FY2028 的 AI 数据中心资本开支周期。它们不是三个独立的恶化信号。
+2. 框架中**权重最高**的类别④，实际只有 FCF 一侧触发，OCF 一侧（#7/#8）创历史纪录。
+3. 框架中权重"高"的两个类别（②成长、③盈利）**双双未触发，且处于五季最强读数**。
+4. 类别⑥的触发项 #18（Debt/EBITDA）已连续两个季度改善（5.85x → 5.22x → 4.59x），
+   #19 利息覆盖倍数创两年新高；⑥的触发是"回看低点"的历史比较，而非当前恶化。
+5. 因此正确的结论表述是：**这是一次"投资周期驱动的收敛"，而非"需求见顶驱动的收敛"**。
+   风险性质是**融资与执行风险**（能否以可接受的成本筹到剩余资本、能否按期交付产能、
+   能否在 FY2028 前把 CapEx 转化为 FCF），而**不是**（至少目前不是）需求崩塌风险。
+6. 市场定价（类别①，-47.5%）已经领先财务面充分反映了这一风险——
+   EV/RPO 仅 0.82x 说明市场几乎未给已签约的 AI 业务任何净现值。
+
+================================================================================
+== Extraction Verification Log ==
+================================================================================
+Step 1 Headline 锚定 ✅：
+  8-K 开头 bullet 与正文给出：总营收 $19.3B/+30%、Cloud $11.6B/+62%、IaaS $7.4B/+121%、
+  SaaS $4.2B/+10%、GAAP OI $6.7B/+57%、Non-GAAP OI $8.2B/+31%、GAAP NI avail common $4.7B/+60%、
+  Non-GAAP NI avail common $5.8B/+34%、GAAP EPS $1.56/+55%、Non-GAAP EPS $1.92/+30%、
+  OCF $23B/+184%、FCF -$5B、RPO $664B。
+  → 与 CONDENSED CONSOLIDATED STATEMENTS、Reconciliation、FCF 表、Supplemental Revenue 表
+    逐项比对，**全部一致，无差异**。
+
+Step 2 列对齐 ✅：
+  IS/CF 取 "Three Months Ended August 31, 2026" 列（非 2025 列，非年度列）；
+  BS 为 "August 31, 2026" vs "May 31, 2026"（财年初）两列；
+  Supplemental Revenue 表按 FY26 Q1-Q4 + FY27 Q1 列，已确认 FY27 仅 Q1 有数、Q2-Q4 为空。
+  ⚠️ 已注意到：Q1 FY2027 8-K 对 FY2026 各季的费用分类做了重分类
+  （10-Q Note 1："We reclassed certain prior period balances... Such reclassifications did not
+   affect total revenue, income from operations, net income, total assets or cash flows"）。
+   例：Q2/Q3 FY2026 原 8-K 有独立的"Acquisition related and other"行，新口径并入"Restructuring and other"。
+   本底稿 Quarterly Trend 表中的 OI 采用**各季原 8-K 发布口径**（Q3FY26 = $5,464M），
+   与 FY2026 全年 $20,606M 加总一致（4,277+4,731+5,464+6,133 = 20,605，四舍五入差 1）✅。
+   [存疑] FMP 对 Q3 FY2026 记录 OI = $5,637M（差 $173M），系重分类口径差异，已知并已标注。
+
+Step 3 数学自洽 ✅ 6/6：
+  □ 19,345 − 12,617 = 6,728 (OI) ✅
+  □ 11,607 + 5,550 + 774 + 1,414 = 19,345 (Revenue) ✅
+  □ 4,219 + 7,388 = 11,607 (Cloud) ✅ ；655 + 4,895 = 5,550 (Software) ✅
+  □ 13,711 + 3,726 + 1,908 = 19,345 (Geographic) ✅
+  □ $1.56 × 3,000 = $4,680M vs NI avail to common $4,679M（差 0.02%）✅
+  □ 23,103 − 28,499 = -5,396 (FCF，与 8-K FCF 表完全一致) ✅
+  □ 6,728 + 1,127 + 202 + 94 = 8,151 (Non-GAAP OI) ✅
+  □ 4,760 + 1,079 = 5,839；5,839 − 81 = 5,758；5,758 / 3,000 = $1.919 ≈ $1.92 ✅
+  □ 分部 reconciliation：10,255 − 2,401 − 376 − 202 − 94 − 362 − 92 − 1,428 + 307 = 5,607 ✅
+  □ 优先股股息验证：$1,625/股/季 × 50,000 股 = $81.25M ≈ $81M ✅
+  □ RPO 期限结构：13% + 37% = 50%，与电话会"half of RPO over next 36 months"一致 ✅
+  □ 本季营收 × 4 = $77,380M vs TTM $71,777M（数量级一致，差异源于高增长）✅
+
+Step 4 FMP 交叉验证 ✅ 4/4 通过。逐项差异说明：
+  ✅ Revenue $19,345M — 完全一致
+  ✅ Operating Income $6,728M — 完全一致
+  ✅ Net Income $4,760M / EPS $1.56 / Diluted shares 3,000M — 完全一致
+  ✅ OCF $23,103M / CapEx $28,499M / FCF -$5,396M / SBC $1,127M / D&A $3,358M — 完全一致
+  ✅ Cash $36,369M / ST Inv $708M / AR $11,394M / Goodwill $62,267M — 完全一致
+  ⚠️ FMP COGS $7,733M / Gross Profit $11,612M / GPM 60.0%：Oracle 利润表**不列** COGS 行，
+     此为 FMP 按"Cloud and software + Hardware + Services"三项直接费用加总推导。
+     本底稿采用同一口径并已注明推导方式，两者一致。
+  ⚠️ FMP Total Debt $155,931M vs 8-K notes payable $125,337M：
+     差额 $30,594M **恰等于非流动经营租赁负债**。即 FMP 把非流动经营租赁并入总债务，
+     但**遗漏了流动经营租赁负债 $4,027M**。本底稿同时列示三种口径，比率计算中均已标注。
+  ⚠️ FMP Total Equity $66,772M vs 8-K $67,196M：差额 $424M = **少数股东权益（NCI）**。
+     FMP 取的是"Total Oracle Corporation stockholders' equity"。本底稿两者均列。
+  ⚠️ FMP Q1 FY2026 利润表 D&A 字段 = $420M（仅无形摊销），而现金流量表 D&A = $1,771M
+     （折旧 $1,351M + 无形摊销 $420M）。**FMP 利润表侧的 D&A 字段对该季不可用**，
+     本底稿全部 D&A / EBITDA 计算**统一采用现金流量表口径**。
+  ⚠️ FMP marketCap $429,536M 基于 2,880M 股（ATM 发行前的陈旧股数）。
+     10-Q 封面披露 2026-09-07 流通股为 **3,023,736,000**。本底稿全部估值指标采用修正后的
+     市值 $450,899M。**这是本次分析中 FMP 数据最严重的单点偏差（低估市值 4.7%）。**
+  ✅ 五个季度的 OCF / CapEx / FCF 与 8-K FCF 原表逐季完全吻合
+     （8,140/2,066/7,151/14,620/23,103 与 8,502/12,033/18,635/16,493/28,499），
+     **未出现 ADBE 分析中发现的 FMP 单季现金流拆解错位问题**。原因：本期无收购、无减值，
+     Oracle 现金流量表各分项与 FMP 字段可一一对应。
+
+Step 5 置信度标注：
+  [确认]：8-K 原文、10-Q 原文、FMP 与原文交叉一致的全部数据点
+  [推算]：所有比率、TTM 汇总、月均股价、敏感度测算、Q4 FY2025 RPO 反推值、
+          Q2/Q3 FY2026 直接成本加总、折旧年限敏感度
+  [存疑]：
+   1. 融资租赁负债 $9,185M 是否已包含于 "Notes payable and other borrowings" $125,337M
+      —— 10-Q 未明示。公允价值附注称"$125.0 billion of senior notes and other long-term
+      borrowings"与 BS 的 $125,337M 高度接近，倾向于认为**已包含**，但未获确证。
+      本底稿在杠杆比率中同时给出含/不含两种口径。
+   2. FY2025 服务器折旧年限由 5 年延长至 6 年对当期折旧费用的**具体减少金额**：
+      在可检索的 10-Q 文本中未找到公司量化披露。本底稿的 $2,592M/年 为自行测算。
+   3. 受限现金 $2.6B 的用途/受限原因：10-Q 未说明。
+   4. Q3 FY2026 营业利润的两个口径（原 8-K $5,464M vs FMP/重分类后 $5,637M）。

@@ -1,0 +1,367 @@
+================================================================================
+NETFLIX, INC. (NFLX) — Q3 FY2026 8-K & 10-Q Financial Statements
+Data Source: 8-K EX-99.1 (Filed 2026-10-20) & Form 10-Q (Filed 2026-10-21)
+Currency: USD (In thousands, except per share data, percentages, and where noted in millions)
+Fiscal Year End: December 31 (Standard Calendar Quarter, 13 Weeks / 90 Days)
+Stock Split Note: Retroactively adjusted for 10-for-1 forward stock split effected Nov 14, 2025
+Confidence Level: [确认] 全部核心指标与 8-K Shareholder Letter Summary、10-Q 合并报表及 FMP API 交叉验证 100% 一致（4/4 数学自洽性检验通过）
+================================================================================
+
+================================================================================
+1. HEADLINE SUMMARY & Q4 FY2026 INTERNAL FORECAST (In Millions, Except Per Share)
+================================================================================
+                                          Q3-2025    Q4-2025    Q1-2026    Q2-2026    Q3-2026  Q4-2026E(Guid)
+Revenue ($M)                              $11,510    $12,051    $12,250    $12,560    $12,874         $13,442
+  YoY % Growth (USD As Reported)            17.2%      17.6%      16.2%      13.4%      11.8%           11.5%
+  YoY % Growth (F/X Neutral / CC)           17.0%      17.0%      14.0%      12.0%      11.0%           11.0%
+Operating Income ($M)                      $3,248     $2,957     $3,957     $4,193     $4,459          $3,500
+Operating Margin (%)                        28.2%      24.5%      32.3%      33.4%      34.6%           26.0%
+Net Income ($M)                            $2,547     $2,419     $5,283     $3,401     $3,664          $2,787
+Diluted EPS ($)                             $0.59      $0.56      $1.23      $0.80      $0.87           $0.67
+Net Cash Provided by Operating Act. ($M)   $2,825     $2,112     $5,290     $1,744     $3,162             N/A
+Free Cash Flow (Non-GAAP, $M)              $2,660     $1,872     $5,094     $1,525     $2,884             N/A
+Diluted Shares (FD, Millions)               4,340      4,317      4,298      4,261      4,195             N/A
+
+Full-Year 2026 Guidance (Updated Q3-26 vs Prior Q2-26):
+  FY2026 Revenue Guidance:          ~$51.1B (+13% YoY USD / +12% YoY CC) vs Prior $51.0B-$51.4B (Midpoint $51.2B, -0.2%)
+  FY2026 Ad Revenue Expectation:    ~$2.7B (+80% YoY) vs Prior ~$3.0B (~2x YoY)
+  FY2026 Operating Margin Guidance: 31.5% Reported (31.4% FX-Neutral at 1/1/26 rates, incl. ~30bp Q4 headcount reduction drag)
+  FY2026 Free Cash Flow Guidance:   ~$12.0B vs Prior ~$12.5B (adjusted due to expected Q4 real estate transaction closing)
+  FY2026 Cash Content Spend / Amort: ~1.1x (unchanged)
+
+================================================================================
+2. CONSOLIDATED STATEMENTS OF OPERATIONS (GAAP, In $ Thousands Except Per Share)
+================================================================================
+                                          Q3-2025       Q4-2025       Q1-2026       Q2-2026       Q3-2026       YoY%       QoQ%     9M-2025     9M-2026    9M YoY%
+Revenues                               11,510,307    12,050,762    12,249,757    12,559,938    12,874,176    +11.85%     +2.50%  33,132,274  37,683,871    +13.74%
+Cost of revenues                        6,164,250     6,522,621     5,888,238     6,036,965     6,079,016     -1.38%     +0.70%  16,752,708  18,004,219     +7.47%
+  — Content amortization (Note 5/12)    4,002,744     4,764,236     4,217,900     4,311,309     4,235,454     +5.81%     -1.76%  11,657,930  12,764,663     +9.49%
+  — Other cost of revenues (Note 12)    2,161,506     1,758,385     1,670,338     1,725,656     1,843,562    -14.71%     +6.83%   5,094,778   5,239,556     +2.84%
+Gross profit [Computed: Rev - COR]      5,346,057     5,528,141     6,361,519     6,522,973     6,795,160    +27.11%     +4.17%  16,379,566  19,679,652    +20.15%
+  Gross profit margin (%)                  46.45%        45.87%        51.93%        51.93%        52.78%     +633bp      +85bp      49.44%      52.22%     +278bp
+
+Operating expenses:
+  Sales and marketing                     786,295     1,113,376       842,217       823,838       837,051     +6.46%     +1.60%   2,187,930   2,503,106    +14.41%
+  Technology and development              853,584       890,300       959,696     1,007,675     1,033,142    +21.04%     +2.53%   2,501,090   3,000,513    +19.97%
+  General and administrative              457,931       567,802       602,609       498,850       466,367     +1.84%     -6.51%   1,320,606   1,567,826    +18.72%
+Total operating expenses [Computed]     2,097,810     2,571,478     2,404,522     2,330,363     2,336,560    +11.38%     +0.27%   6,009,626   7,071,445    +17.67%
+
+Operating income (GAAP OI)              3,248,247     2,956,663     3,956,997     4,192,610     4,458,600    +37.26%     +6.34%  10,369,940  12,608,207    +21.58%
+  Operating profit margin (OPM %)          28.22%        24.54%        32.30%        33.38%        34.63%     +641bp     +125bp      31.30%      33.46%     +216bp
+
+Other income (expense):
+  Interest expense                       (175,294)     (234,395)     (262,077)     (175,685)     (184,701)    +5.37%     +5.13%    (542,115)   (622,463)   +14.82%
+  Interest and other income (expense)      36,457        45,473     2,852,166        51,661        43,006    +17.96%    -16.75%     126,986   2,946,833 +2,220.59%
+Income before income taxes (EBT)        3,109,410     2,767,741     6,547,086     4,068,586     4,316,905    +38.83%     +6.10%   9,954,811  14,932,577    +50.00%
+  Provision for income taxes             (562,494)     (349,220)   (1,264,295)     (667,172)     (652,978)   +16.09%     -2.13%  (1,392,131) (2,584,445)   +85.65%
+  Effective tax rate (%)                   18.09%        12.62%        19.31%        16.40%        15.13%     -296bp     -127bp      13.98%      17.31%     +333bp
+
+Net income (GAAP NI)                    2,546,916     2,418,521     5,282,791     3,401,414     3,663,927    +43.86%     +7.72%   8,562,680  12,348,132    +44.21%
+  Net profit margin (%)                    22.13%        20.07%        43.13%        27.08%        28.46%     +633bp     +138bp      25.84%      32.77%     +693bp
+
+Earnings per share (Retroactively Split-Adjusted 10-for-1):
+  Basic EPS ($)                             $0.60         $0.57         $1.25         $0.81         $0.89    +48.33%     +9.88%       $2.01       $2.95    +46.77%
+  Diluted EPS ($)                           $0.59         $0.56         $1.23         $0.80         $0.87    +47.46%     +8.75%       $1.97       $2.90    +47.21%
+
+Weighted-average shares outstanding (In Thousands, Split-Adjusted):
+  Basic shares                          4,244,553     4,229,221     4,222,787     4,189,303     4,134,463     -2.59%     -1.31%   4,256,350   4,181,861     -1.75%
+  Diluted shares                        4,340,392     4,317,144     4,298,437     4,261,300     4,195,127     -3.35%     -1.55%   4,352,844   4,251,298     -2.33%
+
+================================================================================
+3. CORE EARNINGS & EBITDA BRIDGE (Rule 2 Non-Core Adjustments, In $ Thousands)
+================================================================================
+Note on Special Items Across the 5 Quarters:
+  (1) Q3-2025: Cost of revenues included an unplanned ~$619,000K ($619M) cumulative non-income tax expense in Brazil (covering 2022–Q3'25, ~80% prior years), reducing Q3-25 OPM by >500bp (~5.38pp).
+  (2) Q4-2025: Interest expense included ~$60,000K ($60M) of bridge loan financing costs related to the proposed Warner Bros. Discovery (WBD) transaction.
+  (3) Q1-2026: Interest and other income included a +$2,800,000K ($2.8B) termination fee paid by Paramount Skydance (PSKY) on behalf of WBD upon termination of the WBD merger agreement on Feb 27, 2026; Interest expense included ~$85,000K ($85M) of accelerated debt issuance cost amortization from terminating WBD financing commitments (Net pre-tax non-operating gain = +$2,715,000K; after ~21.5% tax ≈ +$2,131,000K or +$0.50/share).
+  (4) Q3-2026: Clean quarter with no material one-off items; Interest and other income of +$43,006K consists of +$70,000K interest income offset by ~$(27,000)K net FX/derivative losses.
+
+                                          Q3-2025       Q4-2025       Q1-2026       Q2-2026       Q3-2026       YoY%       QoQ%
+GAAP Net Income                         2,546,916     2,418,521     5,282,791     3,401,414     3,663,927    +43.86%     +7.72%
+  Less: WBD termination fee net of bridge  —            47,000    (2,131,000)            —             —        N/A        N/A
+Core Operating Net Income (Ex-WBD)      2,546,916     2,465,521     3,151,791     3,401,414     3,663,927    +43.86%     +7.72%
+  + Brazil prior-period tax (Q3'25)*      507,000             —             —             —             —        N/A        N/A
+Normalized Net Income (Ex-WBD & Brazil) 3,053,916     2,465,521     3,151,791     3,401,414     3,663,927    +19.97%     +7.72%
+
+GAAP Diluted EPS ($)                        $0.59         $0.56         $1.23         $0.80         $0.87    +47.46%     +8.75%
+Core Diluted EPS (Ex-WBD) ($)               $0.59         $0.57         $0.73         $0.80         $0.87    +47.46%     +8.75%
+Normalized Diluted EPS (Ex-WBD & Brazil)    $0.70         $0.57         $0.73         $0.80         $0.87    +24.29%     +8.75%
+
+EBITDA Metrics:
+  Operating Income (GAAP)               3,248,247     2,956,663     3,956,997     4,192,610     4,458,600    +37.26%     +6.34%
+  + D&A of PP&E and Intangibles            87,326        85,983        98,575       100,530       107,100    +22.64%     +6.54%
+  Operating EBITDA (Ex-Content Amort)   3,335,573     3,042,646     4,055,572     4,293,140     4,565,700    +36.88%     +6.35%
+  Operating EBITDA Margin (%)              28.98%        25.25%        33.11%        34.18%        35.46%     +648bp     +128bp
+  + Stock-based compensation (SBC)         80,986       134,624       140,405       131,312       133,723    +65.12%     +1.84%
+  Adjusted Operating EBITDA (Ex-SBC)    3,416,559     3,177,270     4,195,977     4,424,452     4,699,423    +37.55%     +6.21%
+  + Amortization of content assets      4,002,744     4,764,236     4,217,900     4,311,309     4,235,454     +5.81%     -1.76%
+  Total Gross EBITDA (Incl Content Am,exSBC)7,338,317 7,806,882     8,273,472     8,604,449     8,801,154    +19.93%     +2.29%
+  FMP Reported EBITDA (Incl Other Inc)  7,374,774     7,852,355    11,125,638     8,656,110     8,844,160    +19.92%     +2.17%
+
+================================================================================
+4. REGIONAL REVENUE BREAKDOWN & CONSTANT CURRENCY (CC) RECONCILIATION
+================================================================================
+(In $ Thousands, Except Percentages)      Q3-2025       Q4-2025       Q1-2026       Q2-2026       Q3-2026    QoQ%(USD)    9M-2025     9M-2026
+UCAN (United States & Canada):
+  Revenue (USD As Reported)             5,071,781     5,339,270     5,245,298     5,431,667     5,628,215     +3.62%  14,617,882  16,305,180
+  YoY % Growth (USD As Reported)             +17%          +18%          +14%          +10%          +11%                    +15%        +12%
+  YoY % Growth (Exact USD Computed)       +17.33%       +18.20%       +13.61%       +10.20%       +10.97%                 +14.54%     +11.54%
+  YoY % Growth (F/X Neutral / CC)            +17%          +18%          +14%          +10%          +11%                    +15%        +12%
+  % of Total Revenue                       44.06%        44.31%        42.82%        43.25%        43.72%                  44.12%      43.27%
+
+EMEA (Europe, Middle East, and Africa):
+  Revenue (USD As Reported)             3,699,052     3,872,743     3,998,419     4,033,515     4,106,572     +1.81%  10,641,903  12,138,506
+  YoY % Growth (USD As Reported)             +18%          +18%          +17%          +14%          +11%                    +17%        +14%
+  YoY % Growth (Exact USD Computed)       +18.05%       +17.80%       +17.44%       +14.00%       +11.02%                 +16.95%     +14.06%
+  YoY % Growth (F/X Neutral / CC)            +15%          +15%          +12%          +11%           +9%                    +15%        +10%
+  % of Total Revenue                       32.14%        32.14%        32.64%        32.11%        31.90%                  32.12%      32.21%
+
+LATAM (Latin America):
+  Revenue (USD As Reported)             1,370,913     1,417,939     1,497,058     1,584,290     1,602,603     +1.16%   3,939,582   4,683,951
+  YoY % Growth (USD As Reported)             +10%          +15%          +19%          +21%          +17%                     +9%        +19%
+  YoY % Growth (Exact USD Computed)       +10.48%       +15.30%       +18.63%       +21.24%       +16.90%                  +9.13%     +18.89%
+  YoY % Growth (F/X Neutral / CC)            +20%          +20%          +18%          +16%          +12%                    +23%        +15%
+  % of Total Revenue                       11.91%        11.77%        12.22%        12.61%        12.45%                  11.89%      12.43%
+
+APAC (Asia-Pacific):
+  Revenue (USD As Reported)             1,368,561     1,420,810     1,508,982     1,510,466     1,536,786     +1.74%   3,932,907   4,556,234
+  YoY % Growth (USD As Reported)             +21%          +17%          +20%          +16%          +12%                    +23%        +16%
+  YoY % Growth (Exact USD Computed)       +21.34%       +17.22%       +19.85%       +15.72%       +12.29%                 +22.80%     +15.85%
+  YoY % Growth (F/X Neutral / CC)            +20%          +19%          +19%          +18%          +15%                    +23%        +17%
+  % of Total Revenue                       11.89%        11.79%        12.32%        12.03%        11.94%                  11.87%      12.09%
+
+TOTAL CONSOLIDATED REVENUES:
+  Revenue (USD As Reported)            11,510,307    12,050,762    12,249,757    12,559,938    12,874,176     +2.50%  33,132,274  37,683,871
+  YoY % Growth (USD As Reported)       17.2% (17%)   17.6% (18%)   16.2% (16%)   13.4% (13%)   11.8% (12%)                   +15%        +14%
+  YoY % Growth (F/X Neutral / CC)            +17%          +17%          +14%          +12%          +11%                    +16%        +12%
+
+Q3-2026 Constant Currency (Non-GAAP) Reconciliation Detail (In $ Thousands):
+  Region     Q3-26 Reported   CC Adjustment   Hedging (Gains)/Losses   Q3-26 CC Revenue   Q3-25 Ex-Hedge   Reported YoY%   CC YoY%
+  UCAN           $5,628,215          $7,492                  $(7,928)        $5,627,779       $5,069,585             11%       11%
+  EMEA            4,106,572          22,863                   17,038          4,146,473        3,812,632             11%        9%
+  LATAM           1,602,603         (53,448)                  12,849          1,562,004        1,397,213             17%       12%
+  APAC            1,536,786          50,803                  (21,246)         1,566,343        1,360,242             12%       15%
+  Total         $12,874,176         $27,710                     $713        $12,902,599      $11,639,672             12%       11%
+
+================================================================================
+5. CONSOLIDATED BALANCE SHEETS (5-Quarter Trend, In $ Thousands)
+================================================================================
+                                        30-Sep-25     31-Dec-25     31-Mar-26     30-Jun-26     30-Sep-26       YoY%       QoQ%
+ASSETS
+Current assets:
+  Cash and cash equivalents             9,287,287     9,033,681    12,259,772     9,099,232     8,194,275    -11.77%     -9.95%
+  Short-term investments                   37,105        28,678        28,678        28,678        28,678    -22.71%      0.00%
+  Other current assets                  3,638,543     3,957,832     4,782,532     4,725,393     4,999,384    +37.40%     +5.80%
+    — Trade receivables (10-Q Note 5)   1,688,793     2,031,476     2,003,720     2,003,958     2,060,374    +22.00%     +2.82%
+    — Prepaid expenses (10-Q Note 5)      467,553       498,054       601,821       584,525       593,552    +26.95%     +1.54%
+    — Other current (tax deposits/deriv)1,482,197     1,428,302     2,176,991     2,136,910     2,345,458    +58.24%     +9.76%
+  Total current assets                 12,962,935    13,020,191    17,070,982    13,853,303    13,222,337     +2.00%     -4.55%
+
+Non-current assets:
+  Content assets, net                  32,639,879    32,778,392    33,376,295    33,837,573    34,605,477     +6.02%     +2.27%
+    — Licensed content, net (Note 5)          N/A    12,138,578           N/A           N/A    12,508,405        N/A        N/A
+    — Produced content, net (Note 5)          N/A    20,639,814           N/A           N/A    22,097,072        N/A        N/A
+      (Released $10,369,622; In prod $10,905,673; Dev/pre-prod $821,777 at Q3-26)
+  Property and equipment, net           1,837,889     2,004,350     2,147,829     2,398,848     2,560,619    +39.32%     +6.74%
+  Other non-current assets              7,494,132     7,794,060     8,420,808     8,360,717     8,293,521    +10.67%     -0.80%
+    (Incl Operating lease ROU assets $1,969,057, DTAs, Goodwill/Intangibles from acquisitions, Derivative assets)
+  Total assets                         54,934,835    55,596,993    61,015,914    58,450,441    58,681,954     +6.82%     +0.40%
+
+LIABILITIES AND STOCKHOLDERS' EQUITY
+Current liabilities:
+  Current content liabilities           4,102,640     4,084,854     4,052,278     3,866,522     3,885,069     -5.30%     +0.48%
+  Accounts payable                        793,233       900,612       894,681       814,551       860,098     +8.43%     +5.59%
+  Accrued expenses and other liab.      3,111,311     3,220,869     4,441,986     3,172,611     3,301,264     +6.11%     +4.06%
+  Deferred revenue                      1,724,675     1,775,730     1,743,448     1,797,456     1,779,633     +3.19%     -0.99%
+  Short-term debt                               —       998,865       999,185     2,483,758     2,474,796        N/A     -0.36%
+  Total current liabilities             9,731,859    10,980,930    12,131,578    12,134,898    12,300,860    +26.40%     +1.37%
+
+Non-current liabilities:
+  Non-current content liabilities       1,591,973     1,579,476     1,626,498     1,625,600     1,723,034     +8.23%     +5.99%
+  Long-term debt                       14,463,020    13,463,971    13,361,331    11,825,548    12,657,598    -12.48%     +7.04%
+  Other non-current liabilities         3,193,948     2,957,128     2,770,108     2,712,343     2,714,209    -15.02%     +0.07%
+  Total liabilities                    28,980,800    28,981,505    29,889,515    28,298,389    29,395,701     +1.43%     +3.88%
+
+Stockholders' equity:
+  Common stock                          7,080,325     7,286,410     7,478,495     7,670,503     7,898,264    +11.55%     +2.97%
+  Treasury stock at cost              (20,270,631)  (22,372,658)  (23,681,974)  (28,387,657)  (33,232,809)   +63.95%    +17.07%
+  Accumulated other comp. loss           (719,256)     (580,382)     (235,031)      (97,117)       (9,452)   -98.69%    -90.27%
+  Retained earnings                    39,863,597    42,282,118    47,564,909    50,966,323    54,630,250    +37.04%     +7.19%
+  Total stockholders' equity           25,954,035    26,615,488    31,126,399    30,152,052    29,286,253    +12.84%     -2.87%
+Total liabilities & stockholders' eq.  54,934,835    55,596,993    61,015,914    58,450,441    58,681,954     +6.82%     +0.40%
+
+SUPPLEMENTAL BALANCE SHEET & OFF-BALANCE-SHEET ITEMS:
+  Total Carrying Debt (ST + LT)        14,463,020    14,462,836    14,360,516    14,309,306    15,132,394     +4.63%     +5.75%
+  Gross Debt (Incl OID & Hedge Adj)    14,522,500    14,518,975    14,412,990    14,372,100    15,336,803     +5.61%     +6.71%
+  Total Cash + Short-Term Investments   9,324,392     9,062,359    12,288,450     9,127,910     8,222,953    -11.81%     -9.91%
+  Net Debt (Carrying Debt - Cash&ST)    5,138,628     5,400,477     2,072,066     5,181,396     6,909,441    +34.46%    +33.35%
+  Non-GAAP Net Debt (8-K Reported)      5,198,108     5,456,616     2,124,540     5,244,190     7,113,850    +36.85%    +35.65%
+  Total Streaming Content Obligations  20,940,900    24,039,228    24,139,431    25,106,705    25,222,800    +20.45%     +0.46%
+    — On-BS Content Liabilities         5,694,613     5,664,330     5,678,776     5,492,122     5,608,103     -1.52%     +2.11%
+    — Off-BS Unrecognized Content Oblig15,246,287    18,374,898    18,460,655    19,614,583    19,614,697    +28.65%     +0.00%
+
+================================================================================
+6. CONSOLIDATED STATEMENTS OF CASH FLOWS (5-Quarter Trend, In $ Thousands)
+================================================================================
+                                          Q3-2025       Q4-2025       Q1-2026       Q2-2026       Q3-2026       YoY%       QoQ%     9M-2025     9M-2026
+OPERATING ACTIVITIES:
+  Net income                            2,546,916     2,418,521     5,282,791     3,401,414     3,663,927    +43.86%     +7.72%   8,562,680  12,348,132
+  Adjustments to reconcile NI to OCF:
+    Additions to content assets        (4,653,935)   (5,057,212)   (4,846,917)   (4,927,523)   (5,159,790)   +10.87%     +4.71% (12,039,405)(14,934,230)
+    Change in content liabilities          24,262        (9,795)       45,216      (181,794)       93,508   +285.41%        N/M    (601,043)    (43,070)
+    Amortization of content assets      4,002,744     4,764,236     4,217,900     4,311,309     4,235,454     +5.81%     -1.76%  11,657,930  12,764,663
+      — Licensed content amort (Note 5) 2,253,603           N/A           N/A           N/A     2,271,145     +0.78%        N/A   6,262,335   6,817,921
+      — Produced content amort (Note 5) 1,749,141           N/A           N/A           N/A     1,964,309    +12.30%        N/A   5,395,595   5,946,742
+    D&A of PP&E and intangibles            87,326        85,983        98,575       100,530       107,100    +22.64%     +6.54%     247,406     306,205
+    Stock-based compensation expense       80,986       134,624       140,405       131,312       133,723    +65.12%     +1.84%     233,825     405,440
+    FX remeasurement loss (gain) on debt   (1,707)       (9,730)      (10,110)       (8,813)       (9,162)  +436.73%     +3.96%      82,078     (28,085)
+    Other non-cash items                  142,293       200,289       198,227       141,356       119,748    -15.84%    -15.29%     377,162     459,331
+    Deferred income taxes                  20,539      (162,912)       58,819        81,260       182,054   +786.38%   +124.04%    (279,144)    322,133
+  Changes in operating assets and liabilities:
+    Other current assets                 (169,597)     (313,014)     (704,640)      111,713      (136,415)   -19.57%        N/M    (477,647)   (729,342)
+    Accounts payable                      139,451       117,890           154      (157,397)       46,211    -66.86%        N/M    (125,929)   (111,032)
+    Accrued expenses and other liab.      707,151       134,889     1,295,904    (1,249,793)       85,509    -87.91%        N/M     746,329     131,620
+    Deferred revenue                       (3,686)       51,055       (32,282)       54,008       (17,823)  +383.53%        N/M     203,862       3,903
+    Other non-current assets and liab.    (97,569)     (243,182)     (453,837)      (63,770)     (181,765)   +86.29%   +185.03%    (550,473)   (699,372)
+  Net cash provided by operating act.   2,825,174     2,111,642     5,290,205     1,743,812     3,162,279    +11.93%    +81.34%   8,037,631  10,196,296
+
+INVESTING ACTIVITIES:
+  Purchases of property & equipment      (164,719)     (239,335)     (196,130)     (218,644)     (278,766)   +69.24%    +27.50%    (448,885)   (693,540)
+  Acquisitions                                  —       (17,194)     (585,744)            —             —        N/A        N/A           —    (585,744)
+  Purchases of investments                 (3,850)       (8,450)            —             —       (52,545)+1,264.81%        N/A    (161,515)    (52,545)
+  Proceeds from maturities/sales of inv   176,250         8,450             —             —             —   -100.00%        N/A   1,908,617           —
+  Other investing activities               36,190             —             —             —             —   -100.00%        N/A           —           —
+  Net cash provided by (used in) inv.      43,871      (256,529)     (781,874)     (218,644)     (331,311)       N/M    +51.53%   1,298,217  (1,331,829)
+
+FINANCING ACTIVITIES:
+  Proceeds from issuance of debt                —             —             —             —       992,550        N/A        N/A           —     992,550
+  Repayments of debt                            —             —             —             —             —        N/A        N/A  (1,833,450)          —
+  Proceeds from issuance of common stk     70,215        76,082        49,310        59,980        74,674     +6.35%    +24.50%     590,883     183,964
+  Repurchases of common stock          (1,856,885)   (2,079,559)   (1,270,588)   (4,714,403)   (4,796,725)  +158.32%     +1.75%  (7,047,608)(10,781,716)
+  Taxes paid on net share settlement       (6,196)       (5,985)      (29,230)       (6,631)       (5,165)   -16.64%    -22.11%     (40,180)    (41,026)
+  Other financing activities               55,837       (67,948)       19,694        (8,573)      (20,306)       N/M   +136.86%      62,142      (9,185)
+  Net cash used in financing act.      (1,737,029)   (2,077,410)   (1,230,814)   (4,669,627)   (3,754,972)  +116.17%    -19.59%  (8,268,213) (9,655,413)
+
+Effect of FX on cash & restricted cash    (21,721)      (29,377)      (49,838)      (19,628)       18,995        N/M        N/M     415,896     (50,471)
+Net change in cash & restricted cash    1,110,295      (251,674)    3,227,679    (3,164,087)     (905,009)       N/M    -71.40%   1,483,531    (841,417)
+Cash & restricted cash, beginning       8,180,573     9,290,868     9,039,194    12,266,873     9,102,786    +11.27%    -25.79%   7,807,337   9,039,194
+Cash & restricted cash, ending          9,290,868     9,039,194    12,266,873     9,102,786     8,197,777    -11.77%     -9.94%   9,290,868   8,197,777
+
+NON-GAAP FREE CASH FLOW & CONTENT SPEND METRICS (In $ Thousands):
+  Operating Cash Flow (CFO / OCF)       2,825,174     2,111,642     5,290,205     1,743,812     3,162,279    +11.93%    +81.34%   8,037,631  10,196,296
+  Less: Purchases of PP&E (CapEx)        (164,719)     (239,335)     (196,130)     (218,644)     (278,766)   +69.24%    +27.50%    (448,885)   (693,540)
+  Non-GAAP Free Cash Flow (FCF)         2,660,455     1,872,307     5,094,075     1,525,168     2,883,513     +8.38%    +89.06%   7,588,746   9,502,756
+  SBC-Adjusted FCF (= FCF - SBC)        2,579,469     1,737,683     4,953,670     1,393,856     2,749,790     +6.60%    +97.28%   7,354,921   9,097,316
+
+  Cash Content Spend (= Add - ChgLiab)  4,629,673     5,067,007     4,801,701     5,109,317     5,066,282     +9.43%     -0.84%  12,640,448  14,977,300
+  Content Amortization                  4,002,744     4,764,236     4,217,900     4,311,309     4,235,454     +5.81%     -1.76%  11,657,930  12,764,663
+  Cash Content Spend / Amortization         1.16x         1.06x         1.14x         1.19x         1.20x     +0.04x     +0.01x       1.08x       1.17x
+  Content Additions / Amortization          1.16x         1.06x         1.15x         1.14x         1.22x     +0.06x     +0.08x       1.03x       1.17x
+  Net Cash Content Deficit (Amort-Cash)  (626,929)     (302,771)     (583,801)     (798,008)     (830,828)   +32.52%     +4.11%    (982,518) (2,212,637)
+
+================================================================================
+7. TRAILING TWELVE MONTHS (TTM) SUMMARY & KEY RATIOS (In $ Thousands)
+================================================================================
+                                       TTM Q3-25     TTM Q4-25     TTM Q1-26     TTM Q2-26     TTM Q3-26    YoY% (Q3-26 vs Q3-25)
+TTM Revenues                           43,378,787    45,183,036    46,889,992    48,370,764    49,734,633    +14.65% (Prior YoY +15.41%)
+TTM Cost of Revenues                   22,520,072    23,275,329    23,900,420    24,612,074    24,526,840     +8.91%
+TTM Gross Profit                       20,858,715    21,907,707    22,989,572    23,758,690    25,207,793    +20.85% (TTM GPM: 50.68%)
+TTM Operating Income (GAAP OI)         12,642,706    13,326,603    13,936,601    14,354,517    15,564,870    +23.11% (TTM OPM: 31.30%)
+TTM Net Income (GAAP NI)               10,431,287    10,981,201    13,373,641    13,649,642    14,766,653    +41.56% (TTM NM: 29.69%)
+TTM Core Net Income (Ex-WBD Q1/Q4)     10,431,287    11,028,201    11,242,641    11,518,642    12,635,653    +21.13% (Core NM: 25.41%)
+TTM Diluted EPS (GAAP, $)                   $2.40         $2.53         $3.10         $3.18         $3.46    +44.17%
+TTM Core Diluted EPS (Ex-WBD, $)            $2.40         $2.54         $2.60         $2.68         $2.96    +23.33%
+TTM Operating Cash Flow (OCF)           9,574,525    10,149,273    12,650,279    11,970,833    12,307,938    +28.55%
+TTM Purchases of PP&E (CapEx)            (607,559)     (688,220)     (756,073)     (818,828)     (932,875)   +53.54% (Prior YoY +67.60%)
+TTM Non-GAAP Free Cash Flow (FCF)       8,966,966     9,461,053    11,894,206    11,152,005    11,375,063    +26.86% (TTM FCF Margin: 22.87%)
+TTM Stock-Based Compensation (SBC)        295,652       368,449       436,877       487,327       540,064    +82.67%
+TTM SBC-Adjusted FCF                    8,671,314     9,092,604    11,457,329    10,664,678    10,834,999    +24.95%
+TTM Content Cash Spend                 16,999,985    17,707,455    18,548,246    19,607,698    20,044,307    +17.91%
+TTM Content Amortization               15,819,431    16,422,166    16,816,954    17,296,189    17,528,899    +10.81%
+TTM Cash Content Spend / Amortization       1.07x         1.08x         1.10x         1.13x         1.14x     +0.07x
+TTM D&A of PP&E and Intangibles           326,945       333,389       351,897       372,414       392,188    +19.96%
+TTM Operating EBITDA (OI + PPE D&A)    12,969,651    13,659,992    14,288,498    14,726,931    15,957,058    +23.03%
+TTM Total Gross EBITDA (OI + All D&A)  28,789,082    30,082,158    31,105,452    32,023,120    33,485,957    +16.31%
+TTM Interest Expense                      734,718       776,510       854,415       847,451       856,858    +16.62%
+TTM Share Repurchases                   8,011,356     9,127,167     6,861,359     9,921,435    12,861,275    +60.54%
+
+================================================================================
+8. 10-Q FOOTNOTE DISCLOSURES (P0-P3 RISK & COMMITMENT SCAN, As of Sep 30, 2026)
+================================================================================
+A. Note 7 — Debt & Maturity Schedule (Senior Unsecured Notes, In $ Millions):
+   Tranche                       Coupon    Currency    Par($M)   Maturity    FairValue($M)  Notes
+   4.375% Senior Notes           4.375%         USD     $1,000   Nov 2026           $1,000  Current (Repaid/Refinanced Q4'26)
+   3.625% Senior Notes           3.625%   EUR 1,300      1,476   May 2027            1,480  Current (Due <12M)
+   4.875% Senior Notes           4.875%         USD      1,600   Apr 2028            1,595  Long-term
+   5.875% Senior Notes           5.875%         USD      1,900   Nov 2028            1,926  Long-term
+   4.625% Senior Notes           4.625%   EUR 1,100      1,249   May 2029            1,275  Long-term
+   6.375% Senior Notes           6.375%         USD        800   May 2029              820  Long-term
+   3.875% Senior Notes           3.875%   EUR 1,200      1,363   Nov 2029            1,361  Long-term
+   5.375% Senior Notes           5.375%         USD        900   Nov 2029              900  Long-term
+   3.625% Senior Notes           3.625%   EUR 1,100      1,249   Jun 2030            1,235  Long-term
+   4.875% Senior Notes           4.875%         USD      1,000   Jun 2030              978  Long-term
+   4.900% Senior Notes           4.900%         USD      1,000   Aug 2034              942  SOFR Fair Value Hedge
+   5.250% Senior Notes (New Q3)  5.250%         USD      1,000   Aug 2036              946  Issued Jul 2026; SOFR Hedge
+   5.400% Senior Notes           5.400%         USD        800   Aug 2054              700  SOFR Fair Value Hedge
+   ---------------------------------------------------------------------------------------------------------
+   Total Principal at Par                              $15,337                     $15,158
+   Less: Unamortized Issuance Costs & Discounts            (59)
+   Less: Fair Value Hedging Adjustments (SOFR Swaps)      (145)
+   Total Carrying Debt on Balance Sheet                $15,132 ($2,475M Short-term + $12,658M Long-term)
+
+   Undrawn Credit Facilities:
+   - $3.0B Unsecured Revolving Credit Facility (matures Apr 12, 2029; Covenant: Consolidated EBITDA / Interest Expense >= 3.0x; in compliance; $0 drawn)
+   - $3.0B Commercial Paper Program ($0 drawn)
+   - Interest Rate Swaps: $2.4B notional converting fixed-rate debt (portions of 2034, 2036, 2054 Notes) to floating SOFR.
+
+B. Note 9 & MD&A — Contractual Obligations & Content Commitments (In $ Thousands):
+   Payment Timing of Total Streaming Content Obligations:
+                                      As of Sep 30, 2026    As of Dec 31, 2025    Change ($)    Change (%)
+   Less than 1 year                          $11,776,580           $11,528,030     +$248,550        +2.16%
+   Due 1 to 3 years                            9,895,575             8,376,160   +$1,519,415       +18.14%
+   Due 3 to 5 years                            3,027,909             3,041,538      -$13,629        -0.45%
+   Due after 5 years                             522,736             1,093,500     -$570,764       -52.20%
+   Total Content Obligations                 $25,222,800           $24,039,228   +$1,183,572        +4.92%
+   (Plus estimated $1.0B-$4.0B of unknown future output/series obligations over next 3 years not included in table)
+
+   Total Material Cash Requirements Summary (As of Sep 30, 2026, In $ Thousands):
+   Category                           Total       Next 12 Months     Beyond 12 Months
+   Content obligations          $25,222,800          $11,776,580          $13,446,220
+   Debt (Principal + Interest)   19,026,875            3,193,514           15,833,361
+   Operating lease obligations    2,618,583              504,573            2,114,010
+   Total Contractual Oblig.     $46,868,258          $15,474,667          $31,393,591
+
+C. Note 10 & Part II Item 2 — Share Repurchases & Equity Dilution:
+   - Q3-2026 Repurchases: 63,917,979 shares for $4,796,725K (~$4.80B, avg price ~$75.04/sh: Jul 21.80M @ $72.45, Aug 20.89M @ $77.00, Sep 21.23M @ $75.79).
+   - 9M-2026 Repurchases: 130,349,765 shares for $10,781,716K (~$10.78B, avg price ~$82.71/sh).
+   - Remaining Authorization: $22,323,393K (~$22.32B) as of Sep 30, 2026 (following $25B authorization increase in April 2026).
+   - Stock Options Vested & Exercisable: 120,175,117 shares (weighted-avg exercise price $41.24/sh); Unvested RSUs/PSUs: 1,867,761 shares (grant-date fair value $98.66/sh).
+
+================================================================================
+9. KEY COMPUTED FINANCIAL RATIOS (Q3-2026)
+================================================================================
+Gross Profit Margin (GAAP)                  52.78%  (vs Q2-26: 51.93%, Q3-25: 46.45% [+633bp YoY])
+Operating Profit Margin (GAAP OPM)          34.63%  (vs Q2-26: 33.38%, Q3-25: 28.22% [+641bp YoY])
+Net Profit Margin (GAAP)                    28.46%  (vs Q2-26: 27.08%, Q3-25: 22.13% [+633bp YoY])
+Operating EBITDA Margin (Ex-Content Amort)  35.46%  (vs Q2-26: 34.18%, Q3-25: 28.98% [+648bp YoY])
+Total Gross EBITDA Margin (Incl Content Am) 68.36%  (vs Q2-26: 68.51%, Q3-25: 63.75% [+461bp YoY])
+Sales & Marketing % of Revenue               6.50%  (vs Q2-26: 6.56%,  Q3-25: 6.83%)
+Tech & Development (R&D) % of Revenue        8.02%  (vs Q2-26: 8.02%,  Q3-25: 7.42%)
+General & Administrative % of Revenue        3.62%  (vs Q2-26: 3.97%,  Q3-25: 3.98%)
+SBC % of Revenue                             1.04%  (vs Q2-26: 1.05%,  Q3-25: 0.70%)
+SBC % of FCF                                 4.64%  ($133.7M / $2,883.5M; TTM: $540.1M / $11,375.1M = 4.75%)
+Operating Leverage Multiple (YoY)            3.14x  (OI YoY +37.26% / Rev YoY +11.85%; Ex-Brazil Q3'25 tax = 1.38x)
+CFO / GAAP Net Income                        0.86x  (Q3-26: $3,162.3M / $3,663.9M; TTM Ex-WBD = 0.96x)
+Trade Receivables / Quarterly Revenue       16.00%  ($2,060.4M / $12,874.2M; DSO = 14.4 days vs Q3-25 13.2 days)
+OCF / CapEx                                 11.34x  (Q3-26: $3,162.3M / $278.8M; TTM: $12,307.9M / $932.9M = 13.19x)
+CapEx / Revenue                              2.17%  (Q3-26: $278.8M / $12,874.2M; TTM: 1.88%)
+CapEx / PP&E D&A                             2.60x  (Q3-26: $278.8M / $107.1M; TTM: $932.9M / $392.2M = 2.38x)
+Invested Capital (Equity + Debt - Cash)   $36,224M  ($29,286.3M + $15,132.4M - $8,194.3M; vs Q3-25 $31,129.8M)
+ROIC (Q3 Annualized NOPAT / Ending IC)      41.79%  (Annualized NOPAT $15,137.4M / $36,224.4M; vs Q3-25 34.19%)
+ROIC (TTM NOPAT / Ending IC)                36.45%  (TTM NOPAT $13,204.6M / $36,224.4M)
+Incremental ROIC (YoY Annualized NOPAT/IC)  88.24%  (+$4,493.5M Delta NOPAT / +$5,094.6M Delta IC)
+Total Debt / Stockholders' Equity            0.52x  ($15,132.4M / $29,286.3M)
+Total Debt / TTM Operating EBITDA            0.95x  ($15,132.4M / $15,957.1M; vs Total Gross EBITDA: 0.45x)
+Operating EBITDA / Interest Expense         24.72x  (Q3: $4,565.7M / $184.7M; Total Gross EBITDA Coverage: 47.65x)
+Net Share Dilution Rate (YoY Diluted)       -3.35%  (4,195.1M vs 4,340.4M; QoQ -1.55% = -6.21% Annualized)
+================================================================================
