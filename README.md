@@ -4,11 +4,11 @@
 
 本仓库归档美股核心标的 SEC 官方财报原件（`10-K` / `10-Q` / `8-K` / `20-F` / `6-K` / `S-1`）、财报电话会议纪要（`EarningsCallTranscript`）及标准化财务三表提取底稿（已自动过滤本地 `log/` 分析记录）。
 
-## 📌 全量链接总表（4,319+ 文件逐一配备独立渲染链接与下载直链）
+## 📌 全量链接总表（4,320+ 文件逐一配备独立渲染链接与下载直链）
 
 - **覆盖股票数**：`129` 只
-- **归档文件总数**：`4,319` 个
-- **原始文件总容量**：`6.25 GB`
+- **归档文件总数**：`4,320` 个
+- **原始文件总容量**：`6.26 GB`
 - **🌐 在线网页阅读门户**：[https://hiw0rld.github.io/Fiscal_SEC_Report/](https://hiw0rld.github.io/Fiscal_SEC_Report/)
 - **📥 全量文件渲染与下载链接总表 (CSV, 支持 Excel/Pandas)**：[🔗 点击获取 `download_catalog.csv`](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/download_catalog.csv)
 - **🗂️ 全量机器可读元数据清单 (JSON)**：[🔗 点击获取 `manifest.json`](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/manifest.json)
@@ -41,7 +41,7 @@
 | **AIG** | 20 | 88.45 MB | 10-K, 10-Q, 8-K_EarningsPress | [🌐 在线阅读 AIG](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AIG) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/AIG) |
 | **ALLE** | 20 | 18.41 MB | 10-K, 10-Q, 8-K_EarningsPress | [🌐 在线阅读 ALLE](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=ALLE) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/ALLE) |
 | **AMAT** | 114 | 120.29 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript | [🌐 在线阅读 AMAT](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AMAT) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/AMAT) |
-| **AMD** | 109 | 69.80 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript | [🌐 在线阅读 AMD](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AMD) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/AMD) |
+| **AMD** | 110 | 71.20 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript | [🌐 在线阅读 AMD](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AMD) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/AMD) |
 | **AMP** | 20 | 82.34 MB | 10-K, 10-Q, 8-K_EarningsPress | [🌐 在线阅读 AMP](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AMP) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/AMP) |
 | **AMZN** | 52 | 56.40 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript | [🌐 在线阅读 AMZN](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AMZN) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/AMZN) |
 | **ASML** | 167 | 183.56 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript | [🌐 在线阅读 ASML](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=ASML) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/ASML) |

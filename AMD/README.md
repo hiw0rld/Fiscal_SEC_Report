@@ -1,6 +1,6 @@
 # AMD — SEC 财报在线渲染与下载索引
 
-[⬅️ 返回仓库首页](../README.md) ｜ [🌐 在阅读中心检索 AMD](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AMD) ｜ **文件总数**：`109` ｜ **总大小**：`69.80 MB`
+[⬅️ 返回仓库首页](../README.md) ｜ [🌐 在阅读中心检索 AMD](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AMD) ｜ **文件总数**：`110` ｜ **总大小**：`71.20 MB`
 
 > **提示**：GitHub 代码页默认以纯文本显示 `.htm` 源码；请点击下方 **🌐 网页阅读** 直接渲染完整财报网页，或点击 **⬇️ 下载文件** 保存至本地。
 
@@ -18,10 +18,11 @@
 | `2018_FY` | `10-K_2018_FY_ReleaseDate_2019-02-08.htm` | 2.53 MB | [🌐 网页阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-K/2018_FY/10-K_2018_FY_ReleaseDate_2019-02-08.htm) · [⬇️ 下载文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-K/2018_FY/10-K_2018_FY_ReleaseDate_2019-02-08.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AMD/10-K/2018_FY/10-K_2018_FY_ReleaseDate_2019-02-08.htm) · [📄 源码](https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AMD/10-K/2018_FY/10-K_2018_FY_ReleaseDate_2019-02-08.htm) |
 | `2017_FY` | `10-K_2017_FY_ReleaseDate_2018-02-27.htm` | 2.68 MB | [🌐 网页阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-K/2017_FY/10-K_2017_FY_ReleaseDate_2018-02-27.htm) · [⬇️ 下载文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-K/2017_FY/10-K_2017_FY_ReleaseDate_2018-02-27.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AMD/10-K/2017_FY/10-K_2017_FY_ReleaseDate_2018-02-27.htm) · [📄 源码](https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AMD/10-K/2017_FY/10-K_2017_FY_ReleaseDate_2018-02-27.htm) |
 
-## 📁 10-Q (26)
+## 📁 10-Q (27)
 
 | 财年/期间 | 文件名 | 大小 | 在线渲染与下载链接 |
 | :--- | :--- | :---: | :--- |
+| `2026_Q3` | `10-Q_2026_Q3_ReleaseDate_2026-11-04.htm` | 1.40 MB | [🌐 网页阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-Q/2026_Q3/10-Q_2026_Q3_ReleaseDate_2026-11-04.htm) · [⬇️ 下载文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-Q/2026_Q3/10-Q_2026_Q3_ReleaseDate_2026-11-04.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AMD/10-Q/2026_Q3/10-Q_2026_Q3_ReleaseDate_2026-11-04.htm) · [📄 源码](https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AMD/10-Q/2026_Q3/10-Q_2026_Q3_ReleaseDate_2026-11-04.htm) |
 | `2026_Q2` | `10-Q_2026_Q2_ReleaseDate_2026-08-05.htm` | 1.29 MB | [🌐 网页阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-Q/2026_Q2/10-Q_2026_Q2_ReleaseDate_2026-08-05.htm) · [⬇️ 下载文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-Q/2026_Q2/10-Q_2026_Q2_ReleaseDate_2026-08-05.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AMD/10-Q/2026_Q2/10-Q_2026_Q2_ReleaseDate_2026-08-05.htm) · [📄 源码](https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AMD/10-Q/2026_Q2/10-Q_2026_Q2_ReleaseDate_2026-08-05.htm) |
 | `2026_Q1` | `10-Q_2026_Q1_ReleaseDate_2026-05-06.htm` | 1.09 MB | [🌐 网页阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-Q/2026_Q1/10-Q_2026_Q1_ReleaseDate_2026-05-06.htm) · [⬇️ 下载文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-Q/2026_Q1/10-Q_2026_Q1_ReleaseDate_2026-05-06.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AMD/10-Q/2026_Q1/10-Q_2026_Q1_ReleaseDate_2026-05-06.htm) · [📄 源码](https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AMD/10-Q/2026_Q1/10-Q_2026_Q1_ReleaseDate_2026-05-06.htm) |
 | `2025_Q3` | `10-Q_2025_Q3_ReleaseDate_2025-11-05.htm` | 1.31 MB | [🌐 网页阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-Q/2025_Q3/10-Q_2025_Q3_ReleaseDate_2025-11-05.htm) · [⬇️ 下载文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-Q/2025_Q3/10-Q_2025_Q3_ReleaseDate_2025-11-05.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AMD/10-Q/2025_Q3/10-Q_2025_Q3_ReleaseDate_2025-11-05.htm) · [📄 源码](https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AMD/10-Q/2025_Q3/10-Q_2025_Q3_ReleaseDate_2025-11-05.htm) |

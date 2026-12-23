@@ -3,9 +3,9 @@
   "branch": "main",
   "viewer_portal_url": "https://hiw0rld.github.io/Fiscal_SEC_Report/",
   "total_tickers": 129,
-  "total_files": 4319,
-  "total_size_bytes": 6715762364,
-  "total_size_human": "6.25 GB",
+  "total_files": 4320,
+  "total_size_bytes": 6717232176,
+  "total_size_human": "6.26 GB",
   "url_templates": {
     "view_url": "https://hiw0rld.github.io/Fiscal_SEC_Report/?file={rel_path}",
     "direct_view_url": "https://hiw0rld.github.io/Fiscal_SEC_Report/{rel_path}",
@@ -4612,6 +4612,23 @@
       "download_url": "https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-Q/2026_Q2/10-Q_2026_Q2_ReleaseDate_2026-08-05.htm&download=1",
       "raw_url": "https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AMD/10-Q/2026_Q2/10-Q_2026_Q2_ReleaseDate_2026-08-05.htm",
       "blob_url": "https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AMD/10-Q/2026_Q2/10-Q_2026_Q2_ReleaseDate_2026-08-05.htm"
+    },
+    {
+      "ticker": "AMD",
+      "category": "10-Q",
+      "period": "2026_Q3",
+      "file_name": "10-Q_2026_Q3_ReleaseDate_2026-11-04.htm",
+      "rel_path": "AMD/10-Q/2026_Q3/10-Q_2026_Q3_ReleaseDate_2026-11-04.htm",
+      "size_bytes": 1469812,
+      "sha1": "ccc5bd713595d95d8cc9668220ff15b55fe0d796",
+      "view_url": "https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-Q/2026_Q3/10-Q_2026_Q3_ReleaseDate_2026-11-04.htm",
+      "direct_view_url": "https://hiw0rld.github.io/Fiscal_SEC_Report/AMD/10-Q/2026_Q3/10-Q_2026_Q3_ReleaseDate_2026-11-04.htm",
+      "download_url": "https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AMD/10-Q/2026_Q3/10-Q_2026_Q3_ReleaseDate_2026-11-04.htm&download=1",
+      "raw_url": "https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AMD/10-Q/2026_Q3/10-Q_2026_Q3_ReleaseDate_2026-11-04.htm",
+      "blob_url": "https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AMD/10-Q/2026_Q3/10-Q_2026_Q3_ReleaseDate_2026-11-04.htm",
+      "accession": "0000002488-26-000191",
+      "sec_form": "10-Q",
+      "period_label": "2026Q3"
     },
     {
       "ticker": "AMD",
