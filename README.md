@@ -4,10 +4,10 @@
 
 本仓库归档美股核心标的 SEC 官方财报原件（`10-K` / `10-Q` / `8-K` / `20-F` / `6-K` / `S-1`）、财报电话会议纪要（`EarningsCallTranscript`）及标准化财务三表提取底稿（已自动过滤本地 `log/` 分析记录）。
 
-## 📌 全量链接总表（4,320+ 文件逐一配备独立渲染链接与下载直链）
+## 📌 全量链接总表（4,321+ 文件逐一配备独立渲染链接与下载直链）
 
 - **覆盖股票数**：`129` 只
-- **归档文件总数**：`4,320` 个
+- **归档文件总数**：`4,321` 个
 - **原始文件总容量**：`6.26 GB`
 - **🌐 在线网页阅读门户**：[https://hiw0rld.github.io/Fiscal_SEC_Report/](https://hiw0rld.github.io/Fiscal_SEC_Report/)
 - **📥 全量文件渲染与下载链接总表 (CSV, 支持 Excel/Pandas)**：[🔗 点击获取 `download_catalog.csv`](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/download_catalog.csv)
@@ -46,7 +46,7 @@
 | **AMZN** | 52 | 56.40 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript | [🌐 在线阅读 AMZN](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AMZN) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/AMZN) |
 | **ASML** | 167 | 183.56 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript | [🌐 在线阅读 ASML](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=ASML) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/ASML) |
 | **AVB** | 20 | 46.04 MB | 10-K, 10-Q, 8-K_EarningsPress | [🌐 在线阅读 AVB](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AVB) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/AVB) |
-| **AVGO** | 88 | 101.68 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript, Other | [🌐 在线阅读 AVGO](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AVGO) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/AVGO) |
+| **AVGO** | 89 | 104.20 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript, Other | [🌐 在线阅读 AVGO](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AVGO) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/AVGO) |
 | **AXP** | 21 | 50.40 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript | [🌐 在线阅读 AXP](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AXP) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/AXP) |
 | **BA** | 25 | 25.97 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript | [🌐 在线阅读 BA](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=BA) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/BA) |
 | **BABA** | 4 | 670.4 KB | 10-Q, 8-K_EarningsPress | [🌐 在线阅读 BABA](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=BABA) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/BABA) |

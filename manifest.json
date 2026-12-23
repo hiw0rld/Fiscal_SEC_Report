@@ -3,8 +3,8 @@
   "branch": "main",
   "viewer_portal_url": "https://hiw0rld.github.io/Fiscal_SEC_Report/",
   "total_tickers": 129,
-  "total_files": 4320,
-  "total_size_bytes": 6717232176,
+  "total_files": 4321,
+  "total_size_bytes": 6719883786,
   "total_size_human": "6.26 GB",
   "url_templates": {
     "view_url": "https://hiw0rld.github.io/Fiscal_SEC_Report/?file={rel_path}",
@@ -9403,6 +9403,23 @@
       "download_url": "https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AVGO/10-K/2025_FY/10-K_2025_FY_ReleaseDate_2025-12-18.htm&download=1",
       "raw_url": "https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AVGO/10-K/2025_FY/10-K_2025_FY_ReleaseDate_2025-12-18.htm",
       "blob_url": "https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AVGO/10-K/2025_FY/10-K_2025_FY_ReleaseDate_2025-12-18.htm"
+    },
+    {
+      "ticker": "AVGO",
+      "category": "10-K",
+      "period": "2026_FY",
+      "file_name": "10-K_2026_FY_ReleaseDate_2026-12-16.htm",
+      "rel_path": "AVGO/10-K/2026_FY/10-K_2026_FY_ReleaseDate_2026-12-16.htm",
+      "size_bytes": 2651610,
+      "sha1": "e209ea30a8f7f54089608b5069b32c58b6b911f5",
+      "view_url": "https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AVGO/10-K/2026_FY/10-K_2026_FY_ReleaseDate_2026-12-16.htm",
+      "direct_view_url": "https://hiw0rld.github.io/Fiscal_SEC_Report/AVGO/10-K/2026_FY/10-K_2026_FY_ReleaseDate_2026-12-16.htm",
+      "download_url": "https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AVGO/10-K/2026_FY/10-K_2026_FY_ReleaseDate_2026-12-16.htm&download=1",
+      "raw_url": "https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AVGO/10-K/2026_FY/10-K_2026_FY_ReleaseDate_2026-12-16.htm",
+      "blob_url": "https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AVGO/10-K/2026_FY/10-K_2026_FY_ReleaseDate_2026-12-16.htm",
+      "accession": "0001730168-26-000094",
+      "sec_form": "10-K",
+      "period_label": "2026Q4"
     },
     {
       "ticker": "AVGO",

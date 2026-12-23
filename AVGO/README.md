@@ -1,13 +1,14 @@
 # AVGO — SEC 财报在线渲染与下载索引
 
-[⬅️ 返回仓库首页](../README.md) ｜ [🌐 在阅读中心检索 AVGO](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AVGO) ｜ **文件总数**：`88` ｜ **总大小**：`101.68 MB`
+[⬅️ 返回仓库首页](../README.md) ｜ [🌐 在阅读中心检索 AVGO](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=AVGO) ｜ **文件总数**：`89` ｜ **总大小**：`104.20 MB`
 
 > **提示**：GitHub 代码页默认以纯文本显示 `.htm` 源码；请点击下方 **🌐 网页阅读** 直接渲染完整财报网页，或点击 **⬇️ 下载文件** 保存至本地。
 
-## 📁 10-K (8)
+## 📁 10-K (9)
 
 | 财年/期间 | 文件名 | 大小 | 在线渲染与下载链接 |
 | :--- | :--- | :---: | :--- |
+| `2026_FY` | `10-K_2026_FY_ReleaseDate_2026-12-16.htm` | 2.53 MB | [🌐 网页阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AVGO/10-K/2026_FY/10-K_2026_FY_ReleaseDate_2026-12-16.htm) · [⬇️ 下载文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AVGO/10-K/2026_FY/10-K_2026_FY_ReleaseDate_2026-12-16.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AVGO/10-K/2026_FY/10-K_2026_FY_ReleaseDate_2026-12-16.htm) · [📄 源码](https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AVGO/10-K/2026_FY/10-K_2026_FY_ReleaseDate_2026-12-16.htm) |
 | `2025_FY` | `10-K_2025_FY_ReleaseDate_2025-12-18.htm` | 2.57 MB | [🌐 网页阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AVGO/10-K/2025_FY/10-K_2025_FY_ReleaseDate_2025-12-18.htm) · [⬇️ 下载文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AVGO/10-K/2025_FY/10-K_2025_FY_ReleaseDate_2025-12-18.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AVGO/10-K/2025_FY/10-K_2025_FY_ReleaseDate_2025-12-18.htm) · [📄 源码](https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AVGO/10-K/2025_FY/10-K_2025_FY_ReleaseDate_2025-12-18.htm) |
 | `2024_FY` | `10-K_2024_FY_ReleaseDate_2024-12-20.htm` | 2.62 MB | [🌐 网页阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AVGO/10-K/2024_FY/10-K_2024_FY_ReleaseDate_2024-12-20.htm) · [⬇️ 下载文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AVGO/10-K/2024_FY/10-K_2024_FY_ReleaseDate_2024-12-20.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AVGO/10-K/2024_FY/10-K_2024_FY_ReleaseDate_2024-12-20.htm) · [📄 源码](https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AVGO/10-K/2024_FY/10-K_2024_FY_ReleaseDate_2024-12-20.htm) |
 | `2023_FY` | `10-K_2023_FY_ReleaseDate_2023-12-14.htm` | 2.45 MB | [🌐 网页阅读](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AVGO/10-K/2023_FY/10-K_2023_FY_ReleaseDate_2023-12-14.htm) · [⬇️ 下载文件](https://hiw0rld.github.io/Fiscal_SEC_Report/?file=AVGO/10-K/2023_FY/10-K_2023_FY_ReleaseDate_2023-12-14.htm&download=1) · [🔗 Raw 直链](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/AVGO/10-K/2023_FY/10-K_2023_FY_ReleaseDate_2023-12-14.htm) · [📄 源码](https://github.com/hiw0rld/Fiscal_SEC_Report/blob/main/AVGO/10-K/2023_FY/10-K_2023_FY_ReleaseDate_2023-12-14.htm) |
