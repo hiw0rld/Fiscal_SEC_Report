@@ -4,10 +4,10 @@
 
 本仓库归档美股核心标的 SEC 官方财报原件（`10-K` / `10-Q` / `8-K` / `20-F` / `6-K` / `S-1`）、财报电话会议纪要（`EarningsCallTranscript`）及标准化财务三表提取底稿（已自动过滤本地 `log/` 分析记录）。
 
-## 📌 全量链接总表（4,318+ 文件逐一配备独立渲染链接与下载直链）
+## 📌 全量链接总表（4,319+ 文件逐一配备独立渲染链接与下载直链）
 
 - **覆盖股票数**：`129` 只
-- **归档文件总数**：`4,318` 个
+- **归档文件总数**：`4,319` 个
 - **原始文件总容量**：`6.25 GB`
 - **🌐 在线网页阅读门户**：[https://hiw0rld.github.io/Fiscal_SEC_Report/](https://hiw0rld.github.io/Fiscal_SEC_Report/)
 - **📥 全量文件渲染与下载链接总表 (CSV, 支持 Excel/Pandas)**：[🔗 点击获取 `download_catalog.csv`](https://raw.githubusercontent.com/hiw0rld/Fiscal_SEC_Report/main/download_catalog.csv)
@@ -152,7 +152,7 @@
 | **STLD** | 22 | 26.20 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript | [🌐 在线阅读 STLD](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=STLD) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/STLD) |
 | **SYF** | 20 | 36.01 MB | 10-K, 10-Q, 8-K_EarningsPress | [🌐 在线阅读 SYF](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=SYF) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/SYF) |
 | **T** | 27 | 33.72 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript | [🌐 在线阅读 T](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=T) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/T) |
-| **TCOM** | 11 | 3.99 MB | 10-K, 10-Q, 8-K_EarningsPress | [🌐 在线阅读 TCOM](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=TCOM) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/TCOM) |
+| **TCOM** | 12 | 4.10 MB | 10-K, 10-Q, 8-K_EarningsPress | [🌐 在线阅读 TCOM](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=TCOM) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/TCOM) |
 | **TDY** | 23 | 23.41 MB | 10-K, 10-Q, 8-K_EarningsPress, EarningsCallTranscript | [🌐 在线阅读 TDY](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=TDY) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/TDY) |
 | **TEL** | 19 | 44.26 MB | 10-K, 10-Q, 8-K_EarningsPress | [🌐 在线阅读 TEL](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=TEL) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/TEL) |
 | **TMO** | 20 | 24.93 MB | 10-K, 10-Q, 8-K_EarningsPress | [🌐 在线阅读 TMO](https://hiw0rld.github.io/Fiscal_SEC_Report/?ticker=TMO) · [📂 GitHub 目录](https://github.com/hiw0rld/Fiscal_SEC_Report/tree/main/TMO) |
